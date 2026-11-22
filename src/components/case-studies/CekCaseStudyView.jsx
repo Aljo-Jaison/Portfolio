@@ -24,10 +24,10 @@ export default function CekCaseStudyView({
       image: '/assets/case-studies/cek/cek-hero-site.webp'
     },
     {
-      id: 'admissions',
-      title: 'Admissions',
-      url: 'ceknpy.vercel.app/admission',
-      image: '/assets/case-studies/cek/screen-admissions.webp'
+      id: 'gallery',
+      title: 'W3FORGE Gallery',
+      url: 'ceknpy.vercel.app/w3forge/gallery',
+      image: '/assets/case-studies/cek/screen-gallery.webp'
     },
     {
       id: 'departments-overview',

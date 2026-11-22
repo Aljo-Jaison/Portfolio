@@ -209,7 +209,7 @@ export default function AboutSection() {
               Case Studies & References available upon request
             </span>
             <a
-              href="#contact"
+              href={`mailto:aljojaisonk1@gmail.com?subject=${encodeURIComponent("Inquiry: Case Studies & References Request – [Your Name / Company]")}&body=${encodeURIComponent("Hi Aljo,\n\nI came across your portfolio and would love to review your full case studies and references.\n\nCould you please share:\n1. Detailed / NDA-protected case studies\n2. Professional client & colleague references\n\nA bit about our team / project:\n• Company / Organization: [Your Company / Organization]\n• Opportunity Type: [Full-time / Contract / Freelance Project]\n• Role / Scope: [Brief description of what you are looking for]\n\nLooking forward to hearing from you!\n\nBest regards,\n[Your Name]\n[Your Title / LinkedIn Profile]")}`}
               className="font-bold text-zinc-950 hover:underline"
             >
               Inquire for details →
