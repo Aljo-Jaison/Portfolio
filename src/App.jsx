@@ -5,6 +5,7 @@ import Footer from './components/Footer';
 import FloatingScrollToTop from './components/FloatingScrollToTop';
 import HomePage from './pages/HomePage';
 import WorksPage from './pages/WorksPage';
+import CaseStudyPage from './pages/CaseStudyPage';
 import AboutPage from './pages/AboutPage';
 import ContactPage from './pages/ContactPage';
 import { useAssetProtection } from './hooks/useAssetProtection';
@@ -22,6 +23,7 @@ function PageContent() {
     >
       {currentPage === 'home' && <HomePage />}
       {currentPage === 'works' && <WorksPage />}
+      {currentPage === 'case-study' && <CaseStudyPage />}
       {currentPage === 'about' && <AboutPage />}
       {currentPage === 'contact' && <ContactPage />}
     </main>

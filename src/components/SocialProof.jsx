@@ -3,32 +3,32 @@ import React from 'react';
 const clientLogos = [
   {
     name: 'MK SKAB CONSTRUCTIONS',
-    file: '/assets/clients/mkskab.png',
+    file: '/assets/clients/mkskab.webp',
     url: 'https://www.mkskab.com',
   },
   {
     name: 'SATCARD - IIT PALAKKAD',
-    file: '/assets/clients/satcard.png',
+    file: '/assets/clients/satcard.webp',
     url: 'https://satcard.in',
   },
   {
     name: 'columsproutAI',
-    file: '/assets/clients/columsprout.png',
+    file: '/assets/clients/columsprout.webp',
     url: 'https://columsprout.ai',
   },
   {
     name: 'College of Engineering Karunagappally',
-    file: '/assets/clients/ceknpy.png',
+    file: '/assets/clients/ceknpy.webp',
     url: 'https://ceknpy.ac.in',
   },
   {
     name: 'SCIFY GROUP',
-    file: '/assets/clients/scify.png',
+    file: '/assets/clients/scify.webp',
     url: 'https://www.linkedin.com/company/scify-technologies-pvt-ltd/',
   },
   {
     name: 'TUTOZ',
-    file: '/assets/clients/tutoz.png',
+    file: '/assets/clients/tutoz.webp',
     url: 'https://tutoz.in/',
   },
 ];

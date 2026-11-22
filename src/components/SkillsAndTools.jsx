@@ -73,7 +73,7 @@ export default function SkillsAndTools() {
           {/* Header Illustration */}
           <div className="hidden md:flex items-center justify-center shrink-0 w-28 sm:w-32 md:w-36 h-24">
             <img 
-              src="/assets/sections/specialisations-tools.png" 
+              src="/assets/sections/specialisations-tools.webp" 
               alt="Design Specialisations" 
               className="w-full h-full object-contain"
             />

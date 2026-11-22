@@ -24,9 +24,9 @@ const pluginShowcase = [
     description: 'Chat With Your Customers On WhatsApp, Messenger & 20+ Chat Channels.',
     image: '/assets/tools/chaty.avif',
     platforms: [
-      { name: 'Shopify', icon: '/assets/tools/shopify.png' },
-      { name: 'WordPress', icon: '/assets/tools/wordpress.png' },
-      { name: 'Wix', icon: '/assets/tools/wix.png' },
+      { name: 'Shopify', icon: '/assets/tools/shopify.webp' },
+      { name: 'WordPress', icon: '/assets/tools/wordpress.webp' },
+      { name: 'Wix', icon: '/assets/tools/wix.webp' },
     ],
   },
   {
@@ -34,26 +34,26 @@ const pluginShowcase = [
     description: 'Organizing your wordpress website has never been easier with folders.',
     image: '/assets/tools/folders.avif',
     platforms: [
-      { name: 'WordPress', icon: '/assets/tools/wordpress.png' },
+      { name: 'WordPress', icon: '/assets/tools/wordpress.webp' },
     ],
   },
   {
     title: 'Coupon X',
     description: 'Increase online sales with discount pop-ups and coupon codes!',
-    image: '/assets/tools/coupon-x.png',
+    image: '/assets/tools/coupon-x.webp',
     platforms: [
-      { name: 'Shopify', icon: '/assets/tools/shopify.png' },
-      { name: 'WordPress', icon: '/assets/tools/wordpress.png' },
-      { name: 'Wix', icon: '/assets/tools/wix.png' },
+      { name: 'Shopify', icon: '/assets/tools/shopify.webp' },
+      { name: 'WordPress', icon: '/assets/tools/wordpress.webp' },
+      { name: 'Wix', icon: '/assets/tools/wix.webp' },
     ],
   },
   {
     title: 'My Sticky Bar',
     description: 'Create a beautiful notification bar for your website easier than ever with super cool themed bar',
-    image: '/assets/tools/sticky-bar.png',
+    image: '/assets/tools/sticky-bar.webp',
     platforms: [
-      { name: 'Shopify', icon: '/assets/tools/shopify.png' },
-      { name: 'WordPress', icon: '/assets/tools/wordpress.png' },
+      { name: 'Shopify', icon: '/assets/tools/shopify.webp' },
+      { name: 'WordPress', icon: '/assets/tools/wordpress.webp' },
     ],
   },
 ];
@@ -100,7 +100,7 @@ export default function PluginsSection() {
           {/* WordPress circular emblem */}
           <div className="hidden md:block shrink-0">
             <img 
-              src="/assets/tools/tools-header.png" 
+              src="/assets/tools/tools-header.webp" 
               alt="WordPress & Plugins" 
               className="w-20 sm:w-24 h-auto object-contain opacity-85"
             />

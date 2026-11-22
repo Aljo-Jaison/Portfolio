@@ -33,7 +33,7 @@ export const projects = [
     color: "#4F46E5",
     bgColor: "bg-indigo-50/50",
     mockupType: "saas",
-    logoSrc: "/assets/clients/columsprout.png",
+    logoSrc: "/assets/clients/columsprout.webp",
   },
   {
     id: "tutoz",
@@ -46,7 +46,7 @@ export const projects = [
     color: "#0284C7",
     bgColor: "bg-sky-50/50",
     mockupType: "mobile",
-    logoSrc: "/assets/clients/tutoz.png",
+    logoSrc: "/assets/clients/tutoz.webp",
   },
   {
     id: "ceknpy",
@@ -59,7 +59,7 @@ export const projects = [
     color: "#16A34A",
     bgColor: "bg-emerald-50/50",
     mockupType: "institutional",
-    logoSrc: "/assets/clients/ceknpy.png",
+    logoSrc: "/assets/clients/ceknpy.webp",
   },
   {
     id: "mkskab",
@@ -72,7 +72,7 @@ export const projects = [
     color: "#B45309",
     bgColor: "bg-amber-50/50",
     mockupType: "engineering",
-    logoSrc: "/assets/clients/mkskab.png",
+    logoSrc: "/assets/clients/mkskab.webp",
   }
 ];
 

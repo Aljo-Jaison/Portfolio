@@ -1,22 +1,23 @@
 import React from 'react';
-import { ArrowUpRight, ExternalLink } from 'lucide-react';
+import { ArrowUpRight, ExternalLink, ArrowRight } from 'lucide-react';
+import { useNavigation } from '../context/NavigationContext';
 
 const projectCards = [
   {
     id: 'columsprout',
     category: 'SaaS eCommerce',
-    categoryColor: 'text-[#4F46E5]',
+    categoryColor: 'text-[#423EC7]',
     title: 'Columsprout AI',
-    tagline: 'AI Agents for eCommerce Growth',
-    description: 'Transforming customer engagement, proactive storefront assistance, and sales conversions for modern brands with intelligent on-site AI agents.',
+    tagline: 'Turning storefront conversations into confident purchases',
+    description: 'An AI commerce platform that gives D2C brands an on-site AI assistant and a merchant backoffice to deliver brand-aligned, real-time support and drive conversions.',
     buttonText: 'Visit Columsprout AI',
     link: 'https://columsprout.ai/',
     domain: 'columsprout.ai',
-    bgCard: 'bg-[#EEF2FF]',
-    buttonBg: 'bg-[#E0E7FF] hover:bg-[#C7D2FE]',
-    buttonTextCol: 'text-indigo-950',
-    logoSrc: '/assets/clients/columsprout.png',
-    tags: ['AI Agents', 'eCommerce Growth', 'SaaS Platform', 'Storefront UI'],
+    bgCard: 'bg-[#F6F5FF]',
+    buttonBg: 'bg-[#D6CFB6] hover:bg-[#CFC9A8]',
+    buttonTextCol: 'text-zinc-950',
+    logoSrc: '/assets/clients/columsprout.webp',
+    tags: ['B2B SaaS', 'AI Commerce', '0 → 1 Product', 'Founding Designer'],
   },
   {
     id: 'tutoz',
@@ -31,7 +32,7 @@ const projectCards = [
     bgCard: 'bg-[#F0F9FF]',
     buttonBg: 'bg-[#E0F2FE] hover:bg-[#BAE6FD]',
     buttonTextCol: 'text-sky-950',
-    logoSrc: '/assets/clients/tutoz.png',
+    logoSrc: '/assets/clients/tutoz.webp',
     tags: ['EdTech', 'AI Learning App', 'IIT Palakkad', 'STEM Education'],
   },
   {
@@ -47,28 +48,29 @@ const projectCards = [
     bgCard: 'bg-[#F0FDF4]',
     buttonBg: 'bg-[#DCFCE7] hover:bg-[#BBF7D0]',
     buttonTextCol: 'text-emerald-950',
-    logoSrc: '/assets/clients/ceknpy.png',
+    logoSrc: '/assets/clients/ceknpy.webp',
     tags: ['Higher Education', 'Institutional Portal', 'UI/UX Redesign', 'WCAG 2.2 AA'],
   },
   {
     id: 'mkskab',
     category: 'Engineering & Industrial Contracting',
-    categoryColor: 'text-[#B45309]',
+    categoryColor: 'text-[#0A2643]',
     title: 'MK SKAB General Constructions',
     tagline: 'Civil Engineering, Heavy Equipment & Contracting KSA',
     description: 'Corporate web presence for a premier industrial contracting group in Saudi Arabia, highlighting heavy machinery rental fleets, infrastructure engineering, and turn-key industrial services.',
     buttonText: 'Visit MK SKAB',
     link: 'https://www.mkskab.com/',
     domain: 'mkskab.com',
-    bgCard: 'bg-[#FFFBEB]',
-    buttonBg: 'bg-[#FEF3C7] hover:bg-[#FDE68A]',
-    buttonTextCol: 'text-amber-950',
-    logoSrc: '/assets/clients/mkskab.png',
+    bgCard: 'bg-[#F3F8FD]',
+    buttonBg: 'bg-[#F9B706] hover:bg-[#D89B05]',
+    buttonTextCol: 'text-[#0A2643]',
+    logoSrc: '/assets/clients/mkskab.webp',
     tags: ['Industrial Contracting', 'Heavy Equipment Fleet', 'Civil Engineering', 'Corporate Web'],
   },
 ];
 
 export default function StackedProjectsSection() {
+  const { openCaseStudy } = useNavigation();
   return (
     <section id="works" className="py-12 sm:py-16 md:py-24 lg:py-28 bg-white border-t border-zinc-100">
       <div className="site-container">
@@ -150,13 +152,22 @@ export default function StackedProjectsSection() {
                       ))}
                     </div>
 
-                    {/* Bottom CTA Action Button */}
-                    <div className="pt-2">
+                    {/* Action Buttons: Case Study + Visit Live Site */}
+                    <div className="pt-2 flex flex-wrap items-center gap-3">
+                      <button
+                        type="button"
+                        onClick={() => openCaseStudy(card.id)}
+                        className={`inline-flex items-center justify-between w-full sm:w-auto sm:min-w-[170px] px-4 py-2.5 rounded-xl ${card.buttonBg} ${card.buttonTextCol} text-xs sm:text-sm font-bold transition-all group cursor-pointer shadow-2xs hover:shadow-xs`}
+                      >
+                        <span>Case Study</span>
+                        <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-0.5 transition-transform" />
+                      </button>
+
                       <a
                         href={card.link}
                         target="_blank"
                         rel="noreferrer"
-                        className={`inline-flex items-center justify-between w-full sm:w-auto sm:min-w-[200px] px-4 py-2.5 rounded-xl ${card.buttonBg} ${card.buttonTextCol} text-xs sm:text-sm font-bold transition-all group`}
+                        className={`inline-flex items-center justify-between w-full sm:w-auto sm:min-w-[170px] px-4 py-2.5 rounded-xl bg-white/90 hover:bg-white border border-zinc-200/80 text-zinc-900 text-xs sm:text-sm font-bold transition-all group shadow-2xs hover:shadow-xs`}
                       >
                         <span>{card.buttonText}</span>
                         <ArrowUpRight className="w-4 h-4 ml-2 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />

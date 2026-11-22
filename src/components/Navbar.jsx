@@ -94,13 +94,13 @@ export default function Navbar() {
               href="/works"
               onClick={(e) => handleNavClick('works', e)}
               className={`transition-colors py-1 relative whitespace-nowrap ${
-                currentPage === 'works' 
+                currentPage === 'works' || currentPage === 'case-study'
                   ? 'font-bold text-zinc-950' 
                   : 'font-medium text-zinc-600 hover:text-zinc-950'
               }`}
             >
               <span>My Works</span>
-              {currentPage === 'works' && (
+              {(currentPage === 'works' || currentPage === 'case-study') && (
                 <span className="absolute -bottom-1 left-0 right-0 h-[2px] bg-zinc-950 rounded-full animate-in fade-in" />
               )}
             </a>
@@ -222,7 +222,7 @@ export default function Navbar() {
       {mobileMenuOpen && (
         <div className="relative z-50 md:hidden bg-white border-b border-zinc-200/80 px-6 py-5 space-y-3.5 text-sm animate-in fade-in slide-in-from-top-2 duration-150 shadow-2xl">
           {navLinks.map((link) => {
-            const isActive = currentPage === link.id;
+            const isActive = currentPage === link.id || (link.id === 'works' && currentPage === 'case-study');
             return (
               <a
                 key={link.id}

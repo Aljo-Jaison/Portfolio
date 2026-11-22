@@ -89,7 +89,7 @@ export default function AboutSection() {
           {/* Designer Portrait Line Art Illustration */}
           <div className="hidden md:flex items-center justify-center shrink-0 w-36 sm:w-44 md:w-48 h-28 sm:h-36">
             <img 
-              src="/assets/sections/about-designer.png" 
+              src="/assets/sections/about-designer.webp" 
               alt="Aljo K J Designer Portrait" 
               className="w-full h-full object-contain"
             />
