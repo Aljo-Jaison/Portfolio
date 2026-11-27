@@ -15,9 +15,9 @@ export const personalInfo = {
   },
   stats: [
     { label: "Years Experience", value: "1+" },
-    { label: "Products Shipped", value: "10+" },
-    { label: "Client Satisfaction", value: "99%" },
-    { label: "Avg. Conversion Lift", value: "+44%" },
+    { label: "Case Studies", value: "4" },
+    { label: "Design Systems", value: "End-to-End" },
+    { label: "Focus", value: "UI/UX & Code" },
   ]
 };
 

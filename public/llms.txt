@@ -1,0 +1,48 @@
+# Aljo K J — UI/UX & Product Designer Portfolio
+
+> Portfolio URL: https://aljokjportfolio.vercel.app/
+> Email: aljojaisonk1@gmail.com
+> LinkedIn: https://www.linkedin.com/in/aljo-kj/
+> Behance: https://www.behance.net/aljojaison
+> GitHub: https://github.com/Aljo-Jaison
+
+## About
+Aljo K J is a UI/UX & Product Designer with 1+ years of hands-on experience designing AI-powered SaaS interfaces, mobile learning products, and responsive web platforms across Figma and production frontend code (React, Tailwind CSS).
+
+### Experience
+- **Founding Product Designer – AI & SaaS** at Columsprout AI (Jan '26 – Present)
+- **Lead Product Manager** at Prism Browser (Jul '25 – Present)
+- **UI/UX Design Intern** at SATCARD, IIT Palakkad (May '25 – Sep '25) — Tutoz learning platform
+- **Design Lead** at IEEE SB CEK (Mar '24) & **Design Intern** at IEEE SB CEK / GDG CEKNPY
+
+## Pages
+- Home: https://aljokjportfolio.vercel.app/
+- Works & Design Process: https://aljokjportfolio.vercel.app/works
+- About & Journey: https://aljokjportfolio.vercel.app/about
+- Contact & Discovery Call: https://aljokjportfolio.vercel.app/contact
+
+## Case Studies
+
+### 1. Columsprout AI (B2B SaaS / AI eCommerce)
+- URL: https://aljokjportfolio.vercel.app/case-study/columsprout
+- Live Product: https://columsprout.ai/
+- Role: Founding Product Designer (0 to 1)
+- Overview: Designed a two-sided AI commerce ecosystem—a Merchant Backoffice Studio for persona tuning, catalog sync, and brand guardrails, paired with an On-Site Storefront Conversational UI for contextual product guidance and 1-tap cart additions. (Production UI screens remain under NDA; representative hero mockup shown.)
+
+### 2. Tutoz (EdTech & AI Mobile Learning App)
+- URL: https://aljokjportfolio.vercel.app/case-study/tutoz
+- Live Site: https://tutoz.in/
+- Role: UI/UX Designer (SATCARD, IIT Palakkad)
+- Overview: Mobile-first STEM learning experience helping competitive exam aspirants resolve doubts through multimodal photo/text input, chunked Socratic step-by-step explanations, smart revision notebooks, and gamified streaks across 7 core mobile flows.
+
+### 3. College of Engineering Karunagappally — CEK (Institutional Web Portal)
+- URL: https://aljokjportfolio.vercel.app/case-study/ceknpy
+- Live Site: https://ceknpy.vercel.app/
+- Role: Lead UI/UX Designer & Frontend Developer
+- Overview: End-to-end redesign and React/Tailwind implementation of the official IHRD Govt. of Kerala campus portal, restructuring information architecture for students, faculty, and recruiters with mobile-first responsiveness and accessible navigation.
+
+### 4. MK SKAB General Constructions (B2B Corporate & Heavy Fleet Platform)
+- URL: https://aljokjportfolio.vercel.app/case-study/mkskab
+- Live Site: https://www.mkskab.com/
+- Role: UI/UX Product Designer & Web Developer
+- Overview: Corporate B2B web platform for an industrial contracting and heavy machinery rental group in Saudi Arabia, featuring a structured fleet catalog, 12 industrial service divisions, and a direct Request-for-Quote (RFQ) / WhatsApp operations funnel.

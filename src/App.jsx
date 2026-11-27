@@ -8,7 +8,6 @@ import WorksPage from './pages/WorksPage';
 import CaseStudyPage from './pages/CaseStudyPage';
 import AboutPage from './pages/AboutPage';
 import ContactPage from './pages/ContactPage';
-import { useAssetProtection } from './hooks/useAssetProtection';
 
 function PageContent() {
   const { currentPage, mobileMenuOpen } = useNavigation();
@@ -48,9 +47,6 @@ function PageFooter() {
 
 function MainApp() {
   const { mobileMenuOpen, setMobileMenuOpen } = useNavigation();
-
-  // Prohibit right-click inspect, asset dragging/saving, and DevTools shortcuts
-  useAssetProtection();
 
   return (
     <div className="min-h-screen w-full bg-white text-zinc-900 selection:bg-zinc-950 selection:text-white flex flex-col font-sans relative">

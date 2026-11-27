@@ -35,7 +35,7 @@ export default function HomePage() {
                   Explore Products I've Built
                 </h3>
                 <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed">
-                  Dive into real-world case studies across healthcare AI, institutional portals, and SaaS platforms — including design systems and metrics.
+                  Dive into real-world case studies across AI commerce, EdTech mobile apps, institutional portals, and B2B platforms — including design systems and UX workflows.
                 </p>
               </div>
 

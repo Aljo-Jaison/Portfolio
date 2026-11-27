@@ -10,19 +10,70 @@ const NavigationContext = createContext({
   setMobileMenuOpen: () => {},
 });
 
-const PAGE_TITLES = {
-  home: 'Aljo K J - UI/UX Product Designer',
-  works: 'Case Studies & Works | Aljo K J - UI/UX Product Designer',
-  'case-study': 'Interactive Case Study | Aljo K J - UI/UX Product Designer',
-  about: 'About Me & Journey | Aljo K J - UI/UX Product Designer',
-  contact: 'Contact & Discovery Call | Aljo K J - UI/UX Product Designer',
+const BASE_URL = 'https://aljokjportfolio.vercel.app';
+
+const PAGE_META = {
+  home: {
+    title: 'Aljo K J — UI/UX & Product Designer | Portfolio',
+    description: 'Portfolio of Aljo K J, UI/UX & Product Designer crafting scalable design systems, AI SaaS products, and accessible web experiences.',
+    path: '/',
+  },
+  works: {
+    title: 'Case Studies & Works | Aljo K J — UI/UX & Product Designer',
+    description: 'Explore product design case studies by Aljo K J across AI commerce (Columsprout AI), EdTech (Tutoz), institutional web (CEK), and B2B engineering (MK SKAB).',
+    path: '/works',
+  },
+  'case-study': {
+    title: 'Interactive Case Study | Aljo K J — UI/UX & Product Designer',
+    description: 'Detailed product design case study covering user research, information architecture, UI design, and outcomes.',
+    path: '/works',
+  },
+  about: {
+    title: 'About Me & Journey | Aljo K J — UI/UX & Product Designer',
+    description: 'Learn about Aljo K J’s design background, leadership in IEEE & GDG, toolchain, and approach to human-centered product design.',
+    path: '/about',
+  },
+  contact: {
+    title: 'Contact & Discovery Call | Aljo K J — UI/UX & Product Designer',
+    description: 'Get in touch with Aljo K J for product design roles, freelance collaborations, or discovery calls.',
+    path: '/contact',
+  },
 };
+
+const CASE_STUDY_META = {
+  columsprout: {
+    title: 'Columsprout AI Case Study | Aljo K J — Product Designer',
+    description: '0-to-1 AI commerce SaaS platform and storefront assistant UX case study by Aljo K J.',
+  },
+  tutoz: {
+    title: 'Tutoz AI Learning App Case Study | Aljo K J — Product Designer',
+    description: 'AI-powered STEM learning mobile app designed in collaboration with IIT Palakkad.',
+  },
+  ceknpy: {
+    title: 'CEK Institutional Portal Case Study | Aljo K J — Product Designer',
+    description: 'End-to-end UX redesign and WCAG 2.2 AA frontend build for College of Engineering Karunagappally.',
+  },
+  mkskab: {
+    title: 'MK SKAB General Constructions Case Study | Aljo K J — Product Designer',
+    description: 'B2B corporate web presence and heavy machinery fleet catalog UX case study by Aljo K J.',
+  },
+};
+
+function updateMetaTag(selector, attr, value) {
+  const el = document.querySelector(selector);
+  if (el && value) el.setAttribute(attr, value);
+}
 
 export function NavigationProvider({ children }) {
   const parseInitialState = () => {
-    if (typeof window === 'undefined') return { page: 'home', caseStudy: 'tutoz' };
-    const path = window.location.pathname.toLowerCase().replace(/\/$/, '');
-    const hash = window.location.hash.toLowerCase().replace(/^#/, '');
+    const rawPath =
+      typeof window !== 'undefined'
+        ? window.location.pathname
+        : globalThis.__SSR_PATH__ || '/';
+    const rawHash =
+      typeof window !== 'undefined' ? window.location.hash : '';
+    const path = rawPath.toLowerCase().replace(/\/$/, '');
+    const hash = rawHash.toLowerCase().replace(/^#/, '');
 
     if (hash.startsWith('case-study-')) {
       const id = hash.replace('case-study-', '');
@@ -52,10 +103,29 @@ export function NavigationProvider({ children }) {
   const [selectedCaseStudy, setSelectedCaseStudy] = useState(initial.caseStudy);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
-  // Keep page title synchronized
+  // Keep page title, meta description, canonical URL, and Open Graph tags synchronized
   useEffect(() => {
-    document.title = PAGE_TITLES[currentPage] || PAGE_TITLES.home;
-  }, [currentPage]);
+    const baseMeta = PAGE_META[currentPage] || PAGE_META.home;
+    const caseMeta = currentPage === 'case-study' ? CASE_STUDY_META[selectedCaseStudy] : null;
+    const title = caseMeta?.title || baseMeta.title;
+    const description = caseMeta?.description || baseMeta.description;
+    const canonicalPath =
+      currentPage === 'case-study'
+        ? `/case-study/${selectedCaseStudy || 'tutoz'}`
+        : baseMeta.path;
+    const fullUrl = `${BASE_URL}${canonicalPath}`;
+
+    document.title = title;
+    updateMetaTag('meta[name="title"]', 'content', title);
+    updateMetaTag('meta[name="description"]', 'content', description);
+    updateMetaTag('link[rel="canonical"]', 'href', fullUrl);
+    updateMetaTag('meta[property="og:title"]', 'content', title);
+    updateMetaTag('meta[property="og:description"]', 'content', description);
+    updateMetaTag('meta[property="og:url"]', 'content', fullUrl);
+    updateMetaTag('meta[name="twitter:title"]', 'content', title);
+    updateMetaTag('meta[name="twitter:description"]', 'content', description);
+    updateMetaTag('meta[name="twitter:url"]', 'content', fullUrl);
+  }, [currentPage, selectedCaseStudy]);
 
   const openCaseStudy = (projectId = 'tutoz') => {
     setSelectedCaseStudy(projectId);
@@ -65,7 +135,7 @@ export function NavigationProvider({ children }) {
     window.history.pushState(
       { page: 'case-study', projectId }, 
       '', 
-      `/works#case-study-${projectId}`
+      `/case-study/${projectId}`
     );
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -87,7 +157,7 @@ export function NavigationProvider({ children }) {
 
     let path = targetPage === 'home' ? '/' : `/${targetPage}`;
     if (targetPage === 'case-study') {
-      path = `/works#case-study-${selectedCaseStudy || 'tutoz'}`;
+      path = `/case-study/${selectedCaseStudy || 'tutoz'}`;
     }
 
     const fullUrl = targetId ? `${path}#${targetId}` : path;

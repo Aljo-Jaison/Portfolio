@@ -32,7 +32,7 @@ export default function LookingForSection() {
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 mb-8 sm:mb-10 md:mb-14">
           <div className="space-y-3 max-w-xl">
             <h2 className="text-3xl sm:text-4xl font-extrabold text-zinc-950 tracking-tight">
-              Are you’re looking for..
+              Are you looking for..
             </h2>
             <p className="text-zinc-500 text-xs sm:text-sm leading-relaxed">
               Solutions that blend usability, scalability, and stunning design, built with purpose, not just pixels.

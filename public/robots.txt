@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portfolio-aljo-jaison.vercel.app/sitemap.xml
+Sitemap: https://aljokjportfolio.vercel.app/sitemap.xml

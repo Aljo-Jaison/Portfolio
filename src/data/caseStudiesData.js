@@ -31,7 +31,7 @@ export const caseStudies = {
       title: 'The Challenge: Cognitive Overload & Delayed Doubt Resolution',
       description: 'Students preparing for high-stakes STEM entrance exams frequently get stuck on complex physics derivations and calculus problems late at night. Traditional coaching centers and textbook answer keys either skip crucial intermediary steps or require students to wait days for teacher feedback. Generic AI chatbots fail because they generate unbroken walls of text, hallucinate formulas, or give away final answers without fostering true Socratic comprehension.',
       bullets: [
-        'Late-night doubt paralysis: Over 68% of study time is lost waiting for doubt clearance or parsing confusing online forums.',
+        'Late-night doubt paralysis: Significant study time is lost waiting for doubt clearance or parsing confusing online forums.',
         'High cognitive friction: Complex LaTeX formulas and scientific diagrams render poorly on mobile screens without proper hierarchy.',
         'Spoon-feeding risk: Students need guided step-by-step reasoning rather than just the final answer.'
       ]
@@ -47,10 +47,10 @@ export const caseStudies = {
       ]
     },
     metrics: [
-      { label: 'Avg Doubt Resolution', value: '< 3.2s', sub: 'From photo capture to verified step-by-step solution' },
-      { label: 'Daily Active Retention', value: '72%', sub: 'Driven by streak gamification & revision notebooks' },
-      { label: 'Accuracy Rating', value: '98.4%', sub: 'Validated across IIT Palakkad test student cohort' },
-      { label: 'Problem Completion Rate', value: '+54%', sub: 'Increase in multi-step problem completions' },
+      { label: 'Doubt Resolution Flow', value: 'Instant AI', sub: 'From photo capture to guided step-by-step explanation' },
+      { label: 'Learning Continuity', value: 'Guided', sub: 'Driven by streak loops & personal revision notebooks' },
+      { label: 'Pedagogical Alignment', value: 'IIT-Reviewed', sub: 'Structured around IIT Palakkad Socratic teaching standards' },
+      { label: 'Step-by-Step Clarity', value: 'Chunked UI', sub: 'Breaks multi-step STEM derivations into digestible stages' },
     ],
     personas: [
       {
@@ -244,7 +244,7 @@ export const caseStudies = {
     executiveSummary: `As Founding Product Designer at Columsprout AI, I owned end-to-end product design from Day 0. I established the foundational design system (color palette, typography, spacing tokens, and component architecture) and designed both sides of the product ecosystem: the high-performance Merchant Backoffice SaaS Web App and the reactive On-Site Storefront AI Widget deployed on client eCommerce storefronts. My responsibilities spanned user research, user journey mapping, wireframing, high-fidelity prototypes, merchant usability testing, and conversion optimization iterations.`,
     challenge: {
       title: 'The Challenge: Shopper Bounce Rates & Broken Chatbot Trust',
-      description: 'Over 97% of eCommerce visitors abandon storefronts without purchasing because static FAQ pages and generic chatbots fail to offer proactive, contextual shopping guidance. When shoppers have urgent questions about sizing, ingredients, or bundle compatibility, generic bots offer sterile ticket forms while human support teams are offline or overwhelmed.',
+      description: 'Most first-time eCommerce visitors leave storefronts without purchasing because static FAQ pages and generic chatbots fail to offer proactive, contextual shopping guidance. When shoppers have urgent questions about sizing, ingredients, or bundle compatibility, generic bots offer sterile ticket forms while human support teams are offline or overwhelmed.',
       bullets: [
         'Massive cart abandonment: Shoppers bounce when specific product questions cannot be answered in real-time on product detail pages.',
         'Merchant skepticism: Store founders distrust chatbots because most bots hallucinate discounts or provide robotic, brand-damaging replies.',
@@ -252,7 +252,7 @@ export const caseStudies = {
       ]
     },
     solution: {
-      title: 'The Solution: Proactive Storefront AI + 6-Minute Merchant Setup',
+      title: 'The Solution: Proactive Storefront AI + No-Code Merchant Setup',
       description: 'A 2-sided product solution: (1) An intelligent On-Site Storefront Widget that acts as an expert digital sales associate, proactively recommending SKUs and injecting items directly into checkout, and (2) An intuitive Merchant Backoffice Studio allowing brand owners to configure agent personas, sync Shopify catalogs, enforce discount guardrails, and audit real revenue attribution.',
       bullets: [
         'Merchant Backoffice Studio: 0-to-1 dashboard for persona tuning, guardrails, and Shopify catalog sync.',
@@ -262,10 +262,10 @@ export const caseStudies = {
       ]
     },
     metrics: [
-      { label: 'Storefront Conversion Lift', value: '+38.5%', sub: 'For shoppers interacting with the AI storefront agent' },
-      { label: 'Attributed Revenue / Store', value: '$42,000+', sub: 'Average monthly assisted revenue in pilot cohort' },
-      { label: 'Merchant Onboarding Time', value: '< 6 mins', sub: 'From Shopify connect to live brand-trained agent' },
-      { label: 'Autonomous Resolution Rate', value: '89.2%', sub: 'Shopper inquiries handled without human handoff' },
+      { label: 'Assisted Buying', value: '1-Tap Cart', sub: 'Guides hesitant shoppers from product questions directly to checkout' },
+      { label: 'Two-Sided Ecosystem', value: '0 → 1 Design', sub: 'Unified Merchant Studio and Storefront Conversational UI' },
+      { label: 'Merchant Onboarding', value: 'No-Code', sub: 'Streamlined setup from Shopify connect to live brand-trained agent' },
+      { label: 'Brand Safety', value: 'Guardrails', sub: 'Tone tuning & validation sandboxes keep replies on-brand' },
     ],
     personas: [
       {

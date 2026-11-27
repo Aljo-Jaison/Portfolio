@@ -258,7 +258,7 @@ export default function ColumsproutCaseStudyView({
             <div className="lg:col-span-5 rounded-3xl p-7 sm:p-8 bg-gradient-to-br from-[#F6F5FF] via-white to-[#F0EFFE] border border-indigo-200/60 shadow-xs flex flex-col justify-between space-y-6">
               <div className="space-y-4">
                 <p className="text-base sm:text-lg md:text-xl font-bold text-zinc-900 leading-snug">
-                  Over <span className="text-[#423EC7] font-black">97%</span> of eCommerce visitors abandon storefronts without purchasing because static FAQs and generic chatbots fail to offer proactive, contextual shopping guidance.
+                  Most first-time eCommerce visitors leave storefronts without purchasing because static FAQs and generic chatbots fail to offer proactive, contextual shopping guidance.
                 </p>
                 <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed font-normal">
                   When shoppers have urgent doubts about sizing, materials, or compatibility right before checkout, sterile support ticket bots cause instant drop-off.
@@ -783,12 +783,12 @@ export default function ColumsproutCaseStudyView({
                         </div>
                         <div className="grid grid-cols-2 gap-2 text-center">
                           <div className="p-2 rounded-xl bg-white border border-purple-100">
-                            <span className="text-[10px] text-zinc-400 block">Resolution</span>
-                            <span className="font-black text-sm text-zinc-950">89.2%</span>
+                            <span className="text-[10px] text-zinc-400 block">Status</span>
+                            <span className="font-black text-sm text-zinc-950">Active</span>
                           </div>
                           <div className="p-2 rounded-xl bg-white border border-purple-100">
-                            <span className="text-[10px] text-zinc-400 block">Lift</span>
-                            <span className="font-black text-sm text-emerald-600">+38.5%</span>
+                            <span className="text-[10px] text-zinc-400 block">Guidance</span>
+                            <span className="font-black text-sm text-emerald-600">Assisted</span>
                           </div>
                         </div>
                         <div className="h-14 flex items-end justify-between gap-1 pt-2">
@@ -955,7 +955,7 @@ export default function ColumsproutCaseStudyView({
               Key Improvements & Outcomes
             </span>
             <p className="text-sm sm:text-base text-zinc-700 font-semibold">
-              Measurable interaction and conversion enhancements delivered across the platform
+              Interaction and product experience improvements delivered across the platform
             </p>
           </div>
 
@@ -967,7 +967,7 @@ export default function ColumsproutCaseStudyView({
               </div>
               <h5 className="text-sm sm:text-base font-bold text-zinc-950">Calm Merchant UI</h5>
               <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed font-normal">
-                A clean, focused backoffice reducing merchant setup time to under 6 minutes with zero code.
+                A clean, focused backoffice streamlining merchant onboarding and setup with zero code.
               </p>
             </div>
 
@@ -978,7 +978,7 @@ export default function ColumsproutCaseStudyView({
               </div>
               <h5 className="text-sm sm:text-base font-bold text-zinc-950">Brand-Safe AI Controls</h5>
               <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed font-normal">
-                Tone tuning, discount guardrails, and validation sandboxes ensuring 100% on-brand replies.
+                Tone tuning, discount guardrails, and validation sandboxes designed to keep AI replies on-brand.
               </p>
             </div>
 
@@ -993,14 +993,14 @@ export default function ColumsproutCaseStudyView({
               </p>
             </div>
 
-            {/* Item 4: Commercial Lift */}
+            {/* Item 4: Guided Purchase Confidence */}
             <div className="p-5 rounded-2xl bg-white border border-zinc-200/90 space-y-2.5 shadow-2xs hover:border-zinc-300 transition-colors">
               <div className="w-10 h-10 rounded-xl bg-zinc-100 text-zinc-800 flex items-center justify-center shrink-0">
                 <TrendingUp className="w-5 h-5 text-zinc-800" />
               </div>
-              <h5 className="text-sm sm:text-base font-bold text-zinc-950">+38.5% Conversion Lift</h5>
+              <h5 className="text-sm sm:text-base font-bold text-zinc-950">Guided Purchase Confidence</h5>
               <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed font-normal">
-                Shoppers asking sizing and compatibility questions converted at nearly double the baseline rate.
+                Helps shoppers resolve sizing and compatibility doubts directly inside the product journey.
               </p>
             </div>
           </div>
