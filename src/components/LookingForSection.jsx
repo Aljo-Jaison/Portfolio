@@ -42,7 +42,7 @@ export default function LookingForSection() {
                 href="#contact"
                 className="btn-secondary px-5 py-2.5 text-xs rounded-lg"
               >
-                Let's Book a Free Call
+                Let's Connect
               </a>
             </div>
           </div>

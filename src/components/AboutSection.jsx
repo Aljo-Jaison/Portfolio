@@ -63,7 +63,7 @@ export default function AboutSection() {
                 onClick={(e) => { e.preventDefault(); navigate('contact'); }}
                 className="btn-secondary px-4 sm:px-5 py-2.5 text-xs rounded-lg cursor-pointer"
               >
-                Let's Book a Free Call
+                Let's Connect
               </a>
               <a
                 href="/AljoKJ_UI_Designer_Resume.pdf"

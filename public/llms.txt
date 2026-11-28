@@ -1,13 +1,17 @@
 # Aljo K J — UI/UX & Product Designer Portfolio
 
 > Portfolio URL: https://aljokjportfolio.vercel.app/
+> Resume: https://aljokjportfolio.vercel.app/AljoKJ_UI_Designer_Resume.pdf
 > Email: aljojaisonk1@gmail.com
 > LinkedIn: https://www.linkedin.com/in/aljo-kj/
 > Behance: https://www.behance.net/aljojaison
 > GitHub: https://github.com/Aljo-Jaison
 
 ## About
-Aljo K J is a UI/UX & Product Designer with 1+ years of hands-on experience designing AI-powered SaaS interfaces, mobile learning products, and responsive web platforms across Figma and production frontend code (React, Tailwind CSS).
+Aljo K J is a UI/UX & Product Designer with 1+ years of hands-on experience designing AI-powered SaaS interfaces, mobile learning products, and responsive web platforms across Figma and production frontend code (HTML5, CSS3, JavaScript, React.js, Next.js, Tailwind CSS).
+
+### Tools & Stack
+Figma, Adobe Illustrator, Adobe Photoshop, Adobe After Effects, Adobe Premiere Pro, Unreal Engine, Blender, Canva, HTML5, CSS3, JavaScript, React.js, Next.js, GitHub, Vercel, ChatGPT, Claude, Antigravity.
 
 ### Experience
 - **Founding Product Designer – AI & SaaS** at Columsprout AI (Jan '26 – Present)

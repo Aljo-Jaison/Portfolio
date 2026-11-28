@@ -29,7 +29,7 @@ export default function WhenICanHelp() {
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 mb-8 sm:mb-10 md:mb-16">
           <div className="space-y-3 max-w-xl">
             <h2 className="text-3xl sm:text-4xl font-extrabold text-zinc-950 tracking-tight">
-              When I can help?
+              When can I help?
             </h2>
             <p className="text-zinc-500 text-xs sm:text-sm leading-relaxed">
               When you're building from scratch, scaling fast, or stuck in a design rut, I jump in with clarity, strategy, and craft.
@@ -39,7 +39,7 @@ export default function WhenICanHelp() {
                 href="#contact"
                 className="btn-secondary px-5 py-2.5 text-xs rounded-lg"
               >
-                Let's Book a Free Call
+                Let's Connect
               </a>
             </div>
           </div>

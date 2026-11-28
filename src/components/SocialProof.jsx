@@ -43,7 +43,7 @@ export default function SocialProof() {
       <div className="site-container text-center mb-5 sm:mb-6 md:mb-8">
         {/* Caption */}
         <p className="text-xs font-bold tracking-[0.22em] uppercase text-zinc-600">
-          A FEW OF THE PLACES I WORKED
+          TEAMS I'VE WORKED WITH
         </p>
       </div>
 
