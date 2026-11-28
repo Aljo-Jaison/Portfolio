@@ -66,8 +66,8 @@ export default function AboutSection() {
                 Let's Book a Free Call
               </a>
               <a
-                href="/resume.pdf"
-                download="Aljo_KJ_Resume.pdf"
+                href="/AljoKJ_UI_Designer_Resume.pdf"
+                download="AljoKJ_UI_Designer_Resume.pdf"
                 className="inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-2.5 rounded-lg text-xs font-semibold text-zinc-700 hover:text-zinc-950 hover:bg-zinc-50 border border-zinc-200/80 transition-all shadow-xs"
                 title="Download Resume"
               >

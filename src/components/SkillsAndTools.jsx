@@ -1,5 +1,6 @@
 import React from 'react';
 import { Layers, Compass, Code2, TrendingUp } from 'lucide-react';
+import SpotlightShineCard from './SpotlightShineCard';
 
 const specializations = [
   {
@@ -46,6 +47,28 @@ const specializations = [
   },
 ];
 
+// Technical Tools & Software Stack from Resume
+const softwareTools = [
+  { name: 'Figma', category: 'UI & Systems', logo: '/assets/tools/stack/figma.svg' },
+  { name: 'Illustrator', category: 'Vector & Brand', logo: '/assets/tools/stack/illustrator.svg' },
+  { name: 'Photoshop', category: 'Visual & Assets', logo: '/assets/tools/stack/photoshop.svg' },
+  { name: 'After Effects', category: 'Motion Graphics', logo: '/assets/tools/stack/aftereffects.svg' },
+  { name: 'Premiere Pro', category: 'Video Editing', logo: '/assets/tools/stack/premierepro.svg' },
+  { name: 'Unreal Engine', category: '3D & Interactive', logo: '/assets/tools/stack/unrealengine.svg' },
+  { name: 'Blender', category: '3D Modeling', logo: '/assets/tools/stack/blender.svg' },
+  { name: 'Canva', category: 'Quick Collateral', logo: '/assets/tools/stack/canva.svg' },
+  { name: 'HTML5', category: 'Semantic Web', logo: '/assets/tools/stack/html5.svg' },
+  { name: 'CSS3', category: 'Styling & Layout', logo: '/assets/tools/stack/css3.svg' },
+  { name: 'JavaScript', category: 'Interactivity', logo: '/assets/tools/stack/javascript.svg' },
+  { name: 'React.js', category: 'UI Engineering', logo: '/assets/tools/stack/react.svg' },
+  { name: 'Next.js', category: 'Web Framework', logo: '/assets/tools/stack/nextjs.svg' },
+  { name: 'GitHub', category: 'Version Control', logo: '/assets/tools/stack/github.svg' },
+  { name: 'Vercel', category: 'Deployment', logo: '/assets/tools/stack/vercel.svg' },
+  { name: 'ChatGPT', category: 'AI & Synthesis', logo: '/assets/tools/stack/chatgpt.svg' },
+  { name: 'Claude', category: 'AI & Prototyping', logo: '/assets/tools/stack/claude.svg' },
+  { name: 'Antigravity', category: 'Agentic IDE', logo: '/assets/tools/stack/antigravity.svg' },
+];
+
 export default function SkillsAndTools() {
   return (
     <section id="specialisations" className="py-12 sm:py-16 md:py-24 lg:py-28 bg-white border-t border-zinc-100">
@@ -80,14 +103,14 @@ export default function SkillsAndTools() {
           </div>
         </div>
 
-        {/* 2x3 White Rounded Cards Grid matching LookingForSection style */}
+        {/* 2x3 White Rounded Cards Grid with Spotlight & Shine Effect */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {specializations.map((spec, index) => {
             const Icon = spec.LucideIcon;
             return (
-              <div
+              <SpotlightShineCard
                 key={index}
-                className="bg-white rounded-2xl p-5 sm:p-7 md:p-8 border border-zinc-200/60 shadow-xs hover:border-zinc-300 hover:shadow-sm transition-all duration-200 flex flex-col justify-between group"
+                className="bg-white rounded-2xl p-5 sm:p-7 md:p-8 border border-zinc-200/70 shadow-xs hover:border-zinc-300 hover:shadow-md transition-all duration-200"
               >
                 {/* Card Top: Icon & Role Badge */}
                 <div>
@@ -119,9 +142,49 @@ export default function SkillsAndTools() {
                     </p>
                   </div>
                 </div>
-              </div>
+              </SpotlightShineCard>
             );
           })}
+        </div>
+
+        {/* Tools & Software Stack Strip */}
+        <div className="mt-12 sm:mt-16 pt-10 sm:pt-12 border-t border-zinc-100 space-y-6">
+          <div>
+            <h3 className="text-xl sm:text-2xl font-extrabold text-zinc-950 tracking-tight">
+              Tools & Stack I Work With
+            </h3>
+          </div>
+
+          <div className="flex flex-wrap justify-center gap-3.5 sm:gap-4">
+            {softwareTools.map((tool) => (
+              <SpotlightShineCard
+                key={tool.name}
+                spotlightColor="rgba(24, 24, 27, 0.08)"
+                className="w-[calc(50%-0.45rem)] sm:w-[calc(33.333%-0.7rem)] md:w-[calc(25%-0.75rem)] lg:w-[calc(16.666%-0.85rem)] bg-white rounded-2xl p-4 border border-zinc-200/80 shadow-2xs hover:border-zinc-300 hover:shadow-md transition-all duration-300 cursor-default"
+              >
+                <div className="flex flex-col items-center text-center space-y-3 py-1">
+                  {/* Greyed-out by default, full OG brand color on hover */}
+                  <div className="w-11 h-11 rounded-xl bg-zinc-50/90 border border-zinc-200/60 flex items-center justify-center p-2 transition-all duration-300 group-hover:bg-white group-hover:scale-105 group-hover:border-zinc-300/80 shadow-2xs">
+                    <img
+                      src={tool.logo}
+                      alt={`${tool.name} logo`}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full h-full object-contain filter grayscale opacity-60 transition-all duration-300 group-hover:grayscale-0 group-hover:opacity-100"
+                    />
+                  </div>
+                  <div className="space-y-0.5">
+                    <div className="text-xs sm:text-sm font-bold text-zinc-900 tracking-tight">
+                      {tool.name}
+                    </div>
+                    <div className="text-[11px] font-medium text-zinc-400 group-hover:text-zinc-600 transition-colors">
+                      {tool.category}
+                    </div>
+                  </div>
+                </div>
+              </SpotlightShineCard>
+            ))}
+          </div>
         </div>
 
       </div>

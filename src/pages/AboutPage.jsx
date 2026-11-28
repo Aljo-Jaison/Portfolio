@@ -13,11 +13,11 @@ export default function AboutPage() {
       {/* About Section: Bio, Portrait Illustration & Milestones */}
       <AboutSection />
 
+      {/* Capabilities & Toolchain Bento (Positioned before chronological journey for faster recruiter scanning) */}
+      <SkillsAndTools />
+
       {/* "My journey through design" with animated car & timeline */}
       <JourneySection />
-
-      {/* Capabilities & Toolchain Bento */}
-      <SkillsAndTools />
 
       {/* About Page Footer CTA */}
       <section className="py-12 sm:py-16 md:py-20 bg-zinc-50 border-t border-zinc-200/70">

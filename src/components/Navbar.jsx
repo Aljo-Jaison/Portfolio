@@ -153,8 +153,8 @@ export default function Navbar() {
             }`}
           >
             <a
-              href="/resume.pdf"
-              download="Aljo_KJ_Resume.pdf"
+              href="/AljoKJ_UI_Designer_Resume.pdf"
+              download="AljoKJ_UI_Designer_Resume.pdf"
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-zinc-200/80 text-xs font-semibold text-zinc-700 hover:text-zinc-950 hover:border-zinc-300 hover:bg-zinc-50/80 transition-all shadow-xs whitespace-nowrap"
               title="Download Resume"
             >
@@ -197,8 +197,8 @@ export default function Navbar() {
           {/* Mobile Resume Button - visible when not on about page AND mobile menu is closed */}
           {currentPage !== 'about' && !mobileMenuOpen && (
             <a
-              href="/resume.pdf"
-              download="Aljo_KJ_Resume.pdf"
+              href="/AljoKJ_UI_Designer_Resume.pdf"
+              download="AljoKJ_UI_Designer_Resume.pdf"
               className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-zinc-200 text-xs font-semibold text-zinc-700 hover:text-zinc-950 whitespace-nowrap animate-in fade-in duration-150"
               title="Download Resume"
             >
@@ -240,8 +240,8 @@ export default function Navbar() {
           })}
 
           <a 
-            href="/resume.pdf" 
-            download="Aljo_KJ_Resume.pdf"
+            href="/AljoKJ_UI_Designer_Resume.pdf" 
+            download="AljoKJ_UI_Designer_Resume.pdf"
             onClick={() => setMobileMenuOpen(false)}
             className="flex items-center justify-between font-medium text-zinc-700 hover:text-zinc-950 py-1.5 cursor-pointer"
           >
