@@ -3,6 +3,7 @@ import Hero from '../components/Hero';
 import SocialProof from '../components/SocialProof';
 import WhenICanHelp from '../components/WhenICanHelp';
 import LookingForSection from '../components/LookingForSection';
+import HowIWorkSection from '../components/HowIWorkSection';
 import { useNavigation } from '../context/NavigationContext';
 import { ArrowRight, Send } from 'lucide-react';
 
@@ -20,8 +21,11 @@ export default function HomePage() {
       {/* "When I can help?" with 2x2 grid & ringing clock illustration */}
       <WhenICanHelp />
 
-      {/* "Are you’re looking for.." with 2x2 white cards & cap/glasses illustration */}
+      {/* "Are you looking for.." with 2x2 white cards & cap/glasses illustration */}
       <LookingForSection />
+
+      {/* Minimal Two-Column Design Approach Accordion */}
+      <HowIWorkSection />
 
       {/* Next Step Navigation Banner */}
       <section className="py-12 sm:py-16 md:py-20 bg-zinc-50 border-t border-zinc-200/70">

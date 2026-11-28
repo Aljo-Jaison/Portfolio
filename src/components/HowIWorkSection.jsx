@@ -77,25 +77,30 @@ export default function HowIWorkSection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
           
           {/* Left Column (~35%): Section Introduction */}
-          <div className="lg:col-span-4 space-y-4 lg:sticky lg:top-28">
-            <span className="inline-block text-xs font-semibold tracking-[0.18em] uppercase text-zinc-400">
-              Design Approach
-            </span>
+          <div className="lg:col-span-4 space-y-5 lg:sticky lg:top-28">
+            <div className="space-y-4">
+              <h2
+                id="how-i-work-heading"
+                className="text-3xl sm:text-4xl lg:text-[40px] font-semibold text-zinc-950 tracking-tight leading-[1.12]"
+              >
+                A little more about how I work.
+              </h2>
 
-            <h2
-              id="how-i-work-heading"
-              className="text-3xl sm:text-4xl lg:text-[40px] font-semibold text-zinc-950 tracking-tight leading-[1.12]"
-            >
-              A little more about how I work.
-            </h2>
+              <p className="text-sm sm:text-[15px] text-zinc-600 leading-[1.65]">
+                Beyond the interfaces, here's a closer look at how I approach problems, make decisions and collaborate to build meaningful products.
+              </p>
+            </div>
 
-            <p className="text-sm sm:text-[15px] text-zinc-600 leading-[1.65]">
-              Beyond the interfaces, here's a closer look at how I approach problems, make decisions and collaborate to build meaningful products.
-            </p>
-
-            <p className="pt-2 text-xs font-medium text-zinc-400 tracking-wide">
-              Curiosity, collaboration and intentional design.
-            </p>
+            {/* Larger Editorial Line-Art Illustration below heading */}
+            <div className="pt-2 w-44 h-44 sm:w-52 sm:h-52 lg:w-56 lg:h-56 select-none">
+              <img
+                src="/assets/sections/how-i-work.webp"
+                alt="Design thinking and collaboration illustration"
+                loading="lazy"
+                decoding="async"
+                className="w-full h-full object-contain"
+              />
+            </div>
           </div>
 
           {/* Right Column (~65%): Minimal Accessible Accordion */}
