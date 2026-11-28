@@ -1,9 +1,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { Writable } from 'node:stream';
 import { fileURLToPath } from 'node:url';
 import { createServer } from 'vite';
 import React from 'react';
-import { renderToString } from 'react-dom/server';
+import { renderToPipeableStream } from 'react-dom/server';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
@@ -66,42 +67,39 @@ function injectRouteMeta(html, { route, title, description }) {
   const canonicalUrl = `${BASE_URL}${route === '/' ? '/' : route}`;
   return html
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${title}</title>`)
-    .replace(
-      /(<meta name="title" content=")[^"]*(")/,
-      `$1${title}$2`
-    )
-    .replace(
-      /(<meta name="description" content=")[^"]*(")/,
-      `$1${description}$2`
-    )
-    .replace(
-      /(<link rel="canonical" href=")[^"]*(")/,
-      `$1${canonicalUrl}$2`
-    )
-    .replace(
-      /(<meta property="og:url" content=")[^"]*(")/,
-      `$1${canonicalUrl}$2`
-    )
-    .replace(
-      /(<meta property="og:title" content=")[^"]*(")/,
-      `$1${title}$2`
-    )
-    .replace(
-      /(<meta property="og:description" content=")[^"]*(")/,
-      `$1${description}$2`
-    )
-    .replace(
-      /(<meta name="twitter:url" content=")[^"]*(")/,
-      `$1${canonicalUrl}$2`
-    )
-    .replace(
-      /(<meta name="twitter:title" content=")[^"]*(")/,
-      `$1${title}$2`
-    )
-    .replace(
-      /(<meta name="twitter:description" content=")[^"]*(")/,
-      `$1${description}$2`
-    );
+    .replace(/(<meta name="title" content=")[^"]*(")/, `$1${title}$2`)
+    .replace(/(<meta name="description" content=")[^"]*(")/, `$1${description}$2`)
+    .replace(/(<link rel="canonical" href=")[^"]*(")/, `$1${canonicalUrl}$2`)
+    .replace(/(<meta property="og:url" content=")[^"]*(")/, `$1${canonicalUrl}$2`)
+    .replace(/(<meta property="og:title" content=")[^"]*(")/, `$1${title}$2`)
+    .replace(/(<meta property="og:description" content=")[^"]*(")/, `$1${description}$2`)
+    .replace(/(<meta name="twitter:url" content=")[^"]*(")/, `$1${canonicalUrl}$2`)
+    .replace(/(<meta name="twitter:title" content=")[^"]*(")/, `$1${title}$2`)
+    .replace(/(<meta name="twitter:description" content=")[^"]*(")/, `$1${description}$2`);
+}
+
+function renderAppToHtml(element) {
+  return new Promise((resolve, reject) => {
+    const chunks = [];
+    const writable = new Writable({
+      write(chunk, _encoding, callback) {
+        chunks.push(Buffer.from(chunk));
+        callback();
+      },
+    });
+    writable.on('finish', () => {
+      resolve(Buffer.concat(chunks).toString('utf-8'));
+    });
+
+    const { pipe } = renderToPipeableStream(element, {
+      onAllReady() {
+        pipe(writable);
+      },
+      onError(err) {
+        reject(err);
+      },
+    });
+  });
 }
 
 async function main() {
@@ -120,7 +118,7 @@ async function main() {
 
     for (const item of ROUTES) {
       globalThis.__SSR_PATH__ = item.route;
-      const appHtml = renderToString(React.createElement(App));
+      const appHtml = await renderAppToHtml(React.createElement(App));
       let pageHtml = injectRouteMeta(template, item);
       pageHtml = pageHtml.replace('<div id="root"></div>', `<div id="root">${appHtml}</div>`);
 

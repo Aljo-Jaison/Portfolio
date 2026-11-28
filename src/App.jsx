@@ -1,13 +1,22 @@
-import React from 'react';
+import React, { Suspense, lazy } from 'react';
 import { NavigationProvider, useNavigation } from './context/NavigationContext';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import FloatingScrollToTop from './components/FloatingScrollToTop';
 import HomePage from './pages/HomePage';
-import WorksPage from './pages/WorksPage';
-import CaseStudyPage from './pages/CaseStudyPage';
-import AboutPage from './pages/AboutPage';
-import ContactPage from './pages/ContactPage';
+
+const WorksPage = lazy(() => import('./pages/WorksPage'));
+const CaseStudyPage = lazy(() => import('./pages/CaseStudyPage'));
+const AboutPage = lazy(() => import('./pages/AboutPage'));
+const ContactPage = lazy(() => import('./pages/ContactPage'));
+
+function PageFallback() {
+  return (
+    <div className="min-h-[60vh] flex items-center justify-center bg-white">
+      <div className="w-6 h-6 rounded-full border-2 border-zinc-200 border-t-zinc-950 animate-spin" />
+    </div>
+  );
+}
 
 function PageContent() {
   const { currentPage, mobileMenuOpen } = useNavigation();
@@ -20,11 +29,13 @@ function PageContent() {
           : ''
       }`}
     >
-      {currentPage === 'home' && <HomePage />}
-      {currentPage === 'works' && <WorksPage />}
-      {currentPage === 'case-study' && <CaseStudyPage />}
-      {currentPage === 'about' && <AboutPage />}
-      {currentPage === 'contact' && <ContactPage />}
+      <Suspense fallback={<PageFallback />}>
+        {currentPage === 'home' && <HomePage />}
+        {currentPage === 'works' && <WorksPage />}
+        {currentPage === 'case-study' && <CaseStudyPage />}
+        {currentPage === 'about' && <AboutPage />}
+        {currentPage === 'contact' && <ContactPage />}
+      </Suspense>
     </main>
   );
 }

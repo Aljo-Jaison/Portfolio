@@ -17,6 +17,8 @@ const projectCards = [
     buttonBg: 'bg-[#D6CFB6] hover:bg-[#CFC9A8]',
     buttonTextCol: 'text-zinc-950',
     logoSrc: '/assets/clients/columsprout.webp',
+    heroImage: '/assets/case-studies/columsprout/columsprout-hero-mockup-hd.webp',
+    isNdaMockup: true,
     tags: ['B2B SaaS', 'AI Commerce', '0 → 1 Product', 'Founding Designer'],
   },
   {
@@ -33,6 +35,7 @@ const projectCards = [
     buttonBg: 'bg-[#E0F2FE] hover:bg-[#BAE6FD]',
     buttonTextCol: 'text-sky-950',
     logoSrc: '/assets/clients/tutoz.webp',
+    heroImage: '/assets/case-studies/tutoz/tutoz-hero-mockup.webp',
     tags: ['EdTech', 'AI Learning App', 'IIT Palakkad', 'STEM Education'],
   },
   {
@@ -49,6 +52,7 @@ const projectCards = [
     buttonBg: 'bg-[#DCFCE7] hover:bg-[#BBF7D0]',
     buttonTextCol: 'text-emerald-950',
     logoSrc: '/assets/clients/ceknpy.webp',
+    heroImage: '/assets/case-studies/cek/cek-hero-macbook-mockup.webp',
     tags: ['Higher Education', 'Institutional Portal', 'UI/UX Redesign', 'WCAG 2.2 AA'],
   },
   {
@@ -65,6 +69,7 @@ const projectCards = [
     buttonBg: 'bg-[#F9B706] hover:bg-[#D89B05]',
     buttonTextCol: 'text-[#0A2643]',
     logoSrc: '/assets/clients/mkskab.webp',
+    heroImage: '/assets/case-studies/mkskab/mkskab-hero-macbook-mockup.webp',
     tags: ['Industrial Contracting', 'Heavy Equipment Fleet', 'Civil Engineering', 'Corporate Web'],
   },
 ];
@@ -176,36 +181,38 @@ export default function StackedProjectsSection() {
 
                   </div>
 
-                  {/* Right Column: White Mockup Card with Logo */}
+                  {/* Right Column: Case Study Hero Mockup Preview */}
                   <div className="lg:col-span-6 flex items-center justify-center">
-                    <div className="w-full bg-white rounded-2xl shadow-sm border border-zinc-200/60 p-6 sm:p-10 aspect-[4/3] flex flex-col justify-between relative group hover:shadow-md transition-shadow">
-                      
-                      {/* Browser Mockup Top Bar */}
-                      <div className="flex items-center justify-between self-stretch pb-3 border-b border-zinc-100">
-                        <div className="flex items-center gap-1.5">
-                          <span className="w-2.5 h-2.5 rounded-full bg-[#EF4444]"></span>
-                          <span className="w-2.5 h-2.5 rounded-full bg-[#F59E0B]"></span>
-                          <span className="w-2.5 h-2.5 rounded-full bg-[#10B981]"></span>
-                        </div>
-                        <div className="flex items-center gap-1.5 text-[11px] font-medium text-zinc-400">
-                          <span>{card.domain}</span>
-                          <ExternalLink className="w-3 h-3 text-zinc-300 group-hover:text-zinc-600 transition-colors" />
-                        </div>
-                      </div>
-
-                      {/* Centered Brand Logo */}
-                      <div className="flex-1 flex items-center justify-center py-6 px-4">
+                    <div
+                      onClick={() => openCaseStudy(card.id)}
+                      role="button"
+                      tabIndex={0}
+                      onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openCaseStudy(card.id); } }}
+                      className="w-full bg-white rounded-2xl shadow-sm border border-zinc-200/70 p-4 sm:p-6 aspect-[4/3] flex flex-col justify-between relative group hover:shadow-md hover:border-zinc-300 transition-all duration-300 cursor-pointer"
+                    >
+                      {/* Hero Device Mockup */}
+                      <div className="flex-1 flex flex-col items-center justify-center overflow-hidden py-2 px-2">
                         <img 
-                          src={card.logoSrc} 
-                          alt={card.title}
-                          className="max-h-20 sm:max-h-24 max-w-[220px] sm:max-w-[280px] w-auto object-contain transition-transform duration-300 group-hover:scale-105 drop-shadow-2xs"
+                          src={card.heroImage} 
+                          alt={`${card.title} product mockup`}
+                          loading="lazy"
+                          decoding="async"
+                          className="max-h-full max-w-full w-auto h-auto object-contain transition-transform duration-300 group-hover:scale-[1.03] drop-shadow-sm"
                         />
+                        {card.isNdaMockup && (
+                          <span className="mt-1.5 text-[10px] text-zinc-400 font-medium tracking-tight">
+                            * Representative mockup (production screens under NDA)
+                          </span>
+                        )}
                       </div>
 
-                      {/* Bottom Domain / Subtitle Indicator */}
-                      <div className="pt-2 border-t border-zinc-100 text-center">
-                        <span className="text-[11px] sm:text-xs font-semibold text-zinc-500 tracking-wide uppercase">
+                      {/* Bottom Domain / Tagline Indicator */}
+                      <div className="pt-2.5 border-t border-zinc-100 flex items-center justify-between gap-2">
+                        <span className="text-[11px] sm:text-xs font-semibold text-zinc-500 tracking-wide uppercase truncate">
                           {card.tagline}
+                        </span>
+                        <span className="text-[11px] font-medium text-zinc-400 shrink-0">
+                          {card.domain}
                         </span>
                       </div>
                     </div>

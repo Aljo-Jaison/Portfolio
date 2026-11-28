@@ -1,15 +1,16 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, Suspense, lazy } from 'react';
 import { useNavigation } from '../context/NavigationContext';
 import { caseStudies } from '../data/caseStudiesData';
-import CaseStudyScreenMockup from '../components/CaseStudyScreenMockups';
-import CekCaseStudyView from '../components/case-studies/CekCaseStudyView';
-import TutozCaseStudyView from '../components/case-studies/TutozCaseStudyView';
-import MkskabCaseStudyView from '../components/case-studies/MkskabCaseStudyView';
-import ColumsproutCaseStudyView from '../components/case-studies/ColumsproutCaseStudyView';
 import { 
   ArrowLeft, ArrowRight, ExternalLink, CheckCircle2, 
   Layers, Code2, ArrowUpRight
 } from 'lucide-react';
+
+const CaseStudyScreenMockup = lazy(() => import('../components/CaseStudyScreenMockups'));
+const CekCaseStudyView = lazy(() => import('../components/case-studies/CekCaseStudyView'));
+const TutozCaseStudyView = lazy(() => import('../components/case-studies/TutozCaseStudyView'));
+const MkskabCaseStudyView = lazy(() => import('../components/case-studies/MkskabCaseStudyView'));
+const ColumsproutCaseStudyView = lazy(() => import('../components/case-studies/ColumsproutCaseStudyView'));
 
 export default function CaseStudyPage() {
   const { selectedCaseStudy, navigate, openCaseStudy } = useNavigation();
@@ -33,6 +34,13 @@ export default function CaseStudyPage() {
 
   return (
     <div className="w-full bg-white text-zinc-900 min-h-screen">
+      <Suspense
+        fallback={
+          <div className="min-h-[60vh] flex items-center justify-center bg-white">
+            <div className="w-6 h-6 rounded-full border-2 border-zinc-200 border-t-zinc-950 animate-spin" />
+          </div>
+        }
+      >
       
       {/* If CEK, Tutoz, MK SKAB, or Columsprout project, render the bespoke case study view */}
       {currentId === 'ceknpy' ? (
@@ -552,7 +560,7 @@ export default function CaseStudyPage() {
       </section>
       </>
     )}
-
+      </Suspense>
     </div>
   );
 }

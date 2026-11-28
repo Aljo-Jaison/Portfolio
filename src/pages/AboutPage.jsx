@@ -2,6 +2,7 @@ import React from 'react';
 import AboutSection from '../components/AboutSection';
 import JourneySection from '../components/JourneySection';
 import SkillsAndTools from '../components/SkillsAndTools';
+import HowIWorkSection from '../components/HowIWorkSection';
 import { useNavigation } from '../context/NavigationContext';
 import { ArrowRight, Layers, Calendar } from 'lucide-react';
 
@@ -18,6 +19,9 @@ export default function AboutPage() {
 
       {/* "My journey through design" with animated car & timeline */}
       <JourneySection />
+
+      {/* Minimal Two-Column Design Approach Accordion */}
+      <HowIWorkSection />
 
       {/* About Page Footer CTA */}
       <section className="py-12 sm:py-16 md:py-20 bg-zinc-50 border-t border-zinc-200/70">
