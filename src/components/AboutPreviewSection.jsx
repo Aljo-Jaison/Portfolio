@@ -50,7 +50,7 @@ export default function AboutPreviewSection() {
                   alt="Aljo K J — Product Designer"
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-full object-contain filter grayscale transition-all duration-500 ease-out group-hover:grayscale-0 group-hover:scale-[1.02]"
+                  className="w-full h-full object-contain filter grayscale-0 lg:grayscale transition-all duration-500 ease-out lg:group-hover:grayscale-0 group-hover:scale-[1.02]"
                 />
               </div>
             </div>
