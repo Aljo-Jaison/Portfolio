@@ -2,9 +2,8 @@ import React from 'react';
 import AboutSection from '../components/AboutSection';
 import JourneySection from '../components/JourneySection';
 import SkillsAndTools from '../components/SkillsAndTools';
-import HowIWorkSection from '../components/HowIWorkSection';
 import { useNavigation } from '../context/NavigationContext';
-import { ArrowRight, Layers, Calendar } from 'lucide-react';
+import { ArrowRight, Layers, Mail } from 'lucide-react';
 
 export default function AboutPage() {
   const { navigate } = useNavigation();
@@ -19,9 +18,6 @@ export default function AboutPage() {
 
       {/* "My journey through design" with animated car & timeline */}
       <JourneySection />
-
-      {/* Minimal Two-Column Design Approach Accordion */}
-      <HowIWorkSection />
 
       {/* About Page Footer CTA */}
       <section className="py-12 sm:py-16 md:py-20 bg-zinc-50 border-t border-zinc-200/70">
@@ -55,9 +51,9 @@ export default function AboutPage() {
                 onClick={() => navigate('contact')}
                 className="btn-primary px-5 py-2.5 text-xs sm:text-sm rounded-lg inline-flex items-center gap-2 cursor-pointer"
               >
-                <Calendar className="w-4 h-4" />
-                <span>Get In Touch / Book Call</span>
-                <ArrowRight className="w-4 h-4" />
+                <Mail className="w-4 h-4" aria-hidden="true" />
+                <span>Get in Touch</span>
+                <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </button>
             </div>
           </div>

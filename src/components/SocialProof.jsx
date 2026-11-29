@@ -42,8 +42,8 @@ export default function SocialProof() {
     <section className="py-8 sm:py-10 md:py-12 bg-white border-t border-zinc-100 overflow-hidden select-none">
       <div className="site-container text-center mb-5 sm:mb-6 md:mb-8">
         {/* Caption */}
-        <p className="text-xs font-bold tracking-[0.22em] uppercase text-zinc-600">
-          TEAMS I'VE WORKED WITH
+        <p className="text-xs font-bold tracking-[0.22em] uppercase text-zinc-700">
+          TEAMS AND ORGANIZATIONS I'VE WORKED WITH
         </p>
       </div>
 

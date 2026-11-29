@@ -74,31 +74,31 @@ const projectCards = [
   },
 ];
 
-export default function StackedProjectsSection() {
-  const { openCaseStudy } = useNavigation();
+export default function StackedProjectsSection({
+  title = "Products I've worked on",
+  subtitle = 'Worked closely with the clients to understand their business goals and the needs of their target audience, designing interfaces that solved core problems and elevated their brand.',
+  excludeIds = [],
+  limit = null,
+  showViewAllCta = false,
+}) {
+  const { openCaseStudy, navigate } = useNavigation();
+
+  const filteredCards = projectCards.filter((card) => !excludeIds.includes(card.id));
+  const visibleCards = limit ? filteredCards.slice(0, limit) : filteredCards;
+
   return (
     <section id="works" className="py-12 sm:py-16 md:py-24 lg:py-28 bg-white border-t border-zinc-100">
       <div className="site-container">
         
-        {/* Section Header with Sketchpad Illustration matching reference */}
-        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 mb-8 sm:mb-10 md:mb-16">
-          <div className="space-y-3 max-w-xl">
+        {/* Section Header with Sketchpad Illustration */}
+        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 mb-8 sm:mb-10 md:mb-14">
+          <div className="space-y-3 flex-1 max-w-3xl">
             <h2 className="text-3xl sm:text-4xl font-extrabold text-zinc-950 tracking-tight">
-              Products I've worked on
+              {title}
             </h2>
-            <p className="text-zinc-600 text-xs sm:text-sm leading-relaxed">
-              Worked closely with the clients to understand their business goals and the needs of their target audience, designing interfaces that solved core problems and elevated their brand.
+            <p className="text-zinc-600 text-sm sm:text-base leading-relaxed">
+              {subtitle}
             </p>
-            <div className="pt-2">
-              <a
-                href="https://www.behance.net/aljojaison"
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center px-4 py-2 rounded-lg border border-zinc-200 text-zinc-900 text-xs font-semibold hover:bg-zinc-50 hover:border-zinc-300 transition-colors shadow-xs"
-              >
-                View All Design Works
-              </a>
-            </div>
           </div>
 
           {/* Sketchpad / Notepad Illustration */}
@@ -112,15 +112,15 @@ export default function StackedProjectsSection() {
         </div>
 
         {/* Scrollable Stack Container */}
-        <div className="relative pb-6 sm:pb-12 lg:pb-24">
-          {projectCards.map((card, index) => (
+        <div className="relative pb-2">
+          {visibleCards.map((card, index) => (
             <div
               key={card.id}
               style={{
                 zIndex: index + 10,
                 '--card-top': `${80 + index * 42}px`,
               }}
-              className={`relative lg:sticky top-auto lg:top-[var(--card-top)] ${card.bgCard} rounded-2xl sm:rounded-3xl border border-zinc-200/50 shadow-[0_12px_36px_rgba(0,0,0,0.04)] mb-6 sm:mb-8 lg:mb-14 transition-all duration-300 overflow-hidden`}
+              className={`relative lg:sticky top-auto lg:top-[var(--card-top)] ${card.bgCard} rounded-2xl sm:rounded-3xl border border-zinc-200/50 shadow-[0_12px_36px_rgba(0,0,0,0.04)] mb-6 sm:mb-8 lg:mb-12 last:mb-0 transition-all duration-300 overflow-hidden`}
             >
               <div className="p-5 sm:p-8 lg:p-12">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
@@ -223,6 +223,19 @@ export default function StackedProjectsSection() {
             </div>
           ))}
         </div>
+
+        {showViewAllCta && (
+          <div className="mt-6 sm:mt-8 flex justify-center">
+            <button
+              type="button"
+              onClick={() => navigate('works')}
+              className="btn-primary px-7 py-3.5 text-sm rounded-xl inline-flex items-center gap-2.5 shadow-sm group cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-950 focus-visible:ring-offset-2"
+            >
+              <span>View all works</span>
+              <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+            </button>
+          </div>
+        )}
 
       </div>
     </section>

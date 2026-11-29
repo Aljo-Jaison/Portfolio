@@ -52,7 +52,7 @@ export default function SpotlightShineCard({
       />
 
       {/* Card Content */}
-      <div className="relative z-10 h-full flex flex-col justify-between">
+      <div className="relative z-10 w-full h-full flex flex-col justify-between">
         {children}
       </div>
     </div>

@@ -15,27 +15,27 @@ const BASE_URL = 'https://aljokjportfolio.vercel.app';
 const ROUTES = [
   {
     route: '/',
-    title: 'Aljo K J — UI/UX & Product Designer | Portfolio',
+    title: 'Aljo K J — Product Designer | AI, SaaS & Design Systems',
     description:
-      'Portfolio of Aljo K J, UI/UX & Product Designer crafting scalable design systems, AI SaaS products, and accessible web experiences.',
+      'Aljo K J turns complex digital workflows into intuitive experiences across AI products, SaaS platforms, and scalable design systems.',
   },
   {
     route: '/works',
-    title: 'Case Studies & Works | Aljo K J — UI/UX & Product Designer',
+    title: 'Work & Case Studies | Aljo K J — Product Designer',
     description:
       'Explore product design case studies by Aljo K J across AI commerce (Columsprout AI), EdTech (Tutoz), institutional web (CEK), and B2B engineering (MK SKAB).',
   },
   {
     route: '/about',
-    title: 'About Me & Journey | Aljo K J — UI/UX & Product Designer',
+    title: 'About | Aljo K J — Product Designer',
     description:
-      'Learn about Aljo K J’s design background, leadership in IEEE & GDG, toolchain, and approach to human-centered product design.',
+      'A little about Aljo K J — Product Designer with a background in Computer Science Engineering designing across AI products, SaaS, mobile apps, and scalable systems.',
   },
   {
     route: '/contact',
-    title: 'Contact & Discovery Call | Aljo K J — UI/UX & Product Designer',
+    title: 'Contact | Aljo K J — Product Designer',
     description:
-      'Get in touch with Aljo K J for product design roles, freelance collaborations, or discovery calls.',
+      'Connect with Aljo K J via email or view résumé for product design and UI/UX roles and collaborations.',
   },
   {
     route: '/case-study/columsprout',

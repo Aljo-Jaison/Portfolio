@@ -3,39 +3,39 @@ import { Sparkles } from 'lucide-react';
 
 const processSteps = [
   {
-    step: 'Step 1/6',
-    title: 'Understand the Problem',
-    description: 'Clarify the business goals, user needs, technical constraints, and KPIs.',
+    step: 'Principle 1/6',
+    title: 'Understand before solving',
+    description: 'Clarify the business goals, user needs, technical constraints, and KPIs before jumping into solutions.',
     bg: 'bg-[#FDF2F7]',
   },
   {
-    step: 'Step 2/6',
-    title: 'Define the Experience',
-    description: 'Map the user flow, define primary actions, identify edge cases.',
+    step: 'Principle 2/6',
+    title: 'Identify the most important user journey',
+    description: 'Map the core user flow, prioritize primary actions, and account for critical edge cases.',
     bg: 'bg-[#FAF1E8]',
   },
   {
-    step: 'Step 3/6',
-    title: 'Wireframe the Structure',
-    description: 'Start laying out the interface without getting lost in visual designs.',
+    step: 'Principle 3/6',
+    title: 'Explore alternatives before committing',
+    description: 'Lay out and compare structural directions early without getting lost in premature visual polish.',
     bg: 'bg-[#EBF4ED]',
   },
   {
-    step: 'Step 4/6',
-    title: 'Design the Interface',
-    description: 'Apply design systems, colors, typography, spacing, and visual hierarchy.',
+    step: 'Principle 4/6',
+    title: 'Establish clarity and consistency',
+    description: 'Apply design systems, accessible color contrast, typography, spacing, and clear visual hierarchy.',
     bg: 'bg-[#F5EBE6]',
   },
   {
-    step: 'Step 5/6',
-    title: 'Prototype & Test',
-    description: 'Create interactive flows and test with real users or stakeholders.',
+    step: 'Principle 5/6',
+    title: 'Validate assumptions with appropriate evidence',
+    description: 'Create interactive prototypes and test with real users or stakeholders to catch friction early.',
     bg: 'bg-[#EEF0FA]',
   },
   {
-    step: 'Step 6/6',
-    title: 'Handoff & Iterate',
-    description: 'Deliver specs to devs, support implementation, & iterate based on user data.',
+    step: 'Principle 6/6',
+    title: 'Stay involved through implementation',
+    description: 'Deliver developer-ready specs, support engineering handoff, and iterate based on real usage.',
     bg: 'bg-[#FDF0F4]',
   },
 ];
@@ -45,14 +45,14 @@ export default function DesignProcess() {
     <section id="process" className="py-12 sm:py-16 md:py-24 lg:py-28 bg-white border-t border-zinc-100">
       <div className="site-container">
         
-        {/* Header with Medal Ribbon Illustration matching screenshot */}
+        {/* Header with Medal Ribbon Illustration */}
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 mb-8 sm:mb-10 md:mb-14">
-          <div className="space-y-3 max-w-xl">
+          <div className="space-y-3 flex-1 max-w-3xl">
             <h2 className="text-3xl sm:text-4xl font-extrabold text-zinc-950 tracking-tight">
-              My Design Process
+              Design Principles
             </h2>
-            <p className="text-zinc-500 text-xs sm:text-sm leading-relaxed">
-              A user-centered, data-informed process, built to solve real problems, not just deliver pretty screens.
+            <p className="text-zinc-600 text-sm sm:text-base leading-relaxed">
+              A user-centered, evidence-informed approach built to solve real problems, not just deliver pretty screens.
             </p>
           </div>
 

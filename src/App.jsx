@@ -23,7 +23,9 @@ function PageContent() {
 
   return (
     <main
-      className={`flex-1 transition-[filter,opacity] duration-300 ease-out ${
+      id="main-content"
+      tabIndex={-1}
+      className={`flex-1 focus:outline-none transition-[filter,opacity] duration-300 ease-out ${
         mobileMenuOpen
           ? 'filter blur-[8px] opacity-65 md:filter-none md:opacity-100'
           : ''
@@ -61,6 +63,14 @@ function MainApp() {
 
   return (
     <div className="min-h-screen w-full bg-white text-zinc-900 selection:bg-zinc-950 selection:text-white flex flex-col font-sans relative">
+      {/* WCAG 2.2 Skip Navigation Link */}
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-zinc-950 focus:text-white focus:text-sm focus:font-semibold focus:shadow-lg"
+      >
+        Skip to main content
+      </a>
+
       {/* Universal Navbar across all pages (z-50) */}
       <Navbar />
 

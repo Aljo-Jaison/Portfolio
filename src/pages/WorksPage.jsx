@@ -2,7 +2,7 @@ import React from 'react';
 import StackedProjectsSection from '../components/StackedProjectsSection';
 import DesignProcess from '../components/DesignProcess';
 import { useNavigation } from '../context/NavigationContext';
-import { ArrowRight, UserCheck, Calendar } from 'lucide-react';
+import { ArrowRight, UserCheck, Mail } from 'lucide-react';
 
 export default function WorksPage() {
   const { navigate } = useNavigation();
@@ -47,9 +47,9 @@ export default function WorksPage() {
                 onClick={() => navigate('contact')}
                 className="btn-primary px-5 py-2.5 text-xs sm:text-sm rounded-lg inline-flex items-center gap-2 cursor-pointer"
               >
-                <Calendar className="w-4 h-4" />
-                <span>Book A Discovery Call</span>
-                <ArrowRight className="w-4 h-4" />
+                <Mail className="w-4 h-4" aria-hidden="true" />
+                <span>Get in Touch</span>
+                <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </button>
             </div>
           </div>

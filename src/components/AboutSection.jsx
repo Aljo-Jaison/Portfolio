@@ -1,28 +1,22 @@
 import React from 'react';
-import { Check, Download } from 'lucide-react';
+import { Check, Download, Compass, Layers, Code2 } from 'lucide-react';
 import { useNavigation } from '../context/NavigationContext';
 
-const trustMetrics = [
+const designIdentity = [
   {
-    iconSrc: '/assets/journey/contra.svg',
-    isBadge: false,
-    tag: 'Network',
-    title: 'LinkedIn Network',
-    description: 'Connecting with product creators, engineering teams, and founders globally.',
+    icon: Compass,
+    title: 'Curiosity',
+    description: 'Understanding why before deciding how.',
   },
   {
-    iconSrc: '/assets/journey/globe.svg',
-    isBadge: false,
-    tag: 'Experience',
-    title: '1+ Years Experience',
-    description: 'Hands-on design background shipping clean, user-centered digital products.',
+    icon: Layers,
+    title: 'Systems thinking',
+    description: 'Designing experiences that remain coherent as products evolve.',
   },
   {
-    iconSrc: '/assets/journey/cup.svg',
-    isBadge: false,
-    tag: 'Craft',
-    title: 'High-Fidelity UI/UX',
-    description: 'Dedicated to clean aesthetics, seamless usability, and meticulous attention to detail.',
+    icon: Code2,
+    title: 'Technical awareness',
+    description: 'Connecting thoughtful design with practical implementation.',
   },
 ];
 
@@ -45,131 +39,124 @@ export default function AboutSection() {
   const { navigate } = useNavigation();
 
   return (
-    <section id="about" className="py-12 sm:py-16 md:py-24 lg:py-28 bg-white border-t border-zinc-100">
+    <section id="about" aria-labelledby="about-heading" className="py-12 sm:py-16 md:py-24 lg:py-28 bg-white border-t border-zinc-100">
       <div className="site-container">
         
-        {/* Section Header matching When I Can Help & Are You Looking For */}
-        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 mb-8 sm:mb-10 md:mb-14">
-          <div className="space-y-3 max-w-xl">
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-zinc-950 tracking-tight">
-              About Me
-            </h2>
-            <p className="text-zinc-500 text-xs sm:text-sm leading-relaxed tracking-normal">
-              Passionate about clarity, design craft & user empowerment—turning complex design problems into intuitive, high-conversion products.
+        {/* Section Heading & Subtitle */}
+        <div className="mb-6 sm:mb-8">
+          <div className="space-y-3 max-w-3xl">
+            <h1 id="about-heading" className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-zinc-950 tracking-tight">
+              A little about me.
+            </h1>
+            <p className="text-zinc-600 text-sm sm:text-base leading-relaxed tracking-normal">
+              Designing at the intersection of human behavior, technology and clear digital experiences.
             </p>
-            <div className="pt-2 flex flex-wrap items-center gap-2.5 sm:gap-3">
+          </div>
+        </div>
+
+        {/* 1. CTAs + Editorial Biography (Left, flex-1) & Full Uncropped Studio Portrait (Right, tight gap) */}
+        <div className="flex flex-col lg:flex-row gap-6 sm:gap-8 items-center lg:items-start mb-6 sm:mb-8">
+          <div className="flex-1 w-full flex flex-col gap-6">
+            {/* CTA Row (Top aligns with top of Portrait on desktop) */}
+            <div className="flex flex-wrap items-center gap-2.5 sm:gap-3">
               <a
                 href="/contact"
                 onClick={(e) => { e.preventDefault(); navigate('contact'); }}
-                className="btn-secondary px-4 sm:px-5 py-2.5 text-xs rounded-lg cursor-pointer"
+                className="btn-secondary px-4 sm:px-5 py-2.5 text-xs sm:text-sm rounded-lg cursor-pointer"
               >
                 Let's Connect
               </a>
               <a
                 href="/AljoKJ_UI_Designer_Resume.pdf"
                 download="AljoKJ_UI_Designer_Resume.pdf"
-                className="inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-2.5 rounded-lg text-xs font-semibold text-zinc-700 hover:text-zinc-950 hover:bg-zinc-50 border border-zinc-200/80 transition-all shadow-xs"
-                title="Download Resume"
+                className="btn-primary inline-flex items-center gap-1.5 px-4 sm:px-5 py-2.5 rounded-lg text-xs sm:text-sm transition-all shadow-xs"
+                title="Download Resume (PDF)"
               >
-                <Download className="w-3.5 h-3.5 text-zinc-500" />
+                <Download className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>Download Resume</span>
               </a>
               <a
                 href="https://www.linkedin.com/in/aljo-kj/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-2.5 rounded-lg text-xs font-semibold text-zinc-700 hover:text-zinc-950 hover:bg-zinc-50 border border-zinc-200/80 transition-all shadow-xs"
+                className="inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold text-zinc-800 hover:text-zinc-950 hover:bg-zinc-50 border border-zinc-200/80 transition-all shadow-xs"
               >
                 <span>LinkedIn</span>
-                <span className="text-zinc-400">↗</span>
+                <span className="text-zinc-500" aria-hidden="true">↗</span>
               </a>
             </div>
-          </div>
 
-          {/* Designer Portrait Line Art Illustration */}
-          <div className="hidden md:flex items-center justify-center shrink-0 w-36 sm:w-44 md:w-48 h-28 sm:h-36">
-            <img 
-              src="/assets/sections/about-designer.webp" 
-              alt="Aljo K J Designer Portrait" 
-              className="w-full h-full object-contain"
-            />
-          </div>
-        </div>
-
-        {/* 1. Core Story Card */}
-        <div className="bg-white rounded-2xl p-5 sm:p-7 md:p-9 border border-zinc-200/60 shadow-xs hover:border-zinc-300 hover:shadow-sm transition-all duration-200 mb-6 sm:mb-8 space-y-6">
-          <div className="flex flex-wrap items-center justify-between gap-4 pb-5 border-b border-zinc-100">
-            <div className="flex items-center gap-2.5">
-              <span className="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
-              <span className="text-xs font-bold text-zinc-900 tracking-tight">
-                UI/UX Product Designer
-              </span>
-            </div>
-            <div className="flex items-center gap-1.5 text-xs font-semibold text-zinc-600">
-              <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
-              <span>1+ Years Product Design Experience</span>
-            </div>
-          </div>
-
-          <div className="space-y-4 text-xs sm:text-sm text-zinc-600 leading-relaxed tracking-normal">
-            <p>
-              Over the past 1+ years of hands-on design experience, I’ve collaborated with founders, product teams, and developers to transform ambitious concepts into usable, well-crafted products that solve real problems.
-            </p>
-            <p>
-              I believe great design isn't about unnecessary decoration or bloated animations. It’s about reducing cognitive friction, clarifying navigation, and giving users an effortless path to their goals.
-            </p>
-            <p>
-              With practical grounding in <strong className="font-semibold text-zinc-900">user research</strong>, <strong className="font-semibold text-zinc-900">information architecture</strong>, and <strong className="font-semibold text-zinc-900">developer-ready Figma design systems</strong>, I create intuitive digital platforms that align seamlessly with business goals.
-            </p>
-          </div>
-        </div>
-
-        {/* 2. Three Trust & Recognition Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-          {trustMetrics.map((item, index) => (
-            <div
-              key={index}
-              className="bg-white rounded-2xl p-6 sm:p-7 border border-zinc-200/60 shadow-xs hover:border-zinc-300 hover:shadow-sm transition-all duration-200 flex flex-col justify-between"
-            >
-              <div className="space-y-4">
-                <div className="flex items-center justify-between">
-                  <div className="w-10 h-10 rounded-xl bg-zinc-50 border border-zinc-200/60 flex items-center justify-center p-2 shadow-2xs">
-                    <img 
-                      src={item.iconSrc} 
-                      alt={item.title} 
-                      className="w-full h-full object-contain"
-                    />
-                  </div>
-                  <span className="text-xs font-bold tracking-wide uppercase px-2.5 py-1 rounded-md bg-zinc-50 border border-zinc-200/70 text-zinc-700">
-                    {item.tag}
-                  </span>
-                </div>
-
-                <div className="space-y-1.5">
-                  <h3 className="text-base font-bold text-zinc-950 tracking-tight">
-                    {item.title}
-                  </h3>
-                  <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed tracking-normal">
-                    {item.description}
-                  </p>
-                </div>
+            {/* Biography Card (Bottom aligns with bottom of Portrait on desktop) */}
+            <div className="flex-1 bg-white rounded-2xl p-6 sm:p-8 md:p-10 border border-zinc-200/70 shadow-xs flex flex-col justify-center">
+              <div className="w-full space-y-4 text-sm sm:text-base text-zinc-700 leading-[1.7] tracking-normal">
+                <p>
+                  I'm a <strong className="font-semibold text-zinc-950">Product Designer</strong> with a background in <strong className="font-semibold text-zinc-950">Computer Science Engineering</strong> and an interest in how <strong className="font-semibold text-zinc-950">design, technology and human behavior</strong> intersect.
+                </p>
+                <p>
+                  My experience spans <strong className="font-semibold text-zinc-950">AI-powered products</strong>, <strong className="font-semibold text-zinc-950">SaaS platforms</strong>, <strong className="font-semibold text-zinc-950">mobile applications</strong> and <strong className="font-semibold text-zinc-950">responsive web experiences</strong>. I enjoy understanding complex problems, <strong className="font-semibold text-zinc-950">making sense of ambiguity</strong> and turning ideas into experiences that feel clear and purposeful.
+                </p>
+                <p>
+                  My engineering background helps me approach design <strong className="font-semibold text-zinc-950">beyond the interface</strong> — considering how products are built, <strong className="font-semibold text-zinc-950">how systems scale</strong> and how design decisions translate into real experiences.
+                </p>
+                <p>
+                  I'm continuously learning, experimenting and refining my approach, with the belief that thoughtful design begins with <strong className="font-semibold text-zinc-950">curiosity</strong> and improves through <strong className="font-semibold text-zinc-950">collaboration</strong>.
+                </p>
               </div>
             </div>
-          ))}
+          </div>
+
+          {/* Full Uncropped Designer Portrait (75% scale, 3:4 natural ratio, Grayscale -> Color on hover) */}
+          <div className="shrink-0 w-full lg:w-auto flex justify-center lg:justify-end">
+            <div className="w-[75%] max-w-[260px] sm:max-w-[280px] lg:w-[290px] aspect-[3/4] rounded-2xl overflow-hidden bg-zinc-100 border border-zinc-200/80 shadow-sm select-none group">
+              <img 
+                src="/assets/sections/aljo-portrait.webp" 
+                alt="Aljo K J — Product Designer" 
+                className="w-full h-full object-contain filter grayscale transition-all duration-500 ease-out group-hover:grayscale-0 group-hover:scale-[1.02]"
+              />
+            </div>
+          </div>
+        </div>
+
+        {/* 2. Three Design Identity Cards */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+          {designIdentity.map((item, index) => {
+            const Icon = item.icon;
+            return (
+              <div
+                key={index}
+                className="bg-white rounded-2xl p-6 sm:p-7 border border-zinc-200/70 shadow-xs hover:border-zinc-300 hover:shadow-sm transition-all duration-200 flex flex-col justify-between"
+              >
+                <div className="space-y-4">
+                  <div className="w-10 h-10 rounded-xl bg-zinc-50 border border-zinc-200/80 flex items-center justify-center shadow-2xs">
+                    <Icon className="w-5 h-5 text-zinc-900 stroke-[1.8]" aria-hidden="true" />
+                  </div>
+
+                  <div className="space-y-1.5">
+                    <h2 className="text-base sm:text-lg font-bold text-zinc-950 tracking-tight">
+                      {item.title}
+                    </h2>
+                    <p className="text-sm text-zinc-600 leading-relaxed tracking-normal">
+                      {item.description}
+                    </p>
+                  </div>
+                </div>
+              </div>
+            );
+          })}
         </div>
 
         {/* 3. Career Track Record & Milestones */}
-        <div className="bg-white rounded-2xl p-5 sm:p-7 md:p-9 border border-zinc-200/60 shadow-xs hover:border-zinc-300 hover:shadow-sm transition-all duration-200 space-y-6">
+        <div className="bg-white rounded-2xl p-5 sm:p-7 md:p-9 border border-zinc-200/70 shadow-xs space-y-6">
           <div className="flex items-center justify-between pb-4 border-b border-zinc-100">
             <div>
-              <h3 className="text-base sm:text-lg font-bold text-zinc-950 tracking-tight">
+              <h2 className="text-base sm:text-lg font-bold text-zinc-950 tracking-tight">
                 Career Track Record
-              </h3>
-              <p className="text-xs text-zinc-500 mt-0.5">
+              </h2>
+              <p className="text-xs sm:text-sm text-zinc-600 mt-0.5">
                 Key roles & track record
               </p>
             </div>
-            <span className="text-xs font-semibold px-2.5 py-1 rounded-md bg-zinc-50 border border-zinc-200/70 text-zinc-600">
+            <span className="text-xs font-semibold px-2.5 py-1 rounded-md bg-zinc-50 border border-zinc-200/80 text-zinc-700">
               2025 – Present
             </span>
           </div>
@@ -182,20 +169,20 @@ export default function AboutSection() {
               >
                 <div className="space-y-1.5 flex-1 pr-0 sm:pr-8">
                   <div className="flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-emerald-500 shrink-0"></span>
-                    <h4 className="text-sm sm:text-base font-bold text-zinc-950 tracking-tight">
+                    <span className="w-2 h-2 rounded-full bg-emerald-600 shrink-0" aria-hidden="true"></span>
+                    <h3 className="text-sm sm:text-base font-bold text-zinc-950 tracking-tight">
                       {milestone.role}
-                    </h4>
+                    </h3>
                   </div>
-                  <div className="text-xs font-medium text-emerald-700 pl-4">
+                  <div className="text-xs sm:text-sm font-semibold text-emerald-800 pl-4">
                     {milestone.company}
                   </div>
-                  <p className="text-sm sm:text-base text-zinc-600 leading-relaxed tracking-normal pl-4 pt-1">
+                  <p className="text-sm sm:text-base text-zinc-700 leading-relaxed tracking-normal pl-4 pt-1">
                     {milestone.description}
                   </p>
                 </div>
-                <div className="text-xs font-mono text-zinc-500 pl-4 sm:pl-0 sm:shrink-0 pt-0.5 sm:text-right">
-                  <span className="inline-block px-3 py-1.5 rounded-md bg-zinc-50 border border-zinc-200/80 text-xs font-semibold text-zinc-700">
+                <div className="text-xs font-mono text-zinc-700 pl-4 sm:pl-0 sm:shrink-0 pt-0.5 sm:text-right">
+                  <span className="inline-block px-3 py-1.5 rounded-md bg-zinc-50 border border-zinc-200/80 text-xs font-semibold text-zinc-800">
                     {milestone.year}
                   </span>
                 </div>
@@ -203,9 +190,9 @@ export default function AboutSection() {
             ))}
           </div>
 
-          <div className="pt-4 border-t border-zinc-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs sm:text-sm text-zinc-600">
+          <div className="pt-4 border-t border-zinc-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs sm:text-sm text-zinc-700">
             <span className="flex items-center gap-1.5">
-              <Check className="w-4 h-4 text-emerald-600 stroke-[3]" />
+              <Check className="w-4 h-4 text-emerald-700 stroke-[3]" aria-hidden="true" />
               Case Studies & References available upon request
             </span>
             <a

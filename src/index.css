@@ -59,6 +59,19 @@
   animation: marquee 35s linear infinite;
 }
 
+/* Respect user reduced-motion preferences (WCAG 2.2 AA/AAA) */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  .animate-marquee,
+  .animate-pulse,
+  .animate-ping,
+  .animate-spin {
+    animation: none !important;
+  }
+}
+
 /* Glassmorphism pill styling */
 .glass-pill {
   background: rgba(255, 255, 255, 0.85);

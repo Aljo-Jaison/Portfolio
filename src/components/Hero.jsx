@@ -22,53 +22,48 @@ export default function Hero() {
 
             {/* Headline Group */}
             <div className="space-y-2">
-              <h4 className="text-lg sm:text-xl font-semibold text-zinc-900 tracking-tight flex items-center gap-2">
+              <p className="text-lg sm:text-xl font-semibold text-zinc-900 tracking-tight flex items-center gap-2">
                 <span>👋 Hi! I'm Aljo K J & your go-to</span>
-              </h4>
+              </p>
               
               <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-zinc-950 tracking-tight leading-[1.08]">
                 Product Designer
               </h1>
               
-              <p className="text-zinc-500 text-sm sm:text-base leading-relaxed pt-1">
-                for startups to large organizations, transforming complex design problems into simple solutions.
+              <p className="text-zinc-600 text-sm sm:text-base leading-relaxed pt-1">
+                I turn complex digital workflows into intuitive experiences, with a focus on AI products, SaaS platforms and scalable design systems.
               </p>
             </div>
 
-            {/* Hero CTAs: See my works, About me (fill mobile horizontal space), and Contact me (desktop only) */}
+            {/* Hero CTAs: Explore my works, About, and Contact */}
             <div id="hero-ctas" className="w-full grid grid-cols-2 gap-3 pt-1 sm:flex sm:w-auto sm:items-center">
-              {/* CTA 1: See my works */}
+              {/* CTA 1: Explore my works */}
               <a
                 href="/works"
                 onClick={(e) => { e.preventDefault(); navigate('works'); }}
                 className="btn-primary w-full sm:w-auto px-4 sm:px-6 py-3 text-xs sm:text-sm rounded-lg tracking-normal cursor-pointer flex items-center justify-center text-center"
               >
-                See my works
+                Explore my works
               </a>
 
-              {/* CTA 2: About me */}
+              {/* CTA 2: About */}
               <a
                 href="/about"
                 onClick={(e) => { e.preventDefault(); navigate('about'); }}
                 className="btn-secondary w-full sm:w-auto px-4 sm:px-6 py-3 text-xs sm:text-sm rounded-lg tracking-normal cursor-pointer flex items-center justify-center text-center"
               >
-                About me
+                About
               </a>
 
-              {/* CTA 3: Contact me (Hidden on mobile for cleaner look, visible on desktop) */}
+              {/* CTA 3: Contact */}
               <a
                 href="/contact"
                 onClick={(e) => { e.preventDefault(); navigate('contact'); }}
                 className="hidden sm:inline-flex btn-secondary px-6 py-3 text-sm rounded-lg tracking-normal cursor-pointer items-center justify-center text-center"
               >
-                Contact me
+                Contact
               </a>
             </div>
-
-            {/* Subtle note under buttons with generous breathing space */}
-            <p className="text-xs sm:text-[13px] text-zinc-400 tracking-wider leading-relaxed pt-2">
-              I work independently, offering exceptional value and quality in my services.
-            </p>
 
           </div>
 

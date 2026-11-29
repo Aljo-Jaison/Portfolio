@@ -1,60 +1,37 @@
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import { Menu, X, Download } from 'lucide-react';
 import { useNavigation } from '../context/NavigationContext';
 
 export default function Navbar() {
-  const [scrolledPastHeroCtas, setScrolledPastHeroCtas] = useState(false);
   const { currentPage, navigate, mobileMenuOpen, setMobileMenuOpen } = useNavigation();
 
   const navLinks = [
-    { id: 'home', label: 'Home' },
-    { id: 'works', label: 'My Works' },
-    { id: 'about', label: 'About me' },
-    { id: 'contact', label: 'Contact' },
+    { id: 'home', label: 'Home', href: '/' },
+    { id: 'works', label: 'Work', href: '/works' },
+    { id: 'about', label: 'About', href: '/about' },
+    { id: 'faq', label: 'FAQ', href: '/#how-i-work', targetId: 'how-i-work', targetPage: 'home' },
+    { id: 'contact', label: 'Contact', href: '/contact' },
   ];
 
-  // Track whether the Hero CTAs section is still in the viewport when on the Home page
-  useEffect(() => {
-    if (currentPage !== 'home') {
-      setScrolledPastHeroCtas(true);
-      return;
-    }
-
-    const handleScroll = () => {
-      const heroCtasEl = document.getElementById('hero-ctas');
-      if (heroCtasEl) {
-        const rect = heroCtasEl.getBoundingClientRect();
-        // Trigger when the bottom of the Hero CTAs section scrolls past the top (above navbar height)
-        setScrolledPastHeroCtas(rect.bottom < 70);
-      } else {
-        setScrolledPastHeroCtas(window.scrollY > 300);
-      }
-    };
-
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    handleScroll();
-
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, [currentPage]);
-
-  const handleNavClick = (pageId, e) => {
+  const handleNavClick = (link, e) => {
     if (e) e.preventDefault();
-    navigate(pageId);
+    if (link.targetId) {
+      navigate(link.targetPage || 'home', { targetId: link.targetId });
+    } else {
+      navigate(link.id);
+    }
     setMobileMenuOpen(false);
   };
 
-  // On Home page, hide duplicate links/CTAs while the Hero CTAs are visible in viewport
-  const showHeroDuplicates = currentPage !== 'home' || scrolledPastHeroCtas;
-
   return (
-    <header className="sticky top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-zinc-200/50 transition-colors duration-200">
+    <header className="sticky top-0 w-full z-50 bg-white/95 backdrop-blur-md border-b border-zinc-200/70 transition-colors duration-200">
       <div className="site-container py-3.5 sm:py-4 flex items-center justify-between relative z-50">
         
         {/* Brand Logo */}
         <a 
           href="/" 
-          onClick={(e) => handleNavClick('home', e)}
-          className="flex items-center gap-2 group shrink-0" 
+          onClick={(e) => handleNavClick({ id: 'home' }, e)}
+          className="flex items-center gap-2 group shrink-0 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-950 focus-visible:ring-offset-2" 
           aria-label="Aljo K J - Home"
         >
           <img 
@@ -65,152 +42,62 @@ export default function Navbar() {
         </a>
 
         {/* Desktop Navigation Links */}
-        <nav className="hidden md:flex items-center gap-6 sm:gap-7 text-[14px] sm:text-[15px]">
-          {/* Home link - always visible */}
-          <a
-            href="/"
-            onClick={(e) => handleNavClick('home', e)}
-            className={`transition-colors py-1 relative ${
-              currentPage === 'home' 
-                ? 'font-bold text-zinc-950' 
-                : 'font-medium text-zinc-600 hover:text-zinc-950'
-            }`}
-          >
-            <span>Home</span>
-            {currentPage === 'home' && (
-              <span className="absolute -bottom-1 left-0 right-0 h-[2px] bg-zinc-950 rounded-full animate-in fade-in" />
-            )}
-          </a>
+        <nav aria-label="Primary Navigation" className="hidden md:flex items-center gap-6 lg:gap-7 text-[14px] sm:text-[15px]">
+          {navLinks.map((link) => {
+            const isActive =
+              link.id !== 'faq' &&
+              (currentPage === link.id || (link.id === 'works' && currentPage === 'case-study'));
 
-          {/* "My Works" link - hidden when Hero CTAs are in viewport on Home */}
-          <div 
-            className={`overflow-hidden transition-all duration-300 ease-out flex items-center ${
-              showHeroDuplicates 
-                ? 'max-w-[120px] opacity-100 translate-x-0' 
-                : 'max-w-0 opacity-0 -translate-x-3 pointer-events-none'
-            }`}
-          >
-            <a
-              href="/works"
-              onClick={(e) => handleNavClick('works', e)}
-              className={`transition-colors py-1 relative whitespace-nowrap ${
-                currentPage === 'works' || currentPage === 'case-study'
-                  ? 'font-bold text-zinc-950' 
-                  : 'font-medium text-zinc-600 hover:text-zinc-950'
-              }`}
-            >
-              <span>My Works</span>
-              {(currentPage === 'works' || currentPage === 'case-study') && (
-                <span className="absolute -bottom-1 left-0 right-0 h-[2px] bg-zinc-950 rounded-full animate-in fade-in" />
-              )}
-            </a>
-          </div>
-
-          {/* "About me" link - hidden when Hero CTAs are in viewport on Home */}
-          <div 
-            className={`overflow-hidden transition-all duration-300 ease-out flex items-center ${
-              showHeroDuplicates 
-                ? 'max-w-[120px] opacity-100 translate-x-0' 
-                : 'max-w-0 opacity-0 -translate-x-3 pointer-events-none'
-            }`}
-          >
-            <a
-              href="/about"
-              onClick={(e) => handleNavClick('about', e)}
-              className={`transition-colors py-1 relative whitespace-nowrap ${
-                currentPage === 'about' 
-                  ? 'font-bold text-zinc-950' 
-                  : 'font-medium text-zinc-600 hover:text-zinc-950'
-              }`}
-            >
-              <span>About me</span>
-              {currentPage === 'about' && (
-                <span className="absolute -bottom-1 left-0 right-0 h-[2px] bg-zinc-950 rounded-full animate-in fade-in" />
-              )}
-            </a>
-          </div>
-
-          {/* "Contact" text link - shown when on Contact page as active indicator */}
-          {currentPage === 'contact' && (
-            <div className="flex items-center">
+            return (
               <a
-                href="/contact"
-                onClick={(e) => handleNavClick('contact', e)}
-                className="font-bold text-zinc-950 py-1 relative whitespace-nowrap"
+                key={link.id}
+                href={link.href}
+                onClick={(e) => handleNavClick(link, e)}
+                aria-current={isActive ? 'page' : undefined}
+                className={`transition-colors py-1 relative whitespace-nowrap rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-950 focus-visible:ring-offset-4 ${
+                  isActive
+                    ? 'font-bold text-zinc-950'
+                    : 'font-medium text-zinc-700 hover:text-zinc-950'
+                }`}
               >
-                <span>Contact</span>
-                <span className="absolute -bottom-1 left-0 right-0 h-[2px] bg-zinc-950 rounded-full animate-in fade-in" />
+                <span>{link.label}</span>
+                {isActive && (
+                  <span className="absolute -bottom-1 left-0 right-0 h-[2px] bg-zinc-950 rounded-full" />
+                )}
               </a>
-            </div>
-          )}
+            );
+          })}
 
-          {/* Resume Download Button (Hidden when viewing About page per user preference) */}
-          <div 
-            className={`overflow-hidden transition-all duration-300 ease-out flex items-center ${
-              currentPage !== 'about' 
-                ? 'max-w-[130px] opacity-100 scale-100 ml-1' 
-                : 'max-w-0 opacity-0 scale-95 pointer-events-none'
-            }`}
+          {/* Primary Resume Download Button */}
+          <a
+            href="/AljoKJ_UI_Designer_Resume.pdf"
+            download="AljoKJ_UI_Designer_Resume.pdf"
+            className="btn-primary px-4 py-2 text-xs sm:text-sm rounded-lg inline-flex items-center gap-1.5 whitespace-nowrap ml-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-950 focus-visible:ring-offset-2"
+            title="Download Resume (PDF)"
           >
-            <a
-              href="/AljoKJ_UI_Designer_Resume.pdf"
-              download="AljoKJ_UI_Designer_Resume.pdf"
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-zinc-200/80 text-xs font-semibold text-zinc-700 hover:text-zinc-950 hover:border-zinc-300 hover:bg-zinc-50/80 transition-all shadow-xs whitespace-nowrap"
-              title="Download Resume"
-            >
-              <Download className="w-3.5 h-3.5 text-zinc-500" />
-              <span>Resume</span>
-            </a>
-          </div>
-
-          {/* Desktop "Contact me" CTA Button - hidden when Hero CTAs are in viewport on Home, and hidden on Contact page */}
-          <div 
-            className={`overflow-hidden transition-all duration-300 ease-out flex items-center ${
-              showHeroDuplicates && currentPage !== 'contact'
-                ? 'max-w-[160px] opacity-100 scale-100 ml-1' 
-                : 'max-w-0 opacity-0 scale-95 pointer-events-none ml-0'
-            }`}
-          >
-            <a
-              href="/contact"
-              onClick={(e) => handleNavClick('contact', e)}
-              className="btn-primary px-4 py-2 text-xs sm:text-sm rounded-lg whitespace-nowrap cursor-pointer"
-            >
-              Contact me
-            </a>
-          </div>
+            <Download className="w-3.5 h-3.5" aria-hidden="true" />
+            <span>Resume</span>
+          </a>
         </nav>
 
         {/* Mobile Navigation controls */}
         <div className="md:hidden flex items-center gap-2">
-          {/* Mobile Contact CTA - visible when not on contact page AND mobile menu is closed */}
-          {currentPage !== 'contact' && !mobileMenuOpen && (
-            <a
-              href="/contact"
-              onClick={(e) => handleNavClick('contact', e)}
-              className="btn-primary px-3 py-1.5 text-xs rounded-lg cursor-pointer animate-in fade-in duration-150"
-            >
-              Contact
-            </a>
-          )}
-
-          {/* Mobile Resume Button - visible when not on about page AND mobile menu is closed */}
-          {currentPage !== 'about' && !mobileMenuOpen && (
-            <a
-              href="/AljoKJ_UI_Designer_Resume.pdf"
-              download="AljoKJ_UI_Designer_Resume.pdf"
-              className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-zinc-200 text-xs font-semibold text-zinc-700 hover:text-zinc-950 whitespace-nowrap animate-in fade-in duration-150"
-              title="Download Resume"
-            >
-              <Download className="w-3.5 h-3.5 text-zinc-500" />
-              <span>Resume</span>
-            </a>
-          )}
+          <a
+            href="/AljoKJ_UI_Designer_Resume.pdf"
+            download="AljoKJ_UI_Designer_Resume.pdf"
+            className="btn-primary inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs whitespace-nowrap"
+            title="Download Resume (PDF)"
+          >
+            <Download className="w-3.5 h-3.5" aria-hidden="true" />
+            <span>Resume</span>
+          </a>
 
           <button
+            type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="p-2 text-zinc-700 hover:text-zinc-950 rounded-lg hover:bg-zinc-100/60 transition-colors cursor-pointer relative z-50"
-            aria-label="Toggle navigation menu"
+            className="p-2 text-zinc-800 hover:text-zinc-950 rounded-lg hover:bg-zinc-100/80 transition-colors cursor-pointer relative z-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-950"
+            aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-expanded={mobileMenuOpen}
           >
             {mobileMenuOpen ? <X className="w-5 h-5 text-zinc-950" /> : <Menu className="w-5 h-5" />}
           </button>
@@ -218,19 +105,23 @@ export default function Navbar() {
 
       </div>
 
-      {/* Mobile Menu Dropdown with elevated card styling */}
+      {/* Mobile Menu Dropdown */}
       {mobileMenuOpen && (
-        <div className="relative z-50 md:hidden bg-white border-b border-zinc-200/80 px-6 py-5 space-y-3.5 text-sm animate-in fade-in slide-in-from-top-2 duration-150 shadow-2xl">
+        <nav aria-label="Mobile Navigation" className="relative z-50 md:hidden bg-white border-b border-zinc-200/80 px-6 py-5 space-y-3 text-sm shadow-2xl">
           {navLinks.map((link) => {
-            const isActive = currentPage === link.id || (link.id === 'works' && currentPage === 'case-study');
+            const isActive =
+              link.id !== 'faq' &&
+              (currentPage === link.id || (link.id === 'works' && currentPage === 'case-study'));
+
             return (
               <a
                 key={link.id}
-                href={link.id === 'home' ? '/' : `/${link.id}`}
-                onClick={(e) => handleNavClick(link.id, e)}
-                className={`block py-1.5 transition-colors cursor-pointer ${
-                  isActive 
-                    ? 'font-bold text-zinc-950' 
+                href={link.href}
+                onClick={(e) => handleNavClick(link, e)}
+                aria-current={isActive ? 'page' : undefined}
+                className={`block py-2 transition-colors cursor-pointer ${
+                  isActive
+                    ? 'font-bold text-zinc-950'
                     : 'font-medium text-zinc-700 hover:text-zinc-950'
                 }`}
               >
@@ -239,28 +130,18 @@ export default function Navbar() {
             );
           })}
 
-          <a 
-            href="/AljoKJ_UI_Designer_Resume.pdf" 
-            download="AljoKJ_UI_Designer_Resume.pdf"
-            onClick={() => setMobileMenuOpen(false)}
-            className="flex items-center justify-between font-medium text-zinc-700 hover:text-zinc-950 py-1.5 cursor-pointer"
-          >
-            <span>Resume</span>
-            <Download className="w-4 h-4 text-zinc-500" />
-          </a>
-
-          {currentPage !== 'contact' && (
-            <div className="pt-2 border-t border-zinc-100">
-              <a
-                href="/contact"
-                onClick={(e) => handleNavClick('contact', e)}
-                className="btn-primary w-full text-center px-4 py-2.5 text-xs rounded-lg block cursor-pointer"
-              >
-                Contact me
-              </a>
-            </div>
-          )}
-        </div>
+          <div className="pt-2 border-t border-zinc-100">
+            <a
+              href="/AljoKJ_UI_Designer_Resume.pdf"
+              download="AljoKJ_UI_Designer_Resume.pdf"
+              onClick={() => setMobileMenuOpen(false)}
+              className="btn-primary w-full py-2.5 px-4 rounded-lg text-xs font-semibold flex items-center justify-center gap-2"
+            >
+              <Download className="w-4 h-4" aria-hidden="true" />
+              <span>Download Resume</span>
+            </a>
+          </div>
+        </nav>
       )}
     </header>
   );

@@ -14,28 +14,28 @@ const BASE_URL = 'https://aljokjportfolio.vercel.app';
 
 const PAGE_META = {
   home: {
-    title: 'Aljo K J — UI/UX & Product Designer | Portfolio',
-    description: 'Portfolio of Aljo K J, UI/UX & Product Designer crafting scalable design systems, AI SaaS products, and accessible web experiences.',
+    title: 'Aljo K J — Product Designer | AI, SaaS & Design Systems',
+    description: 'Aljo K J turns complex digital workflows into intuitive experiences across AI products, SaaS platforms, and scalable design systems.',
     path: '/',
   },
   works: {
-    title: 'Case Studies & Works | Aljo K J — UI/UX & Product Designer',
+    title: 'Work & Case Studies | Aljo K J — Product Designer',
     description: 'Explore product design case studies by Aljo K J across AI commerce (Columsprout AI), EdTech (Tutoz), institutional web (CEK), and B2B engineering (MK SKAB).',
     path: '/works',
   },
   'case-study': {
-    title: 'Interactive Case Study | Aljo K J — UI/UX & Product Designer',
+    title: 'Interactive Case Study | Aljo K J — Product Designer',
     description: 'Detailed product design case study covering user research, information architecture, UI design, and outcomes.',
     path: '/works',
   },
   about: {
-    title: 'About Me & Journey | Aljo K J — UI/UX & Product Designer',
-    description: 'Learn about Aljo K J’s design background, leadership in IEEE & GDG, toolchain, and approach to human-centered product design.',
+    title: 'About | Aljo K J — Product Designer',
+    description: 'A little about Aljo K J — Product Designer with a background in Computer Science Engineering designing across AI products, SaaS, mobile apps, and scalable systems.',
     path: '/about',
   },
   contact: {
-    title: 'Contact & Discovery Call | Aljo K J — UI/UX & Product Designer',
-    description: 'Get in touch with Aljo K J for product design roles, freelance collaborations, or discovery calls.',
+    title: 'Contact | Aljo K J — Product Designer',
+    description: 'Connect with Aljo K J via email or view résumé for product design and UI/UX roles and collaborations.',
     path: '/contact',
   },
 };

@@ -1,6 +1,7 @@
 import React from 'react';
 import { Layers, Compass, Code2, TrendingUp } from 'lucide-react';
 import SpotlightShineCard from './SpotlightShineCard';
+import { useNavigation } from '../context/NavigationContext';
 
 const specializations = [
   {
@@ -70,23 +71,29 @@ const softwareTools = [
 ];
 
 export default function SkillsAndTools() {
+  const { navigate } = useNavigation();
+
   return (
     <section id="specialisations" className="py-12 sm:py-16 md:py-24 lg:py-28 bg-white border-t border-zinc-100">
       <div className="site-container">
         
-        {/* Section Header matching When I Can Help & Are You Looking For */}
+        {/* Section Header */}
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 mb-8 sm:mb-10 md:mb-14">
-          <div className="space-y-3 max-w-xl">
+          <div className="space-y-3 flex-1 max-w-3xl">
             <h2 className="text-3xl sm:text-4xl font-extrabold text-zinc-950 tracking-tight">
               Design Specialisations
             </h2>
-            <p className="text-zinc-500 text-xs sm:text-sm leading-relaxed tracking-normal">
+            <p className="text-zinc-600 text-sm sm:text-base leading-relaxed tracking-normal">
               Honed across 1+ years of product design experience—from strategic UX discovery to design system architecture and code-level developer handoff.
             </p>
             <div className="pt-2">
               <a
-                href="#contact"
-                className="btn-secondary px-5 py-2.5 text-xs rounded-lg"
+                href="/contact"
+                onClick={(e) => {
+                  e.preventDefault();
+                  navigate('contact');
+                }}
+                className="btn-secondary px-5 py-2.5 text-xs sm:text-sm rounded-lg cursor-pointer"
               >
                 Let's Connect
               </a>
