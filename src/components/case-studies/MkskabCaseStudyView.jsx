@@ -739,6 +739,81 @@ export default function MkskabCaseStudyView({
               </span>
             </div>
           </div>
+
+          {/* Key User Journeys */}
+          <div className="space-y-6 pt-4">
+            <div className="space-y-2 max-w-3xl">
+              <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-500">
+                End-to-End Conversion Paths
+              </div>
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-zinc-950 tracking-tight">
+                Key User Journeys
+              </h2>
+              <p className="text-sm sm:text-base text-zinc-600 leading-relaxed font-normal">
+                Tailored to the three primary B2B decision-makers—minimizing friction between capability discovery, compliance checks, and quote submission.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
+              {[
+                {
+                  persona: 'Journey 01 · Procurement Manager',
+                  goal: 'Verify safety credentials, inspect fleet capacity, and submit an RFQ in ≤ 3 steps.',
+                  steps: [
+                    'Land on Hero & 4-Pillar Trust Bar',
+                    'Select Heavy Equipment Rental',
+                    'Review Vision, Mission & Quality Policy',
+                    'Submit RFQ via /request-quote',
+                  ],
+                },
+                {
+                  persona: 'Journey 02 · Site / Project Engineer',
+                  goal: 'Bypass multi-field forms for urgent equipment breakdowns or maintenance dispatch.',
+                  steps: [
+                    'Open Hero or Services Section',
+                    'Verify Hydraulic / Maintenance Scope',
+                    'Tap Direct WhatsApp Hotline (+966 53 699 0630)',
+                    'Receive Dispatch Confirmation (< 4h)',
+                  ],
+                },
+                {
+                  persona: 'Journey 03 · Enterprise Contractor',
+                  goal: 'Evaluate multi-division capability across civil works, HR, and IT infrastructure.',
+                  steps: [
+                    'Explore Industrial (8) & IT (4) Divisions',
+                    'Review Why Choose Us Pillars',
+                    'Click Have a Project in Mind? Banner',
+                    'Complete /request-quote → /quote-success',
+                  ],
+                },
+              ].map((journey) => (
+                <div
+                  key={journey.persona}
+                  className="bg-white rounded-2xl p-6 border border-zinc-200/80 shadow-xs space-y-4 flex flex-col justify-between"
+                >
+                  <div className="space-y-2">
+                    <div className="text-[11px] font-bold uppercase tracking-wider text-[#0A2643]">
+                      {journey.persona}
+                    </div>
+                    <p className="text-xs sm:text-sm font-semibold text-zinc-900 leading-snug">
+                      {journey.goal}
+                    </p>
+                  </div>
+
+                  <ol className="space-y-2.5 pt-2 border-t border-zinc-100">
+                    {journey.steps.map((step, i) => (
+                      <li key={step} className="flex items-center gap-2.5 text-xs text-zinc-700">
+                        <span className="w-5 h-5 rounded-full bg-zinc-100 text-zinc-900 font-bold text-[10px] flex items-center justify-center shrink-0">
+                          {i + 1}
+                        </span>
+                        <span>{step}</span>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              ))}
+            </div>
+          </div>
         </section>
 
         {/* =========================================================================
