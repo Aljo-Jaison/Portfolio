@@ -745,6 +745,311 @@ export default function CekCaseStudyView({
         </section>
 
         {/* =========================================================================
+            6B. INFORMATION ARCHITECTURE & USER JOURNEYS
+            ========================================================================= */}
+        <section id="ia-journeys" className="space-y-10 scroll-mt-24">
+          {/* Information Architecture */}
+          <div className="space-y-6">
+            <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+              <div className="space-y-2 max-w-3xl">
+                <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-500">
+                  CEK / Website Redesign • Desktop &amp; Site Content Hierarchy
+                </div>
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-zinc-950 tracking-tight">
+                  Information Architecture
+                </h2>
+                <p className="text-sm sm:text-base text-zinc-600 leading-relaxed font-normal">
+                  Verified full-site hierarchy of <span className="font-semibold text-zinc-800">ceknpy.vercel.app</span>, mapping how homepage sections branch into dedicated academic, administrative, and community destinations.
+                </p>
+              </div>
+
+              {/* Legend */}
+              <div className="flex flex-wrap items-center gap-4 text-xs text-zinc-600 shrink-0">
+                <div className="flex items-center gap-2">
+                  <span className="w-3.5 h-3.5 rounded bg-white border border-zinc-300 inline-block" />
+                  <span>Homepage section</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <span className="w-3.5 h-3.5 rounded bg-[#E6EFEA] border border-[#BFD5C9] inline-block" />
+                  <span>Linked destination</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <span className="w-3.5 h-3.5 rounded bg-zinc-200/80 border border-zinc-300/70 inline-block" />
+                  <span>Content grouping</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-[#F4F7F6] rounded-3xl p-5 sm:p-7 md:p-8 border border-zinc-200/90 shadow-xs space-y-6">
+              {/* Root Node */}
+              <div className="flex flex-col items-center">
+                <div className="px-7 py-3 rounded-xl bg-[#1A4338] text-white text-center shadow-sm">
+                  <div className="text-xs sm:text-sm font-bold tracking-wide uppercase">Home Page</div>
+                  <div className="text-[11px] text-emerald-100/80 font-medium">Primary entry point (ceknpy.vercel.app)</div>
+                </div>
+                <div className="w-px h-5 bg-zinc-300 hidden lg:block" />
+                <div className="w-4/5 h-px bg-zinc-300 hidden lg:block" />
+              </div>
+
+              {/* 5 IA Columns */}
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 items-start">
+                {/* 01 Announcements */}
+                <div className="space-y-2.5">
+                  <div className="bg-zinc-200/75 border border-zinc-300/70 rounded-xl px-3.5 py-2.5">
+                    <div className="text-[10px] font-mono font-bold text-zinc-500">01</div>
+                    <div className="text-xs sm:text-sm font-bold text-zinc-900">Announcements</div>
+                  </div>
+                  <div className="bg-white border border-zinc-200 rounded-xl p-3.5 space-y-1.5 shadow-2xs">
+                    <div className="text-xs font-bold text-zinc-950">Notice Board</div>
+                    <ul className="text-[11px] text-zinc-600 space-y-0.5">
+                      <li>• Recent notices</li>
+                      <li>• View All</li>
+                    </ul>
+                  </div>
+                  <div className="bg-[#E6EFEA] border border-[#BFD5C9] rounded-xl px-3.5 py-2.5 space-y-0.5">
+                    <div className="text-xs font-bold text-[#1A4338]">Notices listing</div>
+                    <div className="text-[10px] font-mono text-[#1A4338]/75">/notices · /notices/[id]</div>
+                  </div>
+                  <div className="bg-white border border-zinc-200 rounded-xl p-3.5 space-y-1.5 shadow-2xs">
+                    <div className="text-xs font-bold text-zinc-950">Tenders / Purchases</div>
+                    <ul className="text-[11px] text-zinc-600 space-y-0.5">
+                      <li>• Recent procurement updates</li>
+                      <li>• View All</li>
+                    </ul>
+                  </div>
+                  <div className="bg-[#E6EFEA] border border-[#BFD5C9] rounded-xl px-3.5 py-2.5 space-y-0.5">
+                    <div className="text-xs font-bold text-[#1A4338]">Tenders listing</div>
+                    <div className="text-[10px] font-mono text-[#1A4338]/75">/tenders · /tenders/[id]</div>
+                  </div>
+                </div>
+
+                {/* 02 Institution & Campus */}
+                <div className="space-y-2.5">
+                  <div className="bg-zinc-200/75 border border-zinc-300/70 rounded-xl px-3.5 py-2.5">
+                    <div className="text-[10px] font-mono font-bold text-zinc-500">02</div>
+                    <div className="text-xs sm:text-sm font-bold text-zinc-900">Institution &amp; campus</div>
+                  </div>
+                  <div className="bg-white border border-zinc-200 rounded-xl p-3.5 space-y-1.5 shadow-2xs">
+                    <div className="text-xs font-bold text-zinc-950">About Us</div>
+                    <ul className="text-[11px] text-zinc-600 space-y-0.5">
+                      <li>• Institutional overview</li>
+                      <li>• CEKnpy at a Glance</li>
+                    </ul>
+                  </div>
+                  <div className="bg-[#E6EFEA] border border-[#BFD5C9] rounded-xl p-3 space-y-1">
+                    <div className="text-xs font-bold text-[#1A4338]">About &amp; Governance</div>
+                    <ul className="text-[11px] text-[#1A4338]/85 space-y-0.5">
+                      <li>• Overview &amp; Infrastructure</li>
+                      <li>• Placement Cell &amp; Gallery</li>
+                      <li>• Anti-Ragging &amp; Grievance</li>
+                    </ul>
+                  </div>
+                  <div className="bg-white border border-zinc-200 rounded-xl p-3.5 space-y-1.5 shadow-2xs">
+                    <div className="text-xs font-bold text-zinc-950">Our Facilities</div>
+                    <ul className="text-[11px] text-zinc-600 space-y-0.5">
+                      <li>• Facility carousel</li>
+                      <li>• Library, Hostels &amp; Labs</li>
+                    </ul>
+                  </div>
+                  <div className="bg-[#E6EFEA] border border-[#BFD5C9] rounded-xl p-3 space-y-1">
+                    <div className="text-xs font-bold text-[#1A4338]">Administration</div>
+                    <ul className="text-[11px] text-[#1A4338]/85 space-y-0.5">
+                      <li>• Principal, Staff &amp; Management</li>
+                      <li>• Library, Hostels, RTI &amp; TEQIP</li>
+                      <li>• Committees &amp; Alumni</li>
+                    </ul>
+                  </div>
+                  <div className="bg-white border border-zinc-200 rounded-xl p-3.5 space-y-1.5 shadow-2xs">
+                    <div className="text-xs font-bold text-zinc-950">Why Choose Us</div>
+                    <ul className="text-[11px] text-zinc-600 space-y-0.5">
+                      <li>• Education &amp; faculty</li>
+                      <li>• Facilities &amp; placement support</li>
+                    </ul>
+                  </div>
+                </div>
+
+                {/* 03 Academics */}
+                <div className="space-y-2.5">
+                  <div className="bg-zinc-200/75 border border-zinc-300/70 rounded-xl px-3.5 py-2.5">
+                    <div className="text-[10px] font-mono font-bold text-zinc-500">03</div>
+                    <div className="text-xs sm:text-sm font-bold text-zinc-900">Academics</div>
+                  </div>
+                  <div className="bg-white border border-zinc-200 rounded-xl p-3.5 space-y-1.5 shadow-2xs">
+                    <div className="text-xs font-bold text-zinc-950">Our Programs</div>
+                    <ul className="text-[11px] text-zinc-600 space-y-0.5">
+                      <li>• Undergraduate (B.Tech)</li>
+                      <li>• DVOC Programs</li>
+                    </ul>
+                  </div>
+                  <div className="bg-[#E6EFEA] border border-[#BFD5C9] rounded-xl p-3 space-y-1">
+                    <div className="text-xs font-bold text-[#1A4338]">Admissions &amp; Academics</div>
+                    <ul className="text-[11px] text-[#1A4338]/85 space-y-0.5">
+                      <li>• /admission/ug &amp; /dvoc</li>
+                      <li>• /academics/ug, syllabus, feedback</li>
+                    </ul>
+                  </div>
+                  <div className="bg-white border border-zinc-200 rounded-xl p-3.5 space-y-1.5 shadow-2xs">
+                    <div className="text-xs font-bold text-zinc-950">Our Departments</div>
+                    <ul className="text-[11px] text-zinc-600 space-y-0.5">
+                      <li>• Computer Science &amp; Engg.</li>
+                      <li>• Electronics &amp; Comm.</li>
+                      <li>• Mechanical Engineering</li>
+                      <li>• Basic Sciences &amp; Languages</li>
+                    </ul>
+                  </div>
+                  <div className="bg-[#E6EFEA] border border-[#BFD5C9] rounded-xl px-3.5 py-2.5 space-y-0.5">
+                    <div className="text-xs font-bold text-[#1A4338]">Department pages</div>
+                    <div className="text-[10px] font-mono text-[#1A4338]/75">/department/cse · ece · me · bsl</div>
+                  </div>
+                  <div className="bg-white border border-zinc-200 rounded-xl p-3.5 space-y-1.5 shadow-2xs">
+                    <div className="text-xs font-bold text-zinc-950">Department content</div>
+                    <ul className="text-[11px] text-zinc-600 space-y-0.5">
+                      <li>• About the Department</li>
+                      <li>• Head of the Department</li>
+                      <li>• Faculty &amp; Staffs</li>
+                      <li>• Courses &amp; Syllabus</li>
+                      <li>• Placement / Research</li>
+                      <li>• Facilities &amp; Achievements</li>
+                    </ul>
+                  </div>
+                </div>
+
+                {/* 04 Campus Events & Communities */}
+                <div className="space-y-2.5">
+                  <div className="bg-zinc-200/75 border border-zinc-300/70 rounded-xl px-3.5 py-2.5">
+                    <div className="text-[10px] font-mono font-bold text-zinc-500">04</div>
+                    <div className="text-xs sm:text-sm font-bold text-zinc-900">Campus events</div>
+                  </div>
+                  <div className="bg-white border border-zinc-200 rounded-xl p-3.5 space-y-1.5 shadow-2xs">
+                    <div className="text-xs font-bold text-zinc-950">Events</div>
+                    <ul className="text-[11px] text-zinc-600 space-y-0.5">
+                      <li>• Latest campus happenings</li>
+                      <li>• Explore All</li>
+                    </ul>
+                  </div>
+                  <div className="bg-[#E6EFEA] border border-[#BFD5C9] rounded-xl p-3 space-y-1">
+                    <div className="text-xs font-bold text-[#1A4338]">Campus Events (/events)</div>
+                    <ul className="text-[11px] text-[#1A4338]/85 space-y-0.5">
+                      <li>• Event listing</li>
+                      <li>• Category, date &amp; venue</li>
+                      <li>• Status and summary</li>
+                    </ul>
+                  </div>
+                  <div className="bg-[#E6EFEA] border border-[#BFD5C9] rounded-xl p-3 space-y-1">
+                    <div className="text-xs font-bold text-[#1A4338]">Student Communities</div>
+                    <ul className="text-[11px] text-[#1A4338]/85 space-y-0.5">
+                      <li>• IEEE, GDG, IEDC, FOSS, IIC</li>
+                      <li>• NSS, TinkerHub, MuLearn, W3Forge</li>
+                      <li>• Event details &amp; /reports</li>
+                    </ul>
+                  </div>
+                </div>
+
+                {/* 05 Contact & Resources */}
+                <div className="space-y-2.5">
+                  <div className="bg-zinc-200/75 border border-zinc-300/70 rounded-xl px-3.5 py-2.5">
+                    <div className="text-[10px] font-mono font-bold text-zinc-500">05</div>
+                    <div className="text-xs sm:text-sm font-bold text-zinc-900">Contact &amp; utility</div>
+                  </div>
+                  <div className="bg-white border border-zinc-200 rounded-xl p-3.5 space-y-1.5 shadow-2xs">
+                    <div className="text-xs font-bold text-zinc-950">Contact Us</div>
+                    <ul className="text-[11px] text-zinc-600 space-y-0.5">
+                      <li>• Name</li>
+                      <li>• Email</li>
+                      <li>• Phone</li>
+                      <li>• Message &amp; Send</li>
+                    </ul>
+                  </div>
+                  <div className="bg-[#E6EFEA] border border-[#BFD5C9] rounded-xl p-3 space-y-1">
+                    <div className="text-xs font-bold text-[#1A4338]">Utility &amp; Resources</div>
+                    <ul className="text-[11px] text-[#1A4338]/85 space-y-0.5">
+                      <li>• /contact (Campus Map &amp; Info)</li>
+                      <li>• /downloads (Forms &amp; Docs)</li>
+                      <li>• /faq &amp; /team</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Core User Journeys */}
+          <div className="space-y-6">
+            <div className="space-y-2 max-w-3xl">
+              <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-500">
+                End-to-End Paths
+              </div>
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-zinc-950 tracking-tight">
+                Key User Journeys
+              </h2>
+              <p className="text-sm sm:text-base text-zinc-600 leading-relaxed font-normal">
+                Designed around the three primary tasks visitors arrive to complete—minimizing clicks to high-urgency academic and admission information.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
+              {[
+                {
+                  persona: 'Journey 01 · Prospective Student / Parent',
+                  goal: 'Verify KEAM eligibility, department quality, and placements in ≤ 3 clicks.',
+                  steps: [
+                    'Land on Home Hero & Quick Strip',
+                    'Open KEAM ’26 or Departments',
+                    'Inspect CSE/ECE Intake & NBA Status',
+                    'Review 92% Placement Stats & Apply',
+                  ],
+                },
+                {
+                  persona: 'Journey 02 · Current Undergraduate',
+                  goal: 'Find urgent exam notices, circulars, or KTU portal links in ≤ 2 clicks.',
+                  steps: [
+                    'Scan Homepage Notice Board',
+                    'Filter by Notices / Events Pill',
+                    'Download Circular or Open KTU Portal',
+                    'Check Department Timetable',
+                  ],
+                },
+                {
+                  persona: 'Journey 03 · Recruiter & Accreditation Lead',
+                  goal: 'Validate academic outcomes and connect directly with the placement cell.',
+                  steps: [
+                    'Open Placements Highlight Card',
+                    'Review Recruiter & Alumni Metrics',
+                    'Verify Department PEOs / POs / PSOs',
+                    'Contact CGPC Placement Cell',
+                  ],
+                },
+              ].map((journey) => (
+                <div
+                  key={journey.persona}
+                  className="bg-white rounded-2xl p-6 border border-zinc-200/80 shadow-xs space-y-4 flex flex-col justify-between"
+                >
+                  <div className="space-y-2">
+                    <div className="text-[11px] font-bold uppercase tracking-wider text-[#1A3C8C]">
+                      {journey.persona}
+                    </div>
+                    <p className="text-xs sm:text-sm font-semibold text-zinc-900 leading-snug">
+                      {journey.goal}
+                    </p>
+                  </div>
+
+                  <ol className="space-y-2.5 pt-2 border-t border-zinc-100">
+                    {journey.steps.map((step, i) => (
+                      <li key={step} className="flex items-center gap-2.5 text-xs text-zinc-700">
+                        <span className="w-5 h-5 rounded-full bg-zinc-100 text-zinc-900 font-bold text-[10px] flex items-center justify-center shrink-0">
+                          {i + 1}
+                        </span>
+                        <span>{step}</span>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* =========================================================================
             7. DESIGN SYSTEM (Spacious Bento Grid)
             ========================================================================= */}
         <section className="space-y-6">

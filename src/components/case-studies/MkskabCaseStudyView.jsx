@@ -558,52 +558,177 @@ export default function MkskabCaseStudyView({
             6. INFORMATION ARCHITECTURE (Branching Architecture Diagram)
             ========================================================================= */}
         <section id="architecture" className="space-y-6 scroll-mt-24">
-          <div className="space-y-2">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-zinc-950 tracking-tight">
-              Information Architecture
-            </h2>
-            <p className="text-sm sm:text-base text-zinc-600 leading-relaxed max-w-3xl">
-              A shorter path from discovery to quotation.
-            </p>
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+            <div className="space-y-2 max-w-3xl">
+              <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-500">
+                MK SKAB / Website Architecture • Content &amp; Conversion Hierarchy
+              </div>
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-zinc-950 tracking-tight">
+                Information Architecture
+              </h2>
+              <p className="text-sm sm:text-base text-zinc-600 leading-relaxed">
+                Verified full-site hierarchy of <span className="font-semibold text-zinc-800">mkskab.com</span>, mapping 12 industrial and IT divisions into a streamlined path from capability discovery to RFQ submission.
+              </p>
+            </div>
+
+            {/* Legend */}
+            <div className="flex flex-wrap items-center gap-4 text-xs text-zinc-600 shrink-0">
+              <div className="flex items-center gap-2">
+                <span className="w-3.5 h-3.5 rounded bg-white border border-zinc-300 inline-block" />
+                <span>Homepage section</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <span className="w-3.5 h-3.5 rounded bg-[#E6EFEA] border border-[#BFD5C9] inline-block" />
+                <span>Linked destination</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <span className="w-3.5 h-3.5 rounded bg-zinc-200/80 border border-zinc-300/70 inline-block" />
+                <span>Content grouping</span>
+              </div>
+            </div>
           </div>
 
-          <div className="p-6 sm:p-8 rounded-3xl bg-[#F3F8FD] border border-blue-100/90 shadow-xs space-y-8">
-            {/* Flow Diagram */}
-            <div className="flex flex-col md:flex-row items-center justify-between gap-4 py-4 overflow-x-auto">
-              
-              {/* Node 1: Home */}
-              <div className="px-5 py-3.5 rounded-2xl bg-[#0A2643] text-white font-bold text-sm shadow-md flex items-center gap-2 shrink-0">
-                <Building2 className="w-4 h-4 text-[#F9B706]" />
-                <span>Home</span>
+          <div className="bg-[#F4F7F6] rounded-3xl p-5 sm:p-7 md:p-8 border border-zinc-200/90 shadow-xs space-y-6">
+            {/* Root Node */}
+            <div className="flex flex-col items-center">
+              <div className="px-7 py-3 rounded-xl bg-[#0A2643] text-white text-center shadow-sm">
+                <div className="text-xs sm:text-sm font-bold tracking-wide uppercase">Home Page</div>
+                <div className="text-[11px] text-blue-100/80 font-medium">Primary entry point (mkskab.com)</div>
+              </div>
+              <div className="w-px h-5 bg-zinc-300 hidden lg:block" />
+              <div className="w-4/5 h-px bg-zinc-300 hidden lg:block" />
+            </div>
+
+            {/* 5 IA Columns */}
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 items-start">
+              {/* 01 Hero & Trust */}
+              <div className="space-y-2.5">
+                <div className="bg-zinc-200/75 border border-zinc-300/70 rounded-xl px-3.5 py-2.5">
+                  <div className="text-[10px] font-mono font-bold text-zinc-500">01</div>
+                  <div className="text-xs sm:text-sm font-bold text-zinc-900">Hero &amp; trust</div>
+                </div>
+                <div className="bg-white border border-zinc-200 rounded-xl p-3.5 space-y-1.5 shadow-2xs">
+                  <div className="text-xs font-bold text-zinc-950">Hero Banner</div>
+                  <ul className="text-[11px] text-zinc-600 space-y-0.5">
+                    <li>• Building Tomorrow, Together</li>
+                    <li>• Explore Our Services</li>
+                    <li>• Get a Quote CTA</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-zinc-200 rounded-xl p-3.5 space-y-1.5 shadow-2xs">
+                  <div className="text-xs font-bold text-zinc-950">Trust Pillars</div>
+                  <ul className="text-[11px] text-zinc-600 space-y-0.5">
+                    <li>• Safety First</li>
+                    <li>• Quality Assured</li>
+                    <li>• On Time Delivery</li>
+                    <li>• Client Satisfaction</li>
+                  </ul>
+                </div>
               </div>
 
-              <ChevronRight className="w-5 h-5 text-zinc-400 shrink-0 rotate-90 md:rotate-0" />
-
-              {/* Node 2: Services / Fleet */}
-              <div className="px-5 py-3.5 rounded-2xl bg-white border border-zinc-200 shadow-xs font-bold text-sm text-zinc-900 flex items-center gap-2 shrink-0">
-                <Truck className="w-4 h-4 text-[#2D87D9]" />
-                <span>01 Services & Fleet</span>
+              {/* 02 About & Philosophy */}
+              <div className="space-y-2.5">
+                <div className="bg-zinc-200/75 border border-zinc-300/70 rounded-xl px-3.5 py-2.5">
+                  <div className="text-[10px] font-mono font-bold text-zinc-500">02</div>
+                  <div className="text-xs sm:text-sm font-bold text-zinc-900">About &amp; quality</div>
+                </div>
+                <div className="bg-white border border-zinc-200 rounded-xl p-3.5 space-y-1.5 shadow-2xs">
+                  <div className="text-xs font-bold text-zinc-950">Commitment to Excellence</div>
+                  <ul className="text-[11px] text-zinc-600 space-y-0.5">
+                    <li>• Our Vision</li>
+                    <li>• Our Mission</li>
+                    <li>• Quality Policy</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-zinc-200 rounded-xl p-3.5 space-y-1.5 shadow-2xs">
+                  <div className="text-xs font-bold text-zinc-950">Why Choose Us</div>
+                  <ul className="text-[11px] text-zinc-600 space-y-0.5">
+                    <li>• Our Word is Our Bond</li>
+                    <li>• Safety &amp; Environment</li>
+                    <li>• Working Together</li>
+                    <li>• Customer Satisfaction</li>
+                    <li>• Striving for Excellence</li>
+                  </ul>
+                </div>
               </div>
 
-              <ChevronRight className="w-5 h-5 text-zinc-400 shrink-0 rotate-90 md:rotate-0" />
-
-              {/* Node 3: Machinery Specs */}
-              <div className="px-5 py-3.5 rounded-2xl bg-white border border-zinc-200 shadow-xs font-bold text-sm text-zinc-900 flex items-center gap-2 shrink-0">
-                <FileSpreadsheet className="w-4 h-4 text-[#0A2643]" />
-                <span>02 Machinery Specs</span>
+              {/* 03 Industrial & Contracting */}
+              <div className="space-y-2.5">
+                <div className="bg-zinc-200/75 border border-zinc-300/70 rounded-xl px-3.5 py-2.5">
+                  <div className="text-[10px] font-mono font-bold text-zinc-500">03</div>
+                  <div className="text-xs sm:text-sm font-bold text-zinc-900">Industrial services (8)</div>
+                </div>
+                <div className="bg-white border border-zinc-200 rounded-xl p-3.5 space-y-1.5 shadow-2xs">
+                  <div className="text-xs font-bold text-zinc-950">Core Operations</div>
+                  <ul className="text-[11px] text-zinc-600 space-y-0.5">
+                    <li>• Heavy Equipment Rental</li>
+                    <li>• Human Resources</li>
+                    <li>• Construction &amp; Contracting</li>
+                    <li>• Industrial Trading</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-zinc-200 rounded-xl p-3.5 space-y-1.5 shadow-2xs">
+                  <div className="text-xs font-bold text-zinc-950">Specialized Divisions</div>
+                  <ul className="text-[11px] text-zinc-600 space-y-0.5">
+                    <li>• Hydraulic / Pneumatic Maint.</li>
+                    <li>• Heat Exchange &amp; Boilers</li>
+                    <li>• Crusher Materials</li>
+                    <li>• Scrap</li>
+                  </ul>
+                </div>
               </div>
 
-              <ChevronRight className="w-5 h-5 text-zinc-400 shrink-0 rotate-90 md:rotate-0" />
+              {/* 04 IT & Low Current */}
+              <div className="space-y-2.5">
+                <div className="bg-zinc-200/75 border border-zinc-300/70 rounded-xl px-3.5 py-2.5">
+                  <div className="text-[10px] font-mono font-bold text-zinc-500">04</div>
+                  <div className="text-xs sm:text-sm font-bold text-zinc-900">IT &amp; low current (4)</div>
+                </div>
+                <div className="bg-white border border-zinc-200 rounded-xl p-3.5 space-y-1.5 shadow-2xs">
+                  <div className="text-xs font-bold text-zinc-950">IT &amp; Infrastructure</div>
+                  <ul className="text-[11px] text-zinc-600 space-y-0.5">
+                    <li>• IT Support</li>
+                    <li>• Cable Tray Installation</li>
+                    <li>• CCTV Installation</li>
+                    <li>• IT Sales — All IT Items</li>
+                  </ul>
+                </div>
+                <div className="bg-white border border-zinc-200 rounded-xl p-3.5 space-y-1.5 shadow-2xs">
+                  <div className="text-xs font-bold text-zinc-950">Conversion Banner</div>
+                  <ul className="text-[11px] text-zinc-600 space-y-0.5">
+                    <li>• Have a Project in Mind?</li>
+                    <li>• Direct Quote Trigger</li>
+                  </ul>
+                </div>
+              </div>
 
-              {/* Node 4: Request Quote */}
-              <div className="px-5 py-3.5 rounded-2xl bg-[#F9B706] text-[#0A2643] shadow-md font-bold text-sm flex items-center gap-2 shrink-0">
-                <Send className="w-4 h-4 text-[#0A2643]" />
-                <span>03 Request Quote (RFQ)</span>
+              {/* 05 RFQ & Footer */}
+              <div className="space-y-2.5">
+                <div className="bg-zinc-200/75 border border-zinc-300/70 rounded-xl px-3.5 py-2.5">
+                  <div className="text-[10px] font-mono font-bold text-zinc-500">05</div>
+                  <div className="text-xs sm:text-sm font-bold text-zinc-900">RFQ &amp; contact</div>
+                </div>
+                <div className="bg-[#E6EFEA] border border-[#BFD5C9] rounded-xl px-3.5 py-2.5 space-y-0.5">
+                  <div className="text-xs font-bold text-[#1A4338]">Request Quote (RFQ)</div>
+                  <div className="text-[10px] font-mono text-[#1A4338]/75">/request-quote</div>
+                </div>
+                <div className="bg-[#E6EFEA] border border-[#BFD5C9] rounded-xl px-3.5 py-2.5 space-y-0.5">
+                  <div className="text-xs font-bold text-[#1A4338]">Quote Confirmation</div>
+                  <div className="text-[10px] font-mono text-[#1A4338]/75">/quote-success</div>
+                </div>
+                <div className="bg-white border border-zinc-200 rounded-xl p-3.5 space-y-1.5 shadow-2xs">
+                  <div className="text-xs font-bold text-zinc-950">Footer &amp; Hotline</div>
+                  <ul className="text-[11px] text-zinc-600 space-y-0.5">
+                    <li>• Quick Links &amp; Our Services</li>
+                    <li>• info@mkskab.com</li>
+                    <li>• +966 53 699 0630</li>
+                  </ul>
+                </div>
               </div>
             </div>
 
             {/* Fast-Track WhatsApp Bypass Branch */}
-            <div className="pt-2 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm text-zinc-700">
+            <div className="pt-4 border-t border-zinc-200/80 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm text-zinc-700">
               <div className="flex items-center gap-2">
                 <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
                 <span className="font-semibold text-zinc-900">Fast-Track Direct Route:</span>
