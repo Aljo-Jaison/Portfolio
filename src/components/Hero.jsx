@@ -23,7 +23,7 @@ export default function Hero() {
             {/* Headline Group */}
             <div className="space-y-2">
               <p className="text-lg sm:text-xl font-semibold text-zinc-900 tracking-tight flex items-center gap-2">
-                <span>👋 Hi! I'm Aljo K J & your go-to</span>
+                <span>👋 Hi! I'm Aljo K J</span>
               </p>
               
               <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-zinc-950 tracking-tight leading-[1.08]">
