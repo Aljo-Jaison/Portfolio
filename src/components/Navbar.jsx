@@ -70,8 +70,8 @@ export default function Navbar() {
 
           {/* Primary Resume Download Button */}
           <a
-            href="/AljoKJ_UI_Designer_Resume.pdf"
-            download="AljoKJ_UI_Designer_Resume.pdf"
+            href="/Aljo_KJ_Product_Designer_Resume.pdf"
+            download="Aljo_KJ_Product_Designer_Resume.pdf"
             className="btn-primary px-4 py-2 text-xs sm:text-sm rounded-lg inline-flex items-center gap-1.5 whitespace-nowrap ml-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-950 focus-visible:ring-offset-2"
             title="Download Resume (PDF)"
           >
@@ -83,8 +83,8 @@ export default function Navbar() {
         {/* Mobile Navigation controls */}
         <div className="md:hidden flex items-center gap-2">
           <a
-            href="/AljoKJ_UI_Designer_Resume.pdf"
-            download="AljoKJ_UI_Designer_Resume.pdf"
+            href="/Aljo_KJ_Product_Designer_Resume.pdf"
+            download="Aljo_KJ_Product_Designer_Resume.pdf"
             className="btn-primary inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs whitespace-nowrap"
             title="Download Resume (PDF)"
           >
@@ -132,8 +132,8 @@ export default function Navbar() {
 
           <div className="pt-2 border-t border-zinc-100">
             <a
-              href="/AljoKJ_UI_Designer_Resume.pdf"
-              download="AljoKJ_UI_Designer_Resume.pdf"
+              href="/Aljo_KJ_Product_Designer_Resume.pdf"
+              download="Aljo_KJ_Product_Designer_Resume.pdf"
               onClick={() => setMobileMenuOpen(false)}
               className="btn-primary w-full py-2.5 px-4 rounded-lg text-xs font-semibold flex items-center justify-center gap-2"
             >

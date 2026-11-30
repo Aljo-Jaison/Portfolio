@@ -1,5 +1,5 @@
 import React from 'react';
-import { Briefcase, Mail, FileText, ArrowRight } from 'lucide-react';
+import { Mail, FileText, ArrowRight } from 'lucide-react';
 import { personalInfo } from '../data/portfolioData';
 
 export default function ContactSection() {
@@ -17,17 +17,17 @@ export default function ContactSection() {
     >
       <div className="site-container">
 
-        {/* Section Header with Line Art Envelope Illustration (Older Style) */}
+        {/* Section Header with Line Art Envelope Illustration */}
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 mb-8 sm:mb-10 md:mb-14">
           <div className="space-y-3 flex-1 max-w-3xl">
             <h1
               id="contact-heading"
               className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-zinc-950 tracking-tight"
             >
-              Let's create something thoughtful together
+              Let's build thoughtful products together.
             </h1>
             <p className="text-zinc-600 text-sm sm:text-base leading-relaxed tracking-normal">
-              Have a product design opportunity, an interesting project or something you'd like to discuss? I'd love to hear from you.
+              I'm currently exploring Product Designer and UI/UX Designer opportunities where I can contribute to meaningful products and grow alongside experienced teams.
             </p>
           </div>
 
@@ -43,20 +43,21 @@ export default function ContactSection() {
           </div>
         </div>
 
-        {/* Dark Hiring & Collaborations Card (Fixed max width so it doesn't over-stretch) */}
+        {/* Focused Dark Opportunity & Contact Card */}
         <div className="w-full max-w-[680px] rounded-3xl border border-zinc-800 bg-zinc-950 text-white p-6 sm:p-8 md:p-9 shadow-sm space-y-6">
-          <div className="flex items-start gap-4">
-            <div className="w-11 h-11 rounded-xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-white shrink-0">
-              <Briefcase className="w-5 h-5" aria-hidden="true" />
+          <div className="space-y-4">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-xs font-semibold tracking-wide">
+              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" aria-hidden="true"></span>
+              <span>Open to new opportunities</span>
             </div>
-            <div className="space-y-1.5">
-              <h2 className="text-lg sm:text-xl font-bold text-white tracking-tight">
-                Hiring & collaborations
-              </h2>
-              <p className="text-sm sm:text-base text-zinc-300 leading-relaxed">
-                Open to product design and UI/UX roles, as well as thoughtful product collaborations.
-              </p>
-            </div>
+
+            <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight">
+              Let's build thoughtful products together.
+            </h2>
+
+            <p className="text-sm sm:text-base text-zinc-300 leading-relaxed">
+              I'm currently exploring Product Designer and UI/UX Designer opportunities where I can contribute to meaningful products and grow alongside experienced teams.
+            </p>
           </div>
 
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
@@ -65,12 +66,12 @@ export default function ContactSection() {
               className="flex-1 py-3.5 px-6 min-h-[48px] rounded-full bg-white text-zinc-950 hover:bg-zinc-200 text-sm font-bold inline-flex items-center justify-center gap-2 transition-colors group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950"
             >
               <Mail className="w-4 h-4" aria-hidden="true" />
-              <span>Send an email</span>
+              <span>Get in touch</span>
               <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
             </a>
 
             <a
-              href="/AljoKJ_UI_Designer_Resume.pdf"
+              href="/Aljo_KJ_Product_Designer_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="flex-1 py-3.5 px-6 min-h-[48px] rounded-full border border-zinc-700 bg-transparent hover:bg-white hover:text-zinc-950 hover:border-white text-white text-sm font-semibold inline-flex items-center justify-center gap-2 transition-all duration-200 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950"

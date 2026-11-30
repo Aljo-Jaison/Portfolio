@@ -8,6 +8,7 @@ import {
   Camera, Flame, Trophy, BookOpen, Layers, Award, Clock, HelpCircle,
   Brain, Send, ArrowUpRight
 } from 'lucide-react';
+import { CaseStudyProjectSnapshot, CaseStudyAdditionalTopics } from './CaseStudyFrameworkSections';
 
 export default function TutozCaseStudyView({ 
   onBack, 
@@ -146,7 +147,7 @@ export default function TutozCaseStudyView({
             <div className="lg:col-span-4 relative flex items-center justify-center">
               <div className="relative select-none w-full max-w-[440px] 2xl:max-w-[500px] mx-auto flex items-center justify-center py-2">
                 <img 
-                  src="/assets/case-studies/tutoz/tutoz-hero-mockup.webp" fetchPriority="high" decoding="async" 
+                  src="/assets/case-studies/tutoz/tutoz-hero-mockup.webp" fetchpriority="high" decoding="async" 
                   alt="Tutoz Mobile App Hero Mockup" 
                   className="w-full h-auto max-h-[420px] sm:max-h-[460px] xl:max-h-[500px] object-contain drop-shadow-2xl select-none transition-transform duration-300 hover:scale-[1.02]" 
                 />
@@ -212,7 +213,8 @@ export default function TutozCaseStudyView({
         {/* =========================================================================
             2. PROJECT OVERVIEW BENTO (3 Columns)
             ========================================================================= */}
-        <section>
+        <section className="space-y-6">
+          <CaseStudyProjectSnapshot projectId="tutoz" />
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {/* Card 1: Project Overview */}
             <div className="bg-white rounded-2xl p-6 sm:p-7 border border-zinc-200/80 shadow-xs space-y-3.5">
@@ -1038,6 +1040,8 @@ export default function TutozCaseStudyView({
             </div>
           </div>
         </section>
+
+        <CaseStudyAdditionalTopics projectId="tutoz" />
 
         {/* =========================================================================
             10. RETROSPECTIVE & KEY TAKEAWAYS (Matching CEK Style)

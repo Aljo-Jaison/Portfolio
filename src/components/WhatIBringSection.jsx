@@ -4,27 +4,27 @@ import SpotlightShineCard from './SpotlightShineCard';
 const capabilities = [
   {
     icon: '/assets/whatibring/discovery.webp',
-    title: 'Product discovery & UX',
+    title: 'Understanding users before designing',
     description:
-      'Understanding user needs, defining problems and translating insights into clear product experiences.',
+      "My experience conducting usability sessions on Tutoz and restructuring CEK's information architecture taught me to anchor decisions in real user needs rather than assumptions.",
   },
   {
     icon: '/assets/lookingfor/bulb.webp',
-    title: 'End-to-end product design',
+    title: 'End-to-end product thinking',
     description:
-      'Shaping digital products from early concepts to interaction flows, prototypes and refined interfaces.',
+      'Owning 0-to-1 flows at Columsprout AI shaped how I take ambiguous ideas from early discovery and user flows through to interactive prototypes and refined interfaces.',
   },
   {
     icon: '/assets/cards/notepad.webp',
-    title: 'Design systems & UI craft',
+    title: 'Designing for scale, not just individual screens',
     description:
-      'Creating consistent, reusable components that support coherent and scalable product experiences.',
+      'My experience establishing the foundational design system at Columsprout AI has shaped how I approach reusable components, consistency and evolving product requirements.',
   },
   {
     icon: '/assets/whatibring/collaboration.webp',
-    title: 'Design-to-development collaboration',
+    title: 'Bridging design and engineering',
     description:
-      'Connecting design intent with technical feasibility through thoughtful specifications and engineering collaboration.',
+      'My Computer Science Engineering background helps me consider implementation constraints, communicate design intent and collaborate effectively with developers.',
   },
 ];
 
@@ -46,7 +46,7 @@ export default function WhatIBringSection() {
               What I bring to a product team
             </h2>
             <p className="text-zinc-600 text-sm sm:text-base leading-relaxed">
-              Practical product thinking, cohesive UI systems, and close engineering collaboration across every stage of delivery.
+              Practical product thinking, scalable UI systems, and close engineering collaboration grounded in real shipped work.
             </p>
           </div>
 

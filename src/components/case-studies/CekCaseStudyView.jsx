@@ -6,6 +6,7 @@ import {
   MessageSquare, Heart, Target, Zap, CheckCircle2, ChevronRight, Monitor,
   Compass, ShieldCheck, Smartphone, User, Cloud, Lock, ZoomIn, X, LayoutGrid
 } from 'lucide-react';
+import { CaseStudyProjectSnapshot, CaseStudyAdditionalTopics } from './CaseStudyFrameworkSections';
 
 export default function CekCaseStudyView({ 
   onBack, 
@@ -151,7 +152,7 @@ export default function CekCaseStudyView({
             <div className="lg:col-span-4 relative flex items-center justify-center">
               <div className="relative select-none w-full max-w-[540px] 2xl:max-w-[620px] mx-auto flex items-center justify-center">
                 <img 
-                  src="/assets/case-studies/cek/cek-hero-macbook-mockup.webp?v=3" fetchPriority="high" decoding="async" 
+                  src="/assets/case-studies/cek/cek-hero-macbook-mockup.webp?v=3" fetchpriority="high" decoding="async" 
                   alt="College of Engineering Karunagappally Website on MacBook Pro" 
                   className="w-full h-auto object-contain select-none drop-shadow-xs"
                 />
@@ -218,7 +219,9 @@ export default function CekCaseStudyView({
         {/* =========================================================================
             2. 3 OVERVIEW CARDS (Project Overview, Scope, Audience)
             ========================================================================= */}
-        <section className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+        <section className="space-y-6">
+          <CaseStudyProjectSnapshot projectId="ceknpy" />
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
           {/* Card 1: Project Overview */}
           <div className="bg-white rounded-2xl p-6 sm:p-8 border border-zinc-200/80 shadow-xs space-y-4 flex flex-col justify-between">
             <div className="space-y-3">
@@ -259,6 +262,7 @@ export default function CekCaseStudyView({
                 <li className="flex items-center gap-2">• Recruiters and accreditation bodies</li>
               </ul>
             </div>
+          </div>
           </div>
         </section>
 
@@ -1133,6 +1137,8 @@ export default function CekCaseStudyView({
             </div>
           </div>
         </section>
+
+        <CaseStudyAdditionalTopics projectId="ceknpy" />
 
         {/* =========================================================================
             9. RETROSPECTIVE SECTION

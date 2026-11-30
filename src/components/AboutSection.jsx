@@ -67,8 +67,8 @@ export default function AboutSection() {
                 Let's Connect
               </a>
               <a
-                href="/AljoKJ_UI_Designer_Resume.pdf"
-                download="AljoKJ_UI_Designer_Resume.pdf"
+                href="/Aljo_KJ_Product_Designer_Resume.pdf"
+                download="Aljo_KJ_Product_Designer_Resume.pdf"
                 className="btn-primary inline-flex items-center gap-1.5 px-4 sm:px-5 py-2.5 rounded-lg text-xs sm:text-sm transition-all shadow-xs"
                 title="Download Resume (PDF)"
               >

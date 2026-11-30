@@ -10,6 +10,18 @@
     @apply bg-white text-zinc-900 font-sans tracking-normal antialiased;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   }
+
+  /* WCAG 2.2 Visible Keyboard Focus Indicators */
+  a:focus-visible,
+  button:focus-visible,
+  [role="button"]:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible,
+  summary:focus-visible {
+    outline: 2px solid #09090b;
+    outline-offset: 3px;
+  }
 }
 
 @layer components {
@@ -63,6 +75,13 @@
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
   .animate-marquee,
   .animate-pulse,

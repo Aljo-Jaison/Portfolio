@@ -8,6 +8,7 @@ import {
   ShoppingBag, Sliders, ShoppingCart, HelpCircle, Bot, ArrowUpRight, CheckCheck,
   Store, Cpu, Sparkle, Layers, Eye, TrendingUp
 } from 'lucide-react';
+import { CaseStudyProjectSnapshot, CaseStudyAdditionalTopics } from './CaseStudyFrameworkSections';
 
 export default function ColumsproutCaseStudyView({ 
   onBack, 
@@ -142,7 +143,7 @@ export default function ColumsproutCaseStudyView({
             <div className="lg:col-span-4 relative flex flex-col items-center justify-center">
               <div className="relative select-none w-full max-w-[500px] 2xl:max-w-[580px] mx-auto flex items-center justify-center py-2">
                 <img 
-                  src="/assets/case-studies/columsprout/columsprout-hero-mockup-hd.webp" fetchPriority="high" decoding="async" 
+                  src="/assets/case-studies/columsprout/columsprout-hero-mockup-hd.webp" fetchpriority="high" decoding="async" 
                   alt="Columsprout AI Merchant Backoffice and Mobile Storefront Widget" 
                   className="w-full h-auto object-contain select-none drop-shadow-md transition-transform duration-300 hover:scale-[1.02] cursor-pointer rounded-2xl"
                   onClick={() => setActiveModalScreen({
@@ -201,6 +202,7 @@ export default function ColumsproutCaseStudyView({
             2. PROJECT OVERVIEW & SCOPE (3 Top Cards - Clean Neutral Icon Palette)
             ========================================================================= */}
         <section id="overview" className="space-y-6 scroll-mt-24">
+          <CaseStudyProjectSnapshot projectId="columsprout" />
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {/* Card 1: Project Overview */}
             <div className="bg-white rounded-2xl p-6 sm:p-7 border border-zinc-200/80 shadow-xs space-y-3.5">
@@ -1005,6 +1007,8 @@ export default function ColumsproutCaseStudyView({
             </div>
           </div>
         </section>
+
+        <CaseStudyAdditionalTopics projectId="columsprout" />
 
         {/* =========================================================================
             10. RETROSPECTIVE & KEY TAKEAWAYS (Mountain Flag + Card with Sparkle Doodle)

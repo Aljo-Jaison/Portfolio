@@ -138,7 +138,7 @@ export default function JourneySection() {
                   key={item.year}
                   type="button"
                   onClick={() => setSelectedYear(selectedYear === item.year ? 'all' : item.year)}
-                  className="flex flex-col items-center group cursor-pointer relative z-10 bg-transparent border-none p-0 focus:outline-none"
+                  className="flex flex-col items-center group cursor-pointer relative z-10 bg-transparent border-none p-1 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-950 focus-visible:ring-offset-2"
                   aria-label={`Filter journey milestones for year ${item.year}`}
                 >
                   {/* Dot */}

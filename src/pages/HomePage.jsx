@@ -51,18 +51,18 @@ export default function HomePage() {
             {/* Contact Opportunity Card */}
             <div className="bg-zinc-950 text-white rounded-3xl p-8 sm:p-10 md:p-12 border border-zinc-800 shadow-md flex flex-col justify-between space-y-6">
               <div className="space-y-4 max-w-2xl">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-xs font-semibold tracking-wide uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-xs font-semibold tracking-wide">
                   <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" aria-hidden="true"></span>
-                  <span>OPEN TO NEW OPPORTUNITIES</span>
+                  <span>Open to new opportunities</span>
                 </div>
                 <h2
                   id="home-cta-heading"
                   className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white tracking-tight"
                 >
-                  Let's build something meaningful.
+                  Let's build thoughtful products together.
                 </h2>
                 <p className="text-sm sm:text-base text-zinc-300 leading-relaxed">
-                  I'm open to product design roles and thoughtful collaborations. If you think we could work well together, I'd love to hear from you.
+                  I'm currently exploring Product Designer and UI/UX Designer opportunities where I can contribute to meaningful products and grow alongside experienced teams.
                 </p>
               </div>
 
@@ -77,7 +77,7 @@ export default function HomePage() {
                 </button>
 
                 <a
-                  href="/AljoKJ_UI_Designer_Resume.pdf"
+                  href="/Aljo_KJ_Product_Designer_Resume.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl border border-zinc-700 bg-transparent hover:bg-white hover:text-zinc-950 hover:border-white text-white text-sm font-semibold transition-all duration-200 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950"

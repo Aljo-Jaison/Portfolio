@@ -8,6 +8,7 @@ import {
   Phone, Wrench, Truck, HardHat, FileSpreadsheet, Layers, Send, TrendingUp,
   Award, Clock, CheckCheck, Eye, BookOpen, Brain
 } from 'lucide-react';
+import { CaseStudyProjectSnapshot, CaseStudyAdditionalTopics } from './CaseStudyFrameworkSections';
 
 export default function MkskabCaseStudyView({ 
   onBack, 
@@ -139,7 +140,7 @@ export default function MkskabCaseStudyView({
             <div className="lg:col-span-4 relative flex items-center justify-center">
               <div className="relative select-none w-full max-w-[540px] 2xl:max-w-[620px] mx-auto flex items-center justify-center py-2">
                 <img 
-                  src="/assets/case-studies/mkskab/mkskab-hero-macbook-mockup.webp" fetchPriority="high" decoding="async" 
+                  src="/assets/case-studies/mkskab/mkskab-hero-macbook-mockup.webp" fetchpriority="high" decoding="async" 
                   alt="MK SKAB General Constructions Website on MacBook Pro" 
                   className="w-full h-auto object-contain select-none drop-shadow-xs transition-transform duration-300 hover:scale-[1.02] cursor-pointer"
                   onClick={() => setActiveModalScreen({
@@ -211,6 +212,7 @@ export default function MkskabCaseStudyView({
             2. PROJECT OVERVIEW (3 Cards with Consistent Neutral Palette)
             ========================================================================= */}
         <section id="overview" className="space-y-6 scroll-mt-24">
+          <CaseStudyProjectSnapshot projectId="mkskab" />
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {/* Card 1: Project Overview */}
             <div className="bg-white rounded-2xl p-6 sm:p-7 border border-zinc-200/80 shadow-xs space-y-3.5">
@@ -888,6 +890,8 @@ export default function MkskabCaseStudyView({
             </div>
           </div>
         </section>
+
+        <CaseStudyAdditionalTopics projectId="mkskab" />
 
         {/* =========================================================================
             10. RETROSPECTIVE & KEY TAKEAWAYS (Mountain Flag + Card with Sparkle Doodle)

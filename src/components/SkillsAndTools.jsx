@@ -7,67 +7,94 @@ const specializations = [
   {
     name: 'Figma & FigJam',
     roleTag: 'Design Ops',
-    description: 'Auto-layout wizardry, advanced component variants, design tokens, and interactive variables for rock-solid design ops.',
+    description:
+      'Component-based design workflows, structured variants, design tokens, and interactive variables for consistent and maintainable design systems.',
     iconType: 'image',
     iconSrc: '/assets/tools/figma.svg',
   },
   {
     name: 'Product Strategy & UX',
-    roleTag: 'UX Strategist',
-    description: 'User research, journey mapping, heuristic evaluations, and data-informed product discovery to solve real problems.',
+    roleTag: 'Product discovery & UX',
+    description:
+      'User research, journey mapping, heuristic evaluations, and structured product discovery to solve real user problems.',
     iconType: 'lucide',
     LucideIcon: Compass,
   },
   {
     name: 'Design Systems & Tokens',
-    roleTag: 'System Architect',
-    description: 'Scalable enterprise component libraries, multi-brand themes, and WCAG accessibility standards built for speed.',
+    roleTag: 'Design systems',
+    description:
+      'Reusable component libraries, multi-brand themes, and WCAG accessibility standards built for clarity and consistency.',
     iconType: 'lucide',
     LucideIcon: Layers,
   },
   {
     name: 'Prototyping & Motion',
-    roleTag: 'Motion & Micro-UX',
-    description: 'Interactive flows, micro-interactions, and clickable high-fidelity prototypes that communicate intent, reduce friction, and delight users.',
+    roleTag: 'Interaction & Flows',
+    description:
+      'Interactive flows, subtle micro-interactions, and clickable prototypes that communicate intent and reduce user friction.',
     iconType: 'image',
     iconSrc: '/assets/tools/lottie.svg',
   },
   {
     name: 'Developer Handoff & Implementation',
     roleTag: 'Design to Code',
-    description: 'End-to-end design support, organized Figma files, and clear component specifications to ensure smooth, pixel-perfect engineering handoff.',
+    description:
+      'End-to-end design support, organized Figma files, and clear, implementation-ready specifications for smooth engineering collaboration.',
     iconType: 'lucide',
     LucideIcon: Code2,
   },
   {
     name: 'Conversion Optimization',
-    roleTag: 'Proven Growth',
-    description: 'A/B testing flows, funnel drop-off diagnosis, checkout streamline, and UX copy alignment that measurably move metrics.',
+    roleTag: 'Conversion-focused UX',
+    description:
+      'Testing user flows, diagnosing funnel drop-offs, streamlining checkouts, and aligning UX copy with business goals.',
     iconType: 'lucide',
     LucideIcon: TrendingUp,
   },
 ];
 
-// Technical Tools & Software Stack from Resume
-const softwareTools = [
-  { name: 'Figma', category: 'UI & Systems', logo: '/assets/tools/stack/figma.svg' },
-  { name: 'Illustrator', category: 'Vector & Brand', logo: '/assets/tools/stack/illustrator.svg' },
-  { name: 'Photoshop', category: 'Visual & Assets', logo: '/assets/tools/stack/photoshop.svg' },
-  { name: 'After Effects', category: 'Motion Graphics', logo: '/assets/tools/stack/aftereffects.svg' },
-  { name: 'Premiere Pro', category: 'Video Editing', logo: '/assets/tools/stack/premierepro.svg' },
-  { name: 'Unreal Engine', category: '3D & Interactive', logo: '/assets/tools/stack/unrealengine.svg' },
-  { name: 'Blender', category: '3D Modeling', logo: '/assets/tools/stack/blender.svg' },
-  { name: 'Canva', category: 'Quick Collateral', logo: '/assets/tools/stack/canva.svg' },
-  { name: 'HTML5', category: 'Semantic Web', logo: '/assets/tools/stack/html5.svg' },
-  { name: 'CSS3', category: 'Styling & Layout', logo: '/assets/tools/stack/css3.svg' },
-  { name: 'JavaScript', category: 'Interactivity', logo: '/assets/tools/stack/javascript.svg' },
-  { name: 'React.js', category: 'UI Engineering', logo: '/assets/tools/stack/react.svg' },
-  { name: 'Next.js', category: 'Web Framework', logo: '/assets/tools/stack/nextjs.svg' },
-  { name: 'GitHub', category: 'Version Control', logo: '/assets/tools/stack/github.svg' },
-  { name: 'Vercel', category: 'Deployment', logo: '/assets/tools/stack/vercel.svg' },
-  { name: 'ChatGPT', category: 'AI & Synthesis', logo: '/assets/tools/stack/chatgpt.svg' },
-  { name: 'Claude', category: 'AI & Prototyping', logo: '/assets/tools/stack/claude.svg' },
-  { name: 'Antigravity', category: 'Agentic IDE', logo: '/assets/tools/stack/antigravity.svg' },
+// Categorized Tools & Stack
+const toolCategories = [
+  {
+    category: 'Core product design',
+    tools: [
+      { name: 'Figma', logo: '/assets/tools/stack/figma.svg' },
+      { name: 'FigJam', logo: '/assets/tools/stack/figjam.svg' },
+      { name: 'Miro', logo: '/assets/tools/stack/miro.svg' },
+      { name: 'Illustrator', logo: '/assets/tools/stack/illustrator.svg' },
+      { name: 'Photoshop', logo: '/assets/tools/stack/photoshop.svg' },
+    ],
+  },
+  {
+    category: 'Design engineering',
+    tools: [
+      { name: 'HTML', logo: '/assets/tools/stack/html5.svg' },
+      { name: 'CSS', logo: '/assets/tools/stack/css3.svg' },
+      { name: 'JavaScript', logo: '/assets/tools/stack/javascript.svg' },
+      { name: 'React', logo: '/assets/tools/stack/react.svg' },
+      { name: 'Next.js', logo: '/assets/tools/stack/nextjs.svg' },
+      { name: 'GitHub', logo: '/assets/tools/stack/github.svg' },
+    ],
+  },
+  {
+    category: 'AI-assisted workflows',
+    tools: [
+      { name: 'ChatGPT', logo: '/assets/tools/stack/chatgpt.svg' },
+      { name: 'Claude', logo: '/assets/tools/stack/claude.svg' },
+      { name: 'Antigravity', logo: '/assets/tools/stack/antigravity.svg' },
+    ],
+  },
+  {
+    category: 'Additional creative capabilities',
+    tools: [
+      { name: 'After Effects', logo: '/assets/tools/stack/aftereffects.svg' },
+      { name: 'Premiere Pro', logo: '/assets/tools/stack/premierepro.svg' },
+      { name: 'Blender', logo: '/assets/tools/stack/blender.svg' },
+      { name: 'Unreal Engine', logo: '/assets/tools/stack/unrealengine.svg' },
+      { name: 'Canva', logo: '/assets/tools/stack/canva.svg' },
+    ],
+  },
 ];
 
 export default function SkillsAndTools() {
@@ -84,7 +111,7 @@ export default function SkillsAndTools() {
               Design Specialisations
             </h2>
             <p className="text-zinc-600 text-sm sm:text-base leading-relaxed tracking-normal">
-              Honed across 1+ years of product design experience—from strategic UX discovery to design system architecture and code-level developer handoff.
+              Honed across 1+ years of product design experience—from product discovery to consistent design systems and implementation-ready handoff.
             </p>
             <div className="pt-2">
               <a
@@ -119,7 +146,6 @@ export default function SkillsAndTools() {
                 key={index}
                 className="bg-white rounded-2xl p-5 sm:p-7 md:p-8 border border-zinc-200/70 shadow-xs hover:border-zinc-300 hover:shadow-md transition-all duration-200"
               >
-                {/* Card Top: Icon & Role Badge */}
                 <div>
                   <div className="flex items-center justify-between gap-4 mb-5">
                     <div className="w-12 h-12 rounded-xl bg-zinc-50 border border-zinc-200/60 flex items-center justify-center p-2.5 group-hover:bg-zinc-100/80 transition-colors shadow-2xs">
@@ -130,7 +156,7 @@ export default function SkillsAndTools() {
                           className="w-full h-full object-contain"
                         />
                       ) : (
-                        <Icon className="w-5 h-5 text-zinc-900 stroke-[1.8]" />
+                        <Icon className="w-5 h-5 text-zinc-900 stroke-[1.8]" aria-hidden="true" />
                       )}
                     </div>
 
@@ -144,7 +170,7 @@ export default function SkillsAndTools() {
                     <h3 className="text-base sm:text-lg font-bold text-zinc-950 tracking-tight">
                       {spec.name}
                     </h3>
-                    <p className="text-xs sm:text-sm text-zinc-500 leading-relaxed tracking-normal">
+                    <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed tracking-normal">
                       {spec.description}
                     </p>
                   </div>
@@ -154,42 +180,49 @@ export default function SkillsAndTools() {
           })}
         </div>
 
-        {/* Tools & Software Stack Strip */}
-        <div className="mt-12 sm:mt-16 pt-10 sm:pt-12 border-t border-zinc-100 space-y-6">
-          <div>
+        {/* Categorized Tools & Software Stack */}
+        <div className="mt-12 sm:mt-16 pt-10 sm:pt-12 border-t border-zinc-100 space-y-8">
+          <div className="space-y-2">
             <h3 className="text-xl sm:text-2xl font-extrabold text-zinc-950 tracking-tight">
               Tools & Stack I Work With
             </h3>
+            <p className="text-xs sm:text-sm text-zinc-600">
+              Organized by my core product design workflow, engineering collaboration, AI tools, and creative production.
+            </p>
           </div>
 
-          <div className="flex flex-wrap justify-center gap-3.5 sm:gap-4">
-            {softwareTools.map((tool) => (
-              <SpotlightShineCard
-                key={tool.name}
-                spotlightColor="rgba(24, 24, 27, 0.08)"
-                className="w-[calc(50%-0.45rem)] sm:w-[calc(33.333%-0.7rem)] md:w-[calc(25%-0.75rem)] lg:w-[calc(16.666%-0.85rem)] bg-white rounded-2xl p-4 border border-zinc-200/80 shadow-2xs hover:border-zinc-300 hover:shadow-md transition-all duration-300 cursor-default"
-              >
-                <div className="flex flex-col items-center text-center space-y-3 py-1">
-                  {/* Greyed-out by default, full OG brand color on hover */}
-                  <div className="w-11 h-11 rounded-xl bg-zinc-50/90 border border-zinc-200/60 flex items-center justify-center p-2 transition-all duration-300 group-hover:bg-white group-hover:scale-105 group-hover:border-zinc-300/80 shadow-2xs">
-                    <img
-                      src={tool.logo}
-                      alt={`${tool.name} logo`}
-                      loading="lazy"
-                      decoding="async"
-                      className="w-full h-full object-contain filter grayscale opacity-60 transition-all duration-300 group-hover:grayscale-0 group-hover:opacity-100"
-                    />
-                  </div>
-                  <div className="space-y-0.5">
-                    <div className="text-xs sm:text-sm font-bold text-zinc-900 tracking-tight">
-                      {tool.name}
-                    </div>
-                    <div className="text-[11px] font-medium text-zinc-400 group-hover:text-zinc-600 transition-colors">
-                      {tool.category}
-                    </div>
-                  </div>
+          <div className="space-y-8">
+            {toolCategories.map((group) => (
+              <div key={group.category} className="space-y-3.5">
+                <h4 className="text-xs sm:text-sm font-bold uppercase tracking-wider text-zinc-600">
+                  {group.category}
+                </h4>
+                <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3.5 sm:gap-4">
+                  {group.tools.map((tool) => (
+                    <SpotlightShineCard
+                      key={tool.name}
+                      spotlightColor="rgba(24, 24, 27, 0.08)"
+                      className="bg-white rounded-2xl p-4 border border-zinc-200/80 shadow-2xs hover:border-zinc-300 hover:shadow-md transition-all duration-300 cursor-default"
+                    >
+                      <div className="flex flex-col items-center text-center space-y-2.5 py-1">
+                        {/* Full color on mobile; greyed-out -> brand color on desktop hover */}
+                        <div className="w-11 h-11 rounded-xl bg-zinc-50/90 border border-zinc-200/60 flex items-center justify-center p-2 transition-all duration-300 group-hover:bg-white group-hover:scale-105 group-hover:border-zinc-300/80 shadow-2xs">
+                          <img
+                            src={tool.logo}
+                            alt={`${tool.name} logo`}
+                            loading="lazy"
+                            decoding="async"
+                            className="w-full h-full object-contain filter grayscale-0 lg:grayscale opacity-95 lg:opacity-65 transition-all duration-300 lg:group-hover:grayscale-0 lg:group-hover:opacity-100"
+                          />
+                        </div>
+                        <div className="text-xs sm:text-sm font-bold text-zinc-900 tracking-tight">
+                          {tool.name}
+                        </div>
+                      </div>
+                    </SpotlightShineCard>
+                  ))}
                 </div>
-              </SpotlightShineCard>
+              </div>
             ))}
           </div>
         </div>

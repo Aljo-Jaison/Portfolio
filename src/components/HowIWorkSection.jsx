@@ -83,7 +83,7 @@ export default function HowIWorkSection() {
                 id="how-i-work-heading"
                 className="text-3xl sm:text-4xl lg:text-[40px] font-semibold text-zinc-950 tracking-tight leading-[1.12]"
               >
-                A little more about how I work.
+                How I think and work.
               </h2>
 
               <p className="text-sm sm:text-[15px] text-zinc-600 leading-[1.65]">

@@ -22,7 +22,7 @@ export default function Footer() {
             <button 
               type="button"
               onClick={() => navigate('home')}
-              className="flex items-center gap-3 text-left cursor-pointer group"
+              className="flex items-center gap-3 text-left cursor-pointer group rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
             >
               <img 
                 src="/assets/logo-white.png" 
@@ -53,7 +53,7 @@ export default function Footer() {
 
             <button
               onClick={scrollToTop}
-              className="p-2 sm:p-2.5 rounded-xl bg-zinc-900 border border-zinc-800 text-zinc-400 hover:text-white hover:bg-zinc-800 hover:border-zinc-700 transition-all cursor-pointer"
+              className="p-2 sm:p-2.5 rounded-xl bg-zinc-900 border border-zinc-800 text-zinc-400 hover:text-white hover:bg-zinc-800 hover:border-zinc-700 transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               title="Back to top"
               aria-label="Back to top"
             >
