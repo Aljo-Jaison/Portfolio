@@ -43,7 +43,7 @@ const PAGE_META = {
 const CASE_STUDY_META = {
   columsprout: {
     title: 'Columsprout AI Case Study | Aljo K J — Product Designer',
-    description: '0-to-1 AI commerce SaaS platform and storefront assistant UX case study by Aljo K J.',
+    description: '0-to-1 AI commerce SaaS platform: Session Summary intelligence, Appearance & Preferences configuration, and storefront assistant UX case study by Aljo K J.',
   },
   tutoz: {
     title: 'Tutoz AI Learning App Case Study | Aljo K J — Product Designer',
@@ -51,11 +51,11 @@ const CASE_STUDY_META = {
   },
   ceknpy: {
     title: 'CEK Institutional Portal Case Study | Aljo K J — Product Designer',
-    description: 'End-to-end UX redesign and WCAG 2.2 AA frontend build for College of Engineering Karunagappally.',
+    description: 'End-to-end UX redesign, verified Information Architecture, user journeys, and WCAG 2.2 AA frontend build for College of Engineering Karunagappally.',
   },
   mkskab: {
     title: 'MK SKAB General Constructions Case Study | Aljo K J — Product Designer',
-    description: 'B2B corporate web presence and heavy machinery fleet catalog UX case study by Aljo K J.',
+    description: 'B2B corporate web presence, verified Information Architecture, user journeys, and heavy machinery fleet catalog UX case study by Aljo K J.',
   },
 };
 

@@ -41,7 +41,7 @@ const ROUTES = [
     route: '/case-study/columsprout',
     title: 'Columsprout AI Case Study | Aljo K J — Product Designer',
     description:
-      '0-to-1 AI commerce SaaS platform and storefront assistant UX case study by Aljo K J.',
+      '0-to-1 AI commerce SaaS platform: Session Summary intelligence, Appearance & Preferences configuration, and storefront assistant UX case study by Aljo K J.',
   },
   {
     route: '/case-study/tutoz',
@@ -53,13 +53,13 @@ const ROUTES = [
     route: '/case-study/ceknpy',
     title: 'CEK Institutional Portal Case Study | Aljo K J — Product Designer',
     description:
-      'End-to-end UX redesign and responsive frontend build for College of Engineering Karunagappally.',
+      'End-to-end UX redesign, verified Information Architecture, user journeys, and WCAG 2.2 AA frontend build for College of Engineering Karunagappally.',
   },
   {
     route: '/case-study/mkskab',
     title: 'MK SKAB General Constructions Case Study | Aljo K J — Product Designer',
     description:
-      'B2B corporate web presence and heavy machinery fleet catalog UX case study by Aljo K J.',
+      'B2B corporate web presence, verified Information Architecture, user journeys, and heavy machinery fleet catalog UX case study by Aljo K J.',
   },
 ];
 
