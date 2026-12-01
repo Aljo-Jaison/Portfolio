@@ -8,6 +8,7 @@ import {
   RotateCcw,
   CheckCircle2,
 } from 'lucide-react';
+import ColumsproutDesignEvolution from './ColumsproutDesignEvolution';
 
 const PROJECT_FRAMEWORK_DATA = {
   columsprout: {
@@ -370,41 +371,45 @@ export function CaseStudyAdditionalTopics({ projectId }) {
             id="topic-exploration"
             className="text-2xl sm:text-3xl md:text-4xl font-black text-zinc-950 tracking-tight"
           >
-            Early Concepts, Alternatives &amp; Rejected Ideas
+            {projectId === 'columsprout'
+              ? 'Design Evolution & Key Iterations'
+              : 'Early Concepts, Alternatives & Rejected Ideas'}
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-          <div className="bg-white rounded-2xl p-6 border border-zinc-200/80 shadow-xs space-y-2.5">
-            <div className="w-9 h-9 rounded-xl bg-zinc-100 flex items-center justify-center text-zinc-800">
-              <Lightbulb className="w-4 h-4" aria-hidden="true" />
+        {projectId !== 'columsprout' && (
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div className="bg-white rounded-2xl p-6 border border-zinc-200/80 shadow-xs space-y-2.5">
+              <div className="w-9 h-9 rounded-xl bg-zinc-100 flex items-center justify-center text-zinc-800">
+                <Lightbulb className="w-4 h-4" aria-hidden="true" />
+              </div>
+              <h3 className="text-base font-bold text-zinc-950">Early Concepts &amp; Wireframes</h3>
+              <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+                {exploration.concepts}
+              </p>
             </div>
-            <h3 className="text-base font-bold text-zinc-950">Early Concepts &amp; Wireframes</h3>
-            <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed">
-              {exploration.concepts}
-            </p>
-          </div>
 
-          <div className="bg-white rounded-2xl p-6 border border-zinc-200/80 shadow-xs space-y-2.5">
-            <div className="w-9 h-9 rounded-xl bg-zinc-100 flex items-center justify-center text-zinc-800">
-              <GitBranch className="w-4 h-4" aria-hidden="true" />
+            <div className="bg-white rounded-2xl p-6 border border-zinc-200/80 shadow-xs space-y-2.5">
+              <div className="w-9 h-9 rounded-xl bg-zinc-100 flex items-center justify-center text-zinc-800">
+                <GitBranch className="w-4 h-4" aria-hidden="true" />
+              </div>
+              <h3 className="text-base font-bold text-zinc-950">Alternative Approaches</h3>
+              <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+                {exploration.alternatives}
+              </p>
             </div>
-            <h3 className="text-base font-bold text-zinc-950">Alternative Approaches</h3>
-            <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed">
-              {exploration.alternatives}
-            </p>
-          </div>
 
-          <div className="bg-white rounded-2xl p-6 border border-zinc-200/80 shadow-xs space-y-2.5">
-            <div className="w-9 h-9 rounded-xl bg-zinc-100 flex items-center justify-center text-zinc-800">
-              <RotateCcw className="w-4 h-4" aria-hidden="true" />
+            <div className="bg-white rounded-2xl p-6 border border-zinc-200/80 shadow-xs space-y-2.5">
+              <div className="w-9 h-9 rounded-xl bg-zinc-100 flex items-center justify-center text-zinc-800">
+                <RotateCcw className="w-4 h-4" aria-hidden="true" />
+              </div>
+              <h3 className="text-base font-bold text-zinc-950">Rejected Ideas</h3>
+              <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+                {exploration.rejected}
+              </p>
             </div>
-            <h3 className="text-base font-bold text-zinc-950">Rejected Ideas</h3>
-            <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed">
-              {exploration.rejected}
-            </p>
           </div>
-        </div>
+        )}
 
         {projectId === 'ceknpy' && (
           <div className="bg-white rounded-2xl p-6 sm:p-7 border border-zinc-200/80 shadow-xs space-y-6">
@@ -578,41 +583,45 @@ export function CaseStudyAdditionalTopics({ projectId }) {
             </div>
           </div>
         )}
+
+        {projectId === 'columsprout' && <ColumsproutDesignEvolution />}
       </section>
 
-      {/* 07 — Design Decisions & Trade-offs */}
-      <section aria-labelledby="topic-tradeoffs" className="space-y-6">
-        <div className="space-y-2 max-w-3xl">
-          <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-500">
-            07 — Design Decisions &amp; Trade-offs
-          </div>
-          <h2
-            id="topic-tradeoffs"
-            className="text-2xl sm:text-3xl md:text-4xl font-black text-zinc-950 tracking-tight"
-          >
-            Reasoning Behind Key Choices &amp; Limitations
-          </h2>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-          {tradeoffs.map((item) => (
-            <div
-              key={item.decision}
-              className="bg-white rounded-2xl p-6 sm:p-7 border border-zinc-200/80 shadow-xs space-y-3"
-            >
-              <h3 className="text-base sm:text-lg font-bold text-zinc-950 leading-snug">
-                {item.decision}
-              </h3>
-              <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed">
-                <strong className="text-zinc-900">Reasoning:</strong> {item.reasoning}
-              </p>
-              <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed pt-2 border-t border-zinc-100">
-                <strong className="text-zinc-900">Trade-off / Limitation:</strong> {item.limitation}
-              </p>
+      {/* 07 — Design Decisions & Trade-offs (skipped for Columsprout since covered in Design Iterations above) */}
+      {projectId !== 'columsprout' && (
+        <section aria-labelledby="topic-tradeoffs" className="space-y-6">
+          <div className="space-y-2 max-w-3xl">
+            <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-500">
+              07 — Design Decisions &amp; Trade-offs
             </div>
-          ))}
-        </div>
-      </section>
+            <h2
+              id="topic-tradeoffs"
+              className="text-2xl sm:text-3xl md:text-4xl font-black text-zinc-950 tracking-tight"
+            >
+              Reasoning Behind Key Choices &amp; Limitations
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {tradeoffs.map((item) => (
+              <div
+                key={item.decision}
+                className="bg-white rounded-2xl p-6 sm:p-7 border border-zinc-200/80 shadow-xs space-y-3"
+              >
+                <h3 className="text-base sm:text-lg font-bold text-zinc-950 leading-snug">
+                  {item.decision}
+                </h3>
+                <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+                  <strong className="text-zinc-900">Reasoning:</strong> {item.reasoning}
+                </p>
+                <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed pt-2 border-t border-zinc-100">
+                  <strong className="text-zinc-900">Trade-off / Limitation:</strong> {item.limitation}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* 10 — Testing & Iteration + 11 — Outcome & Impact */}
       <section aria-labelledby="topic-testing-outcome" className="space-y-6">
