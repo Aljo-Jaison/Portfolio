@@ -13,7 +13,7 @@ const PROJECT_FRAMEWORK_DATA = {
   columsprout: {
     snapshot: {
       role: 'Founding Product Designer',
-      timeline: '2025 – Present (Ongoing)',
+      timeline: 'Jan 2026 – Present (Ongoing)',
       team: 'Founders, Frontend & AI Engineers (4–6 people)',
       scope: '0-to-1 Merchant Backoffice, Storefront AI Widget & Design System',
       status: 'Shipped & actively iterating with pilot D2C merchants',
@@ -77,7 +77,7 @@ const PROJECT_FRAMEWORK_DATA = {
   tutoz: {
     snapshot: {
       role: 'Lead UI/UX Designer',
-      timeline: '2024 – 2025 (4 Months)',
+      timeline: '2025 (4 Months)',
       team: 'IIT Palakkad Research Mentors, Mobile Developers, Product Leads',
       scope: 'End-to-End Mobile App UX (Onboarding, AI Doubt Solver, Notebooks, Gamification)',
       status: 'Designed & handed off for cross-platform mobile build',
