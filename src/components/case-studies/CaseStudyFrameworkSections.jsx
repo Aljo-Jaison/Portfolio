@@ -283,13 +283,13 @@ export function CaseStudyProjectSnapshot({ projectId }) {
 
   return (
     <div className="bg-zinc-50/90 rounded-2xl p-5 sm:p-6 border border-zinc-200/80 shadow-2xs">
-      <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-500 mb-4">
+      <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-700 mb-4">
         01 — Project Overview &amp; Snapshot
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-5">
         {items.map((item) => (
           <div key={item.label} className="space-y-1">
-            <div className="text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
+            <div className="text-[11px] font-semibold uppercase tracking-wider text-zinc-700">
               {item.label}
             </div>
             <div className="text-xs sm:text-sm font-bold text-zinc-900 leading-snug">
@@ -313,7 +313,7 @@ export function CaseStudyAdditionalTopics({ projectId }) {
       {/* 05 — Defining Success */}
       <section aria-labelledby="topic-defining-success" className="space-y-6">
         <div className="space-y-2 max-w-3xl">
-          <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-500">
+          <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-700">
             05 — Defining Success
           </div>
           <h2
@@ -364,7 +364,7 @@ export function CaseStudyAdditionalTopics({ projectId }) {
       {/* 06 — Exploration & Ideation */}
       <section aria-labelledby="topic-exploration" className="space-y-6">
         <div className="space-y-2 max-w-3xl">
-          <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-500">
+          <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-700">
             06 — Exploration &amp; Ideation
           </div>
           <h2
@@ -422,7 +422,7 @@ export function CaseStudyAdditionalTopics({ projectId }) {
                   Low-fidelity structural wireframes across the Home, Events, and Department pages compared against the final high-contrast institutional portal.
                 </p>
               </div>
-              <span className="text-[11px] font-semibold uppercase tracking-wider text-zinc-500 shrink-0">
+              <span className="text-[11px] font-semibold uppercase tracking-wider text-zinc-700 shrink-0">
                 Lo-Fi Wireframes → Shipped UI
               </span>
             </div>
@@ -526,7 +526,7 @@ export function CaseStudyAdditionalTopics({ projectId }) {
                   Validating the B2B information hierarchy, tabbed equipment-rental explorer, and quote conversion flow before applying industrial branding.
                 </p>
               </div>
-              <span className="text-[11px] font-semibold uppercase tracking-wider text-zinc-500 shrink-0">
+              <span className="text-[11px] font-semibold uppercase tracking-wider text-zinc-700 shrink-0">
                 Lo-Fi Wireframe → Shipped UI
               </span>
             </div>
@@ -591,7 +591,7 @@ export function CaseStudyAdditionalTopics({ projectId }) {
       {projectId !== 'columsprout' && (
         <section aria-labelledby="topic-tradeoffs" className="space-y-6">
           <div className="space-y-2 max-w-3xl">
-            <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-500">
+            <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-700">
               07 — Design Decisions &amp; Trade-offs
             </div>
             <h2
@@ -626,7 +626,7 @@ export function CaseStudyAdditionalTopics({ projectId }) {
       {/* 10 — Testing & Iteration + 11 — Outcome & Impact */}
       <section aria-labelledby="topic-testing-outcome" className="space-y-6">
         <div className="space-y-2 max-w-3xl">
-          <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-500">
+          <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-700">
             10 &amp; 11 — Testing, Iteration &amp; Outcome
           </div>
           <h2

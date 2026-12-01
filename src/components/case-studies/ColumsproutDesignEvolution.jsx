@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { ZoomIn, X, Lock, ChevronDown, ChevronUp, ArrowRight } from 'lucide-react';
 
 const APPEARANCE_ITERATIONS = [
@@ -234,10 +234,10 @@ function NativeEvolutionSection({
                 key={iter.step}
                 type="button"
                 onClick={() => onSelect(idx)}
-                className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer whitespace-nowrap ${
+                className={`px-3.5 py-2 min-h-[44px] rounded-lg text-xs font-bold transition-all cursor-pointer whitespace-nowrap ${
                   active
                     ? 'bg-zinc-950 text-white shadow-2xs'
-                    : 'text-zinc-600 hover:text-zinc-950'
+                    : 'text-zinc-700 hover:text-zinc-950'
                 }`}
               >
                 {iter.shortLabel}
@@ -272,11 +272,11 @@ function NativeEvolutionSection({
                   <span className="w-2.5 h-2.5 rounded-full bg-[#FFBD2E] border border-[#DEA123]/60 inline-block" />
                   <span className="w-2.5 h-2.5 rounded-full bg-[#27C93F] border border-[#1AAB29]/60 inline-block" />
                 </div>
-                <div className="px-2.5 py-0.5 rounded-md bg-white border border-zinc-200/80 text-[10px] text-zinc-500 font-mono flex items-center gap-1.5 shadow-2xs">
-                  <Lock className="w-2.5 h-2.5 text-emerald-600 shrink-0" aria-hidden="true" />
+                <div className="px-2.5 py-0.5 rounded-md bg-white border border-zinc-200/80 text-[11px] text-zinc-700 font-mono flex items-center gap-1.5 shadow-2xs">
+                  <Lock className="w-2.5 h-2.5 text-emerald-700 shrink-0" aria-hidden="true" />
                   <span className="truncate max-w-[180px] sm:max-w-[260px]">{current.url}</span>
                 </div>
-                <div className="flex items-center text-zinc-400 group-hover:text-[#423EC7] transition-colors">
+                <div className="flex items-center text-zinc-600 group-hover:text-[#3530B2] transition-colors">
                   <ZoomIn className="w-3.5 h-3.5" aria-hidden="true" />
                 </div>
               </div>
@@ -294,7 +294,7 @@ function NativeEvolutionSection({
           {/* Right: Clean Rationale Card (5 cols) */}
           <div className="lg:col-span-5 bg-white rounded-2xl p-5 sm:p-6 border border-zinc-200/80 shadow-xs space-y-4">
             <div className="flex items-center justify-between gap-2">
-              <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#423EC7] bg-[#423EC7]/10 px-2.5 py-1 rounded-md">
+              <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#3530B2] bg-[#423EC7]/10 px-2.5 py-1 rounded-md">
                 Iteration {current.step}
               </span>
               {densityPill}
@@ -349,11 +349,11 @@ function NativeEvolutionSection({
               key={card.title}
               className="bg-white rounded-2xl p-5 sm:p-6 border border-zinc-200/80 shadow-2xs space-y-2.5"
             >
-              <div className="text-xs font-mono font-bold uppercase tracking-wider text-[#423EC7]">
+              <div className="text-xs font-mono font-bold uppercase tracking-wider text-[#3530B2]">
                 {card.eyebrow}
               </div>
               <h5 className="text-base sm:text-lg font-bold text-zinc-950 leading-snug">{card.title}</h5>
-              <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed">{card.body}</p>
+              <p className="text-xs sm:text-sm text-zinc-700 leading-relaxed">{card.body}</p>
             </div>
           ))}
         </div>
@@ -364,7 +364,7 @@ function NativeEvolutionSection({
             type="button"
             onClick={() => setShowMatrix(!showMatrix)}
             aria-expanded={showMatrix}
-            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#423EC7] hover:text-zinc-950 transition-colors cursor-pointer"
+            className="inline-flex items-center gap-1.5 py-2.5 min-h-[44px] text-xs sm:text-sm font-bold text-[#3530B2] hover:text-zinc-950 transition-colors cursor-pointer"
           >
             <span>{showMatrix ? 'Hide iteration comparison' : 'Compare iterations side-by-side'}</span>
             {showMatrix ? (
@@ -423,6 +423,15 @@ export default function ColumsproutDesignEvolution() {
   const [appearanceIdx, setAppearanceIdx] = useState(2);
   const [preferencesIdx, setPreferencesIdx] = useState(1);
   const [zoomed, setZoomed] = useState(null);
+
+  useEffect(() => {
+    if (!zoomed) return undefined;
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') setZoomed(null);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [zoomed]);
 
   return (
     <div className="space-y-12 pt-2">
@@ -490,7 +499,7 @@ export default function ColumsproutDesignEvolution() {
               <button
                 type="button"
                 onClick={() => setZoomed(null)}
-                className="p-1.5 rounded-lg text-zinc-600 hover:text-zinc-950 hover:bg-zinc-100 cursor-pointer"
+                className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-lg text-zinc-700 hover:text-zinc-950 hover:bg-zinc-100 cursor-pointer"
                 aria-label="Close preview"
               >
                 <X className="w-4 h-4" />
