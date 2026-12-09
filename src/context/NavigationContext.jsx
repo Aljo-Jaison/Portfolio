@@ -1,4 +1,5 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
+import { initAnalytics, trackPageView } from '../utils/analytics';
 
 const NavigationContext = createContext({
   currentPage: 'home',
@@ -129,6 +130,9 @@ export function NavigationProvider({ children }) {
     updateMetaTag('meta[name="twitter:title"]', 'content', title);
     updateMetaTag('meta[name="twitter:description"]', 'content', description);
     updateMetaTag('meta[name="twitter:url"]', 'content', fullUrl);
+
+    initAnalytics();
+    trackPageView(currentPage, selectedCaseStudy);
   }, [currentPage, selectedCaseStudy]);
 
   const openCaseStudy = (projectId = 'tutoz') => {
