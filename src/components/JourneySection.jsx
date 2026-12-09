@@ -26,10 +26,10 @@ export default function JourneySection() {
       id: 1,
       year: '2026',
       icon: Sparkles,
-      prefix: 'Started as ',
-      highlight: 'Founding Product Designer',
+      prefix: 'Worked as ',
+      highlight: 'Product Designer - AI & SaaS',
       organization: 'Columsprout AI',
-      date: "Jan '26 – Present",
+      date: "Jan '26 – Oct '26",
     },
     {
       id: 2,
@@ -45,9 +45,9 @@ export default function JourneySection() {
       year: '2025',
       icon: GraduationCap,
       prefix: 'Completed ',
-      highlight: 'Product Design Internship',
-      organization: 'SATCARD, IIT Palakkad',
-      date: 'Sep 2025',
+      highlight: 'UX/UI Design Internship',
+      organization: 'SATCARD - IIT Palakkad',
+      date: "May '25 – Aug '25",
     },
     {
       id: 4,
@@ -171,7 +171,7 @@ export default function JourneySection() {
               <button
                 type="button"
                 onClick={() => setSelectedYear('all')}
-                className="text-xs font-semibold text-zinc-500 hover:text-zinc-950 underline cursor-pointer"
+                className="min-h-[44px] inline-flex items-center px-3 text-xs font-semibold text-zinc-600 hover:text-zinc-950 underline cursor-pointer"
               >
                 Showing {selectedYear} milestones (Click to view all years)
               </button>
@@ -201,14 +201,14 @@ export default function JourneySection() {
                       <span className="font-normal text-zinc-600">{item.prefix}</span>
                       <strong className="font-bold text-zinc-950">{item.highlight}</strong>
                     </div>
-                    <div className="text-xs sm:text-sm text-zinc-500 font-medium mt-0.5">
+                    <div className="text-xs sm:text-sm text-zinc-600 font-medium mt-0.5">
                       {item.organization}
                     </div>
                   </div>
                 </div>
 
                 {/* Right Side: Clean Date */}
-                <div className="text-xs sm:text-sm font-semibold text-zinc-500 shrink-0 self-start sm:self-center pl-[50px] sm:pl-0 sm:text-right">
+                <div className="text-xs sm:text-sm font-semibold text-zinc-600 shrink-0 self-start sm:self-center pl-[50px] sm:pl-0 sm:text-right">
                   {item.date}
                 </div>
               </div>

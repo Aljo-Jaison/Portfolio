@@ -22,14 +22,14 @@ const designIdentity = [
 
 const careerMilestones = [
   {
-    year: "Jan '26 – Present",
-    role: 'Founding Product Designer - AI & SaaS',
+    year: "Jan '26 – Oct '26",
+    role: 'Product Designer - AI & SaaS',
     company: 'columsproutAI',
     description: 'Owning end-to-end product design for AI-powered SaaS workflows, building a scalable design system with reusable components and tokens, and delivering developer-ready Figma specifications.',
   },
   {
-    year: "May '25 – Sep '25",
-    role: 'UI/UX Designer',
+    year: "May '25 – Aug '25",
+    role: 'UX/UI Design Intern',
     company: 'SATCARD - IIT PALAKKAD',
     description: 'Designed mobile and web experiences (TUTOZ learning platform), conducted usability testing with 15+ users, and collaborated closely with engineering teams for production-ready handoff.',
   },
@@ -62,14 +62,14 @@ export default function AboutSection() {
               <a
                 href="/contact"
                 onClick={(e) => { e.preventDefault(); navigate('contact'); }}
-                className="btn-secondary px-4 sm:px-5 py-2.5 text-xs sm:text-sm rounded-lg cursor-pointer"
+                className="btn-secondary min-h-[44px] inline-flex items-center px-4 sm:px-5 py-2.5 text-xs sm:text-sm rounded-lg cursor-pointer"
               >
                 Let's Connect
               </a>
               <a
                 href="/Aljo_KJ_Product_Designer_Resume.pdf"
                 download="Aljo_KJ_Product_Designer_Resume.pdf"
-                className="btn-primary inline-flex items-center gap-1.5 px-4 sm:px-5 py-2.5 rounded-lg text-xs sm:text-sm transition-all shadow-xs"
+                className="btn-primary min-h-[44px] inline-flex items-center gap-1.5 px-4 sm:px-5 py-2.5 rounded-lg text-xs sm:text-sm transition-all shadow-xs"
                 title="Download Resume (PDF)"
               >
                 <Download className="w-3.5 h-3.5" aria-hidden="true" />
@@ -79,7 +79,7 @@ export default function AboutSection() {
                 href="https://www.linkedin.com/in/aljo-kj/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold text-zinc-800 hover:text-zinc-950 hover:bg-zinc-50 border border-zinc-200/80 transition-all shadow-xs"
+                className="min-h-[44px] inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold text-zinc-800 hover:text-zinc-950 hover:bg-zinc-50 border border-zinc-200/80 transition-all shadow-xs"
               >
                 <span>LinkedIn</span>
                 <span className="text-zinc-500" aria-hidden="true">↗</span>
@@ -157,7 +157,7 @@ export default function AboutSection() {
               </p>
             </div>
             <span className="text-xs font-semibold px-2.5 py-1 rounded-md bg-zinc-50 border border-zinc-200/80 text-zinc-700">
-              2025 – Present
+              2025 – 2026
             </span>
           </div>
 

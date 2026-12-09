@@ -14,10 +14,10 @@ const PROJECT_FRAMEWORK_DATA = {
   columsprout: {
     snapshot: {
       role: 'Founding Product Designer',
-      timeline: 'Jan 2026 – Present (Ongoing)',
+      timeline: 'Jan 2026 – Oct 2026',
       team: 'Founders, Frontend & AI Engineers (4–6 people)',
       scope: '0-to-1 Merchant Backoffice, Storefront AI Widget & Design System',
-      status: 'Shipped & actively iterating with pilot D2C merchants',
+      status: 'Shipped to production (Jan – Oct 2026)',
     },
     definingSuccess: {
       userNeeds:
