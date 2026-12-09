@@ -21,11 +21,11 @@ export default function HomePage() {
       {/* Client Logos Ribbon ("TEAMS AND ORGANIZATIONS I'VE WORKED WITH") */}
       <SocialProof />
 
-      {/* Selected Works (Sticky 3-Project Showcase excluding MK SKAB) */}
+      {/* Selected Works (Sticky 3-Project Showcase: Columsprout AI, Tutoz, CEK) */}
       <StackedProjectsSection
         title="Selected Works"
         subtitle="Selected case studies across AI SaaS, EdTech mobile, and accessible web experiences."
-        excludeIds={['mkskab']}
+        excludeIds={['onequestion', 'mkskab']}
         limit={3}
         showViewAllCta={true}
       />

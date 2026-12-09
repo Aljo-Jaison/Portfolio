@@ -560,13 +560,10 @@ export default function MkskabCaseStudyView({
         <section id="architecture" className="space-y-6 scroll-mt-24">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
             <div className="space-y-2 max-w-3xl">
-              <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-500">
-                MK SKAB / Website Architecture • Content &amp; Conversion Hierarchy
-              </div>
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-zinc-950 tracking-tight">
                 Information Architecture
               </h2>
-              <p className="text-sm sm:text-base text-zinc-600 leading-relaxed">
+              <p className="text-sm sm:text-base text-zinc-700 leading-relaxed">
                 Verified full-site hierarchy of <span className="font-semibold text-zinc-800">mkskab.com</span>, mapping 12 industrial and IT divisions into a streamlined path from capability discovery to RFQ submission.
               </p>
             </div>
@@ -743,13 +740,10 @@ export default function MkskabCaseStudyView({
           {/* Key User Journeys */}
           <div className="space-y-6 pt-4">
             <div className="space-y-2 max-w-3xl">
-              <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-500">
-                End-to-End Conversion Paths
-              </div>
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-zinc-950 tracking-tight">
                 Key User Journeys
               </h2>
-              <p className="text-sm sm:text-base text-zinc-600 leading-relaxed font-normal">
+              <p className="text-sm sm:text-base text-zinc-700 leading-relaxed font-normal">
                 Tailored to the three primary B2B decision-makers—minimizing friction between capability discovery, compliance checks, and quote submission.
               </p>
             </div>

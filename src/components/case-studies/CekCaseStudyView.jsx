@@ -752,13 +752,10 @@ export default function CekCaseStudyView({
           <div className="space-y-6">
             <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
               <div className="space-y-2 max-w-3xl">
-                <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-500">
-                  CEK / Website Redesign • Desktop &amp; Site Content Hierarchy
-                </div>
                 <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-zinc-950 tracking-tight">
                   Information Architecture
                 </h2>
-                <p className="text-sm sm:text-base text-zinc-600 leading-relaxed font-normal">
+                <p className="text-sm sm:text-base text-zinc-700 leading-relaxed font-normal">
                   Verified full-site hierarchy of <span className="font-semibold text-zinc-800">ceknpy.vercel.app</span>, mapping how homepage sections branch into dedicated academic, administrative, and community destinations.
                 </p>
               </div>
@@ -976,13 +973,10 @@ export default function CekCaseStudyView({
           {/* Core User Journeys */}
           <div className="space-y-6">
             <div className="space-y-2 max-w-3xl">
-              <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-500">
-                End-to-End Paths
-              </div>
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-zinc-950 tracking-tight">
                 Key User Journeys
               </h2>
-              <p className="text-sm sm:text-base text-zinc-600 leading-relaxed font-normal">
+              <p className="text-sm sm:text-base text-zinc-700 leading-relaxed font-normal">
                 Designed around the three primary tasks visitors arrive to complete—minimizing clicks to high-urgency academic and admission information.
               </p>
             </div>

@@ -53,3 +53,8 @@ Aljo K J is a Product Designer with a background in Computer Science Engineering
 - Live Site: https://www.mkskab.com/
 - Role: UI/UX Product Designer & Web Developer
 - Overview: Corporate B2B web platform for an industrial contracting and heavy machinery rental group in Saudi Arabia, featuring a structured fleet catalog, 12 industrial service divisions, and a direct Request-for-Quote (RFQ) / WhatsApp operations funnel.
+
+### 5. One Question (Mobile UX Audit & Product Redesign)
+- URL: https://aljokjportfolio.vercel.app/case-study/onequestion
+- Role: Product Designer (Hiring Evaluation Assessment)
+- Overview: Conducted a 10-issue heuristic UX audit (UX-01 to UX-10) of the One Question daily self-reflection app, restructured the IA into labeled Today, Journey, and Insights destinations, and designed a calm 20-screen UI system with a 43-frame Figma prototype.

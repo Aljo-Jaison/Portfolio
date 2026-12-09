@@ -23,7 +23,7 @@ const ROUTES = [
     route: '/works',
     title: 'Work & Case Studies | Aljo K J — Product Designer',
     description:
-      'Explore product design case studies by Aljo K J across AI commerce (Columsprout AI), EdTech (Tutoz), institutional web (CEK), and B2B engineering (MK SKAB).',
+      'Explore product design case studies by Aljo K J across AI commerce (Columsprout AI), EdTech (Tutoz), mobile UX audit (One Question), institutional web (CEK), and B2B engineering (MK SKAB).',
   },
   {
     route: '/about',
@@ -60,6 +60,12 @@ const ROUTES = [
     title: 'MK SKAB General Constructions Case Study | Aljo K J — Product Designer',
     description:
       'B2B corporate web presence, verified Information Architecture, user journeys, and heavy machinery fleet catalog UX case study by Aljo K J.',
+  },
+  {
+    route: '/case-study/onequestion',
+    title: 'One Question UX Audit & Redesign Case Study | Aljo K J — Product Designer',
+    description:
+      '10-issue heuristic UX audit, information architecture redesign, and 43-frame Figma prototype for the One Question daily self-reflection app.',
   },
 ];
 

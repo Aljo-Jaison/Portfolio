@@ -283,9 +283,6 @@ export function CaseStudyProjectSnapshot({ projectId }) {
 
   return (
     <div className="bg-zinc-50/90 rounded-2xl p-5 sm:p-6 border border-zinc-200/80 shadow-2xs">
-      <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-700 mb-4">
-        01 — Project Overview &amp; Snapshot
-      </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-5">
         {items.map((item) => (
           <div key={item.label} className="space-y-1">
@@ -310,12 +307,9 @@ export function CaseStudyAdditionalTopics({ projectId }) {
 
   return (
     <div className="space-y-16 sm:space-y-20">
-      {/* 05 — Defining Success */}
+      {/* Defining Success */}
       <section aria-labelledby="topic-defining-success" className="space-y-6">
         <div className="space-y-2 max-w-3xl">
-          <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-700">
-            05 — Defining Success
-          </div>
           <h2
             id="topic-defining-success"
             className="text-2xl sm:text-3xl md:text-4xl font-black text-zinc-950 tracking-tight"
@@ -361,12 +355,9 @@ export function CaseStudyAdditionalTopics({ projectId }) {
         </div>
       </section>
 
-      {/* 06 — Exploration & Ideation */}
+      {/* Exploration & Ideation */}
       <section aria-labelledby="topic-exploration" className="space-y-6">
         <div className="space-y-2 max-w-3xl">
-          <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-700">
-            06 — Exploration &amp; Ideation
-          </div>
           <h2
             id="topic-exploration"
             className="text-2xl sm:text-3xl md:text-4xl font-black text-zinc-950 tracking-tight"
@@ -587,13 +578,10 @@ export function CaseStudyAdditionalTopics({ projectId }) {
         {projectId === 'columsprout' && <ColumsproutDesignEvolution />}
       </section>
 
-      {/* 07 — Design Decisions & Trade-offs (skipped for Columsprout since covered in Design Iterations above) */}
+      {/* Design Decisions & Trade-offs (skipped for Columsprout since covered in Design Iterations above) */}
       {projectId !== 'columsprout' && (
         <section aria-labelledby="topic-tradeoffs" className="space-y-6">
           <div className="space-y-2 max-w-3xl">
-            <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-700">
-              07 — Design Decisions &amp; Trade-offs
-            </div>
             <h2
               id="topic-tradeoffs"
               className="text-2xl sm:text-3xl md:text-4xl font-black text-zinc-950 tracking-tight"
@@ -623,12 +611,9 @@ export function CaseStudyAdditionalTopics({ projectId }) {
         </section>
       )}
 
-      {/* 10 — Testing & Iteration + 11 — Outcome & Impact */}
+      {/* Testing & Iteration + Outcome & Impact */}
       <section aria-labelledby="topic-testing-outcome" className="space-y-6">
         <div className="space-y-2 max-w-3xl">
-          <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-700">
-            10 &amp; 11 — Testing, Iteration &amp; Outcome
-          </div>
           <h2
             id="topic-testing-outcome"
             className="text-2xl sm:text-3xl md:text-4xl font-black text-zinc-950 tracking-tight"
@@ -644,15 +629,15 @@ export function CaseStudyAdditionalTopics({ projectId }) {
                 <FlaskConical className="w-4 h-4" aria-hidden="true" />
               </div>
               <h3 className="text-base sm:text-lg font-bold text-zinc-950">
-                10. Testing &amp; Iteration
+                Testing &amp; Iteration
               </h3>
             </div>
-            <div className="space-y-2.5 text-xs sm:text-sm text-zinc-600 leading-relaxed">
+            <div className="space-y-2.5 text-xs sm:text-sm text-zinc-700 leading-relaxed">
               <p>
-                <strong className="text-zinc-900">Findings:</strong> {testing.findings}
+                <strong className="text-zinc-950">Findings:</strong> {testing.findings}
               </p>
               <p>
-                <strong className="text-zinc-900">Improvements:</strong> {testing.improvements}
+                <strong className="text-zinc-950">Improvements:</strong> {testing.improvements}
               </p>
             </div>
           </div>
@@ -663,10 +648,10 @@ export function CaseStudyAdditionalTopics({ projectId }) {
                 <CheckCircle2 className="w-4 h-4" aria-hidden="true" />
               </div>
               <h3 className="text-base sm:text-lg font-bold text-zinc-950">
-                11. Outcome &amp; Impact
+                Outcome &amp; Impact
               </h3>
             </div>
-            <div className="space-y-2.5 text-xs sm:text-sm text-zinc-600 leading-relaxed">
+            <div className="space-y-2.5 text-xs sm:text-sm text-zinc-700 leading-relaxed">
               <p>
                 <strong className="text-zinc-900">Verified Results:</strong> {outcome.results}
               </p>
